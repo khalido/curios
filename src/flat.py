@@ -21,7 +21,28 @@ import json
 import sys
 from collections import defaultdict
 
-from common import DIST_DIR, RATINGS, SOURCES_DIR, clean_text, normalize_for_key, write_json
+from common import (
+    DIFFICULTIES,
+    DIFFICULTY_ORDER,
+    DIST_DIR,
+    RATINGS,
+    SOURCES_DIR,
+    clean_text,
+    normalize_for_key,
+    write_json,
+)
+
+# The six canonical puzzle categories. The finer label lives in `tags`. Kept
+# here (not common.py) because it's per-type config, like the rest of TYPES.
+PUZZLE_CATEGORIES = ["logic", "math", "science", "spatial", "riddle", "wordplay"]
+
+
+def _order_counts(counts: dict, order: list) -> dict:
+    """Order a breakdown dict by a canonical sequence (e.g. easy<medium<hard),
+    with any unlisted keys sorted alphabetically after the known ones."""
+    rank = {k: i for i, k in enumerate(order)}
+    keys = sorted(counts, key=lambda k: (rank.get(k, len(order)), k))
+    return {k: counts[k] for k in keys}
 
 # Per-type config:
 #   text     — the entry's primary text field (cleaned, and used for dedup).
@@ -64,8 +85,12 @@ TYPES = {
         "output": "puzzles.json",
         # `answer` is intentionally optional — a consumer can show the question
         # and reveal the answer separately, and some puzzles are open-ended.
-        "required": ["question", "category", "rating", "source"],
-        "sort": ("category", "question"),
+        # `category` is one of six canonical buckets (logic, math, science,
+        # spatial, riddle, wordplay); finer labels go in the optional `tags`.
+        # `difficulty` (easy/medium/hard) is orthogonal to `rating`.
+        "required": ["question", "category", "difficulty", "rating", "source"],
+        "categories": PUZZLE_CATEGORIES,
+        "sort": ("category", "difficulty", "question"),
     },
     "fact": {
         "text": "fact",
@@ -109,6 +134,15 @@ def process(type_name: str):
                 sys.exit(
                     f"FAIL: {snapshot.name}:{lineno} bad rating {raw['rating']!r}"
                 )
+            if "difficulty" in raw and raw["difficulty"] not in DIFFICULTIES:
+                sys.exit(
+                    f"FAIL: {snapshot.name}:{lineno} bad difficulty {raw['difficulty']!r}"
+                )
+            allowed_cats = cfg.get("categories")
+            if allowed_cats and raw.get("category") not in allowed_cats:
+                sys.exit(
+                    f"FAIL: {snapshot.name}:{lineno} bad category {raw.get('category')!r}"
+                )
 
             raw[text_field] = clean_text(raw[text_field])
             key = normalize_for_key(raw[text_field])[:120]
@@ -127,14 +161,30 @@ def process(type_name: str):
 
 def stats(type_name: str, entries: list[dict], kept_by_source: dict, drops: dict) -> dict:
     rating_counts: dict[str, int] = defaultdict(int)
+    category_counts: dict[str, int] = defaultdict(int)
+    difficulty_counts: dict[str, int] = defaultdict(int)
     for e in entries:
         rating_counts[e["rating"]] += 1
-    return {
+        if e.get("category"):
+            category_counts[e["category"]] += 1
+        if e.get("difficulty"):
+            difficulty_counts[e["difficulty"]] += 1
+    st = {
         "total_entries": len(entries),
         "by_source": kept_by_source,
         "rating_breakdown": dict(rating_counts),
         "build_drops": drops,
     }
+    # Surface the breakdowns the type actually has — puzzles carry both,
+    # facts may carry category, quote types carry neither. Order by the
+    # canonical sequence (category whitelist, easy<medium<hard) not alphabet.
+    if category_counts:
+        st["category_breakdown"] = _order_counts(
+            category_counts, TYPES[type_name].get("categories", [])
+        )
+    if difficulty_counts:
+        st["difficulty_breakdown"] = _order_counts(difficulty_counts, DIFFICULTY_ORDER)
+    return st
 
 
 def build(type_name: str) -> dict | None:
@@ -173,6 +223,11 @@ def verify(type_name: str) -> None:
             sys.exit(f"FAIL: {path.name}[{i}] missing {missing}")
         if e["rating"] not in RATINGS:
             sys.exit(f"FAIL: {path.name}[{i}] bad rating {e['rating']!r}")
+        if "difficulty" in e and e["difficulty"] not in DIFFICULTIES:
+            sys.exit(f"FAIL: {path.name}[{i}] bad difficulty {e['difficulty']!r}")
+        allowed_cats = cfg.get("categories")
+        if allowed_cats and e.get("category") not in allowed_cats:
+            sys.exit(f"FAIL: {path.name}[{i}] bad category {e.get('category')!r}")
     print(f"{type_name} verify ok — {len(data)} entries")
 
 

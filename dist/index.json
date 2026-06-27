@@ -1,0 +1,117 @@
+{
+  "name": "curios",
+  "description": "A curated library of content datasets for dashboards, kiosks, and daily briefs.",
+  "schema_version": 1,
+  "base_url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/",
+  "stats_url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/stats.json",
+  "datasets": {
+    "clock": {
+      "file": "clock-quotes.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/clock-quotes.json",
+      "shape": "keyed",
+      "key": "HH:MM",
+      "description": "Literary quotes that mention a time of day — for literary clocks.",
+      "total_entries": 4676,
+      "rating_breakdown": {
+        "family": 1324,
+        "unrated": 3352
+      },
+      "fields": {
+        "required": [
+          "quote",
+          "before",
+          "time_phrase",
+          "after",
+          "title",
+          "author",
+          "rating",
+          "lang",
+          "source"
+        ],
+        "text": "quote"
+      }
+    },
+    "tv": {
+      "file": "tv-quotes.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/tv-quotes.json",
+      "shape": "flat",
+      "description": "Quotes from TV shows, tagged with show, speaker, episode.",
+      "total_entries": 89,
+      "rating_breakdown": {
+        "kids": 89
+      },
+      "fields": {
+        "required": [
+          "quote",
+          "speaker",
+          "show",
+          "rating",
+          "source"
+        ],
+        "text": "quote"
+      }
+    },
+    "comic": {
+      "file": "comic-quotes.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/comic-quotes.json",
+      "shape": "flat",
+      "description": "Quotes from comic strips, with speaker and strip date.",
+      "total_entries": 122,
+      "rating_breakdown": {
+        "family": 122
+      },
+      "fields": {
+        "required": [
+          "quote",
+          "comic",
+          "rating",
+          "source"
+        ],
+        "text": "quote"
+      }
+    },
+    "puzzle": {
+      "file": "puzzles.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/puzzles.json",
+      "shape": "flat",
+      "description": "Puzzles and riddles, with optional answers.",
+      "total_entries": 98,
+      "rating_breakdown": {
+        "kids": 22,
+        "family": 76
+      },
+      "category_breakdown": {
+        "logic": 24,
+        "math": 23,
+        "science": 13,
+        "spatial": 13,
+        "riddle": 15,
+        "wordplay": 10
+      },
+      "difficulty_breakdown": {
+        "easy": 21,
+        "medium": 53,
+        "hard": 24
+      },
+      "fields": {
+        "required": [
+          "question",
+          "category",
+          "difficulty",
+          "rating",
+          "source"
+        ],
+        "text": "question"
+      }
+    }
+  },
+  "companions": {
+    "books": {
+      "file": "books.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/books.json",
+      "shape": "keyed",
+      "key": "title",
+      "description": "Open Library metadata enriching the clock dataset, keyed by quote title."
+    }
+  }
+}

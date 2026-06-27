@@ -19,10 +19,10 @@ Swap the filename for any built file in the table below.
 | comic | [`dist/comic-quotes.json`](dist/comic-quotes.json) | `[entry, ...]` | Quotes from comic strips, with speaker and strip date. |
 | movie | — | `[entry, ...]` | Movie quotes. Planned, no entries yet. |
 | book | — | `[entry, ...]` | General (non-time-keyed) book quotes. Planned, no entries yet. |
-| puzzle | — | `[entry, ...]` | Puzzles and riddles, with optional answers. Planned, no entries yet. |
+| puzzle | [`dist/puzzles.json`](dist/puzzles.json) | `[entry, ...]` | Puzzles and riddles across six categories, each with a `difficulty` and optional answer. |
 | fact | — | `[entry, ...]` | Short interesting facts. Planned, no entries yet. |
 
-Every dataset also has metadata in [`dist/stats.json`](dist/stats.json) — counts, coverage, per-source breakdowns. The full per-file schema with examples lives in [`dist/README.md`](dist/README.md).
+Discover everything programmatically from [`dist/index.json`](dist/index.json) — a machine-readable catalog of the built datasets (filename, fetch URL, shape, fields, counts, `schema_version`). Per-dataset build metrics (coverage, per-source breakdowns) live in [`dist/stats.json`](dist/stats.json); the full per-file schema with examples is in [`dist/README.md`](dist/README.md).
 
 ## clock
 
@@ -83,6 +83,29 @@ Every dataset also has metadata in [`dist/stats.json`](dist/stats.json) — coun
 ```
 
 `dist/comic-quotes.json` is a flat array. Most entries are multi-speaker exchanges — the speaker labels sit inline in `quote` (newline-separated) and `speaker` is `null`; single-speaker quotes set `speaker`. `date` is the strip's publication date, `null` when unknown.
+
+## puzzle
+
+```json
+{
+  "question": "You drive to your grandma's at 30 mph, then return along the same road at 60 mph. What is your average speed for the round trip?",
+  "answer": "40 mph, not 45. Average speed is total-distance over total-time…",
+  "category": "math",
+  "difficulty": "medium",
+  "tags": ["trap", "rates"],
+  "rating": "family",
+  "lang": "en",
+  "source": "curios-opus-4.7",
+  "attribution": "classic"
+}
+```
+
+`dist/puzzles.json` is a flat array of **98 hand-curated** puzzles. Two fields to filter on, and they're independent:
+
+- `category` — one of six canonical buckets: `logic`, `math`, `science`, `spatial`, `riddle`, `wordplay`. The finer label (`trap`, `mystery`, `knights-knaves`, `anagram`, …) is in the optional `tags` array.
+- `difficulty` — `easy` < `medium` < `hard`, separate from `rating`. A `kids` puzzle can be `hard`; a `family` one `easy`. So a kids' kiosk can show easy kids puzzles, a pub screen hard ones.
+
+`answer` is optional in the schema (show the question, reveal the answer separately) but present on every current entry, each with a short *why* — and many carry a bit of history (the Monty Hall / vos Savant saga, young Gauss, Sherlock Holmes's silent dog). `attribution` credits a known originator or `classic` for folk puzzles. Longer puzzles use real `\n` newlines to split the scene from the question; render them as line breaks. Per-category and per-difficulty counts are in [`dist/index.json`](dist/index.json) and [`dist/stats.json`](dist/stats.json).
 
 ## shared fields
 

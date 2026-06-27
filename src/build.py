@@ -26,6 +26,89 @@ from common import DIST_DIR, write_json
 FLAT_TYPES = list(flat.TYPES)  # tv, movie, book, comic, puzzle, fact
 ALL_TYPES = ["clock", *FLAT_TYPES]
 
+RAW_BASE = "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/"
+
+# Presentation metadata for the dist/index.json catalog — the human-readable
+# blurb and the file's shape. File names, required fields, and the primary text
+# field aren't repeated here; they come from each pipeline's own config
+# (clock.* constants, flat.TYPES) so there's one source of truth per dataset.
+CATALOG = {
+    "clock": {
+        "shape": "keyed",  # { "HH:MM": [entry, ...] }
+        "key": "HH:MM",
+        "description": "Literary quotes that mention a time of day — for literary clocks.",
+    },
+    "tv": {"shape": "flat", "description": "Quotes from TV shows, tagged with show, speaker, episode."},
+    "movie": {"shape": "flat", "description": "Movie quotes."},
+    "book": {"shape": "flat", "description": "General (non-time-keyed) book quotes."},
+    "comic": {"shape": "flat", "description": "Quotes from comic strips, with speaker and strip date."},
+    "puzzle": {"shape": "flat", "description": "Puzzles and riddles, with optional answers."},
+    "fact": {"shape": "flat", "description": "Short interesting facts."},
+}
+
+
+def build_index(all_stats: dict) -> dict:
+    """Assemble dist/index.json — a machine-readable catalog of the built
+    datasets: filename, fetch URL, shape, schema, and counts. Driven by which
+    output files actually exist in dist/, so it reflects the full set
+    regardless of an `--only` build. Planned-but-unsourced types are omitted.
+    """
+    datasets: dict[str, dict] = {}
+    for t in ALL_TYPES:
+        meta = CATALOG.get(t)
+        if meta is None:
+            # A type with no catalog blurb can't be described — skip it rather
+            # than crash the build. (Every current type is covered.)
+            continue
+        if t == "clock":
+            filename, required, text = clock.OUTPUT.name, clock.REQUIRED, clock.TEXT_FIELD
+        else:
+            cfg = flat.TYPES[t]
+            filename, required, text = cfg["output"], cfg["required"], cfg["text"]
+        if not (DIST_DIR / filename).exists():
+            continue
+
+        entry = {
+            "file": filename,
+            "url": RAW_BASE + filename,
+            "shape": meta["shape"],
+        }
+        if "key" in meta:
+            entry["key"] = meta["key"]
+        entry["description"] = meta["description"]
+        st = all_stats.get(t)
+        if st:
+            entry["total_entries"] = st["total_entries"]
+            entry["rating_breakdown"] = st.get("rating_breakdown", {})
+            for extra in ("category_breakdown", "difficulty_breakdown"):
+                if extra in st:
+                    entry[extra] = st[extra]
+        entry["fields"] = {"required": required, "text": text}
+        datasets[t] = entry
+
+    index = {
+        "name": "curios",
+        "description": "A curated library of content datasets for dashboards, kiosks, and daily briefs.",
+        "schema_version": 1,
+        "base_url": RAW_BASE,
+        "stats_url": RAW_BASE + "stats.json",
+        "datasets": datasets,
+    }
+    # books.json is an optional companion to the clock dataset, produced by
+    # enrich_books.py (not the build) — list it when present so consumers can
+    # discover it, but keep it out of `datasets` (it's metadata, not a quote set).
+    if (DIST_DIR / "books.json").exists():
+        index["companions"] = {
+            "books": {
+                "file": "books.json",
+                "url": RAW_BASE + "books.json",
+                "shape": "keyed",
+                "key": "title",
+                "description": "Open Library metadata enriching the clock dataset, keyed by quote title.",
+            }
+        }
+    return index
+
 
 def main() -> None:
     args = sys.argv[1:]
@@ -67,6 +150,10 @@ def main() -> None:
         merged.update(all_stats)
         all_stats = merged
     write_json(out, all_stats)
+
+    # index.json — the consumer-facing catalog, derived from the merged stats
+    # and whichever outputs exist in dist/.
+    write_json(DIST_DIR / "index.json", build_index(all_stats))
 
 
 if __name__ == "__main__":

@@ -35,21 +35,27 @@ The build picks up every `*.jsonl` in `tv/` automatically. A `movie/` and `book/
 
 ## puzzle/
 
-Hand-curated, not scraped. Each file is a slice drafted against a shared
-family brief (curious kids 10+, science-and-mysteries leanings, leans into
-discussion-starters and the occasional laugh). No fetcher — edit the JSONL
-by hand to grow the pool.
+Hand-curated, not scraped. Each file is one canonical `category`, drafted
+against a shared family brief (curious kids 10+, science-and-mysteries
+leanings, leans into discussion-starters and the occasional laugh). No
+fetcher — edit the JSONL by hand to grow the pool. The build globs every
+`*.jsonl` here regardless of filename, so the `category` field inside each
+entry is what matters; the per-category files are just for tidiness.
 
-Every entry carries `source: "curios-opus-4.7"` — the curation pipeline
-plus the model that drafted the answers (Claude Opus 4.7). A future batch
-under a newer model would get its own source tag.
+Every entry carries a `category` (one of the six below), a `difficulty`
+(`easy`/`medium`/`hard`, independent of `rating`), and an optional `tags`
+array holding the finer label (`trap`, `mystery`, `knights-knaves`, `anagram`,
+`geometry`, …). `source` records the curation batch + drafting model:
+`curios-opus-4.7` for the original 58, `curios-opus-4.8` for the later 40.
 
-| File | Rows | Used by build? | Description |
-| --- | ---: | --- | --- |
-| [`logic-mystery.jsonl`](puzzle/logic-mystery.jsonl) | 13 | ✅ | Logic puzzles (knights/knaves, rope-fuses, 3 switches, 12 coins), lateral thinking (monk on the mountain, the Monopoly car), and Encyclopaedia-Brown-style mini-mysteries. |
-| [`math.jsonl`](puzzle/math.jsonl) | 16 | ✅ | Counter-intuitive math: traps (bat-and-ball, lily-pad, missing-dollar), counting (chessboard squares, MISSISSIPPI), sequences (look-and-say, OTTFFSSE), probability (Monty Hall, birthday paradox). |
-| [`science-spatial.jsonl`](puzzle/science-spatial.jsonl) | 15 | ✅ | "Why does X happen" science questions, plus visualisation puzzles (painted cube, ant on cube, Möbius strip, geodesic on a cylinder). |
-| [`riddle-wordplay.jsonl`](puzzle/riddle-wordplay.jsonl) | 14 | ✅ | The Sphinx and Bilbo-style "what am I" riddles (candle, echo, shadow, river, egg, wind, map), plus wordplay (SHORT → SHORTER, STARTING → I). |
+| File (category) | Rows | Description |
+| --- | ---: | --- |
+| [`logic.jsonl`](puzzle/logic.jsonl) | 24 | Logic puzzles (knights/knaves, three-hats, 12 coins, Tower of Hanoi, the Josephus circle), lateral thinking (monk on the mountain, the walking bus driver), and detective deductions with real provenance (Holmes's silent dog, Father Brown, Poe, Christie-style). |
+| [`math.jsonl`](puzzle/math.jsonl) | 23 | Counter-intuitive math: traps (bat-and-ball, snail-in-well, widgets), counting (chessboard squares, MISSISSIPPI, the young-Gauss sum), water-pouring jugs, the wine-and-water mix, probability (Monty Hall / vos Savant, birthday paradox). |
+| [`science.jsonl`](puzzle/science.jsonl) | 13 | "Why does X happen" science questions — sky blue, ice floats, the boat-and-rock water level, why stars twinkle, the penny myth, helium balloon in a car. |
+| [`spatial.jsonl`](puzzle/spatial.jsonl) | 13 | Visualisation and geometry — painted cubes, ant on a cube/can, the nine-dots and mutilated-chessboard classics, clock angles, Möbius strip. |
+| [`riddle.jsonl`](puzzle/riddle.jsonl) | 15 | The Sphinx and Bilbo-style "what am I" riddles (candle, echo, shadow, river, egg, stamp, hole, clock, shirt). |
+| [`wordplay.jsonl`](puzzle/wordplay.jsonl) | 10 | Word tricks and anagrams (SHORT → SHORTER, QUEUE, TYPEWRITER, LISTEN → SILENT, bookkeeper). |
 
 ## urdu bucket → HH:MM mapping
 

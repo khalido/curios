@@ -95,14 +95,28 @@
     "build_drops": {}
   },
   "puzzle": {
-    "total_entries": 58,
+    "total_entries": 98,
     "by_source": {
-      "curios-opus-4.7": 58
+      "curios-opus-4.7": 58,
+      "curios-opus-4.8": 40
     },
     "rating_breakdown": {
-      "family": 46,
-      "kids": 12
+      "kids": 22,
+      "family": 76
     },
-    "build_drops": {}
+    "build_drops": {},
+    "category_breakdown": {
+      "logic": 24,
+      "math": 23,
+      "science": 13,
+      "spatial": 13,
+      "riddle": 15,
+      "wordplay": 10
+    },
+    "difficulty_breakdown": {
+      "easy": 21,
+      "medium": 53,
+      "hard": 24
+    }
   }
 }

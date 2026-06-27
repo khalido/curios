@@ -10,6 +10,37 @@ Fetch any built file directly without cloning the repo:
 https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/<filename>
 ```
 
+## index.json — start here
+
+A machine-readable catalog of the built datasets — fetch this one file to
+discover what's available without scraping a README. Each entry gives the
+filename, a direct fetch `url`, the `shape` (`keyed` or `flat`), required
+fields, the entry count, and the rating breakdown. `schema_version` lets a
+consumer notice when a schema changes. Planned-but-unsourced types are omitted;
+`books.json` is listed under `companions`. Regenerated on every build.
+
+```json
+{
+  "name": "curios",
+  "schema_version": 1,
+  "base_url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/",
+  "stats_url": "https://.../dist/stats.json",
+  "datasets": {
+    "clock": {
+      "file": "clock-quotes.json",
+      "url": "https://.../dist/clock-quotes.json",
+      "shape": "keyed",
+      "key": "HH:MM",
+      "description": "Literary quotes that mention a time of day — for literary clocks.",
+      "total_entries": 4676,
+      "rating_breakdown": { "family": 1324, "unrated": 3352 },
+      "fields": { "required": ["quote", "before", "…"], "text": "quote" }
+    }
+  },
+  "companions": { "books": { "file": "books.json", "shape": "keyed", "key": "title" } }
+}
+```
+
 ## shared fields
 
 Every entry, in every dataset, carries the same three fields — so a consumer
@@ -142,24 +173,34 @@ array.
 
 ## puzzles.json — built
 
-Puzzles and riddles. Flat array. `answer` is **optional** in the schema — a
-consumer can print the `question` and reveal or look up the `answer`
-separately — but every entry in the current pool ships an `answer` with a brief
-explanation of *why*, so a single print can carry both. `attribution` is
-optional: a real originator when known (`Kahneman CRT`, `Conway`, `Smullyan`,
-`Sphinx (Oedipus)`), `classic` for folk puzzles, omitted when the puzzle is
-the curator's own.
+Puzzles and riddles. Flat array. **98 entries**, all hand-curated. Longer
+puzzles use real `\n` newlines to separate the scene from the question (and the
+solution from any history note) — render them as line breaks.
 
-58 entries today, all hand-curated. Categories span `logic`, `lateral`,
-`mystery`, `trap`, `counting`, `number-theory`, `sequence`, `probability`,
-`science`, `physics`, `spatial`, `geometry`, `riddle`, `wordplay`, `classic`.
+- `category` — one of six canonical buckets: `logic`, `math`, `science`,
+  `spatial`, `riddle`, `wordplay`. Filter on this.
+- `difficulty` — `easy` < `medium` < `hard`. Independent of `rating`: a `kids`
+  puzzle can be `hard`, a `family` one `easy`. Pick by audience *and* challenge.
+- `tags` — **optional** array with the finer label (`trap`, `mystery`,
+  `knights-knaves`, `lateral`, `anagram`, `geometry`, `probability`, …). Absent
+  when there's nothing to add beyond the category.
+- `answer` — **optional** in the schema (a consumer can print the `question` and
+  reveal the `answer` separately), but every entry in the current pool ships one
+  with a brief explanation of *why*.
+- `attribution` — optional: a real originator when known (`Kahneman CRT`,
+  `Conway`, `Smullyan`, `Monty Hall`), `classic` for folk puzzles, omitted when
+  the puzzle is the curator's own.
+
+`stats.json` carries `category_breakdown` and `difficulty_breakdown` for the pool.
 
 ```json
 [
   {
     "question": "A bat and a ball cost $1.10 together. The bat costs $1.00 more than the ball. How much does the ball cost?",
     "answer": "5 cents. The tempting answer is 10 cents, but then the bat would be $1.10 ($1 more) and the two would total $1.20 — too much. If the ball is 5c, the bat is $1.05, gap exactly $1, total exactly $1.10.",
-    "category": "trap",
+    "category": "math",
+    "difficulty": "medium",
+    "tags": ["trap"],
     "rating": "family",
     "lang": "en",
     "source": "curios-opus-4.7",

@@ -27,6 +27,15 @@ from common import (
 CLOCK_DIR = SOURCES_DIR / "clock"
 OUTPUT = DIST_DIR / "clock-quotes.json"
 
+# Every clock entry carries these keys; `quote` is the primary text field.
+# Exposed so the build runner can describe the dataset in dist/index.json
+# without re-deriving the schema (mirrors `flat.TYPES[...]["required"]`).
+REQUIRED = [
+    "quote", "before", "time_phrase", "after",
+    "title", "author", "rating", "lang", "source",
+]
+TEXT_FIELD = "quote"
+
 ALL_TIMES = [f"{h:02}:{m:02}" for h in range(24) for m in range(60)]
 ALL_TIMES_SET = set(ALL_TIMES)
 
@@ -275,10 +284,7 @@ def build(fetch: bool = True) -> dict:
 
 def verify() -> None:
     keyed = json.loads(OUTPUT.read_text(encoding="utf-8"))
-    required = {
-        "quote", "before", "time_phrase", "after",
-        "title", "author", "rating", "lang", "source",
-    }
+    required = set(REQUIRED)
     valid_sources = set(SOURCES)
     total = 0
     for time, entries in keyed.items():
