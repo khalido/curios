@@ -1,0 +1,49 @@
+# handover
+
+Short-term note for the next session: what matters now and why. `AGENTS.md` has the layout, schemas and build commands. Rewrite this file when the job changes; it's not a log.
+
+## who reads this data
+
+The main consumer is chota, a family home assistant (sibling repo `../chota-bot`). It reads `dist/*.json` from disk, and every chota deploy runs `git pull` here, so what lands on `main` reaches the family the same day. Most of it ends up on paper: an 80 mm thermal receipt printed each weekday morning per kid, plus a Friday family sheet.
+
+| File | Where it shows | Notes |
+| --- | --- | --- |
+| `puzzles.json` | PUZZLE box on every sheet, one a day | Question only. The box fits about 45 characters a line. |
+| `tv-quotes.json`, `comic-quotes.json` | QUOTE line on the sheets | Bluey works well. Leave these alone. |
+| `clock-quotes.json` | the clock page and TV board | Unfiltered on purpose: the kids are old enough. |
+| `facts.json` | ready for chota | 152 verified one-sentence facts (all ≤140 chars) across all 10 topics (including `ai`). Ready to replace bootprint.space. |
+
+The readers are school-age kids and two parents. Short, true, fun.
+
+## where things stand (18 Dec 2026)
+
+- `puzzles.json`: **139 entries**, all with answers and HTTP-200 verified `source_url` links (51 mined from Project Gutenberg — Dudeney's *Amusements* & *Canterbury Puzzles*, Carroll's *A Tangled Tale*, *The Book of Riddles* — plus 88 tightened classics). 137 of 139 are ≤320 chars (max 334). `source_url` and `max_length: 600` are enforced in `src/flat.py`.
+- `facts.json`: **152 entries** across all 10 topics (`space`, `animals`, `ocean`, `body`, `science`, `inventions`, `history`, `words`, `australia`, `ai`), all ≤140 chars (max 138), all with HTTP-200 primary/encyclopedic `source_url` links.
+- Jev judging (`src/judge.py` + `decisions/{puzzle,fact}.json`): wired to `ko decide --each --json` (`typesafe/jev-1.16-20261216`). Puzzle triage: `keep=126, review=13, drop=0`. Fact triage: `keep=137, review=15, drop=0`.
+- `clock-quotes.json`: **4,685 entries across 1,440/1,440 minutes (100.0% coverage)** — added `sources/clock/curios-gaps.jsonl` for the last 9 minutes and cleaned upstream CSV author/title artifacts (`0` spelling/initial duplicates).
+- `books.json` & `authors.json` (quote-clock popover companions; prompts in `prompts/{book,author}-popover.md`, Jev rubric in `decisions/popover.json`):
+  - `dist/authors.json`: **all 1,192 clock authors** (100% of quotes have an author card; 731 KB), `938` Wikipedia URLs, `1,138` Open Library records, **734 `ko-voice` blurbs** (77.6% of quotes), **399 Jev-vetted tidbits** (0 ungrounded).
+  - `dist/books.json`: **1,496 entries** (89.6% of quotes; `books_overrides.json` + batched Wikipedia), `218` `ko-voice` blurbs, **56 Jev-vetted tidbits**. Combined: **81.9% of all clock quotes** have a `ko-voice` blurb and **100%** have a book or author card. Registered under `companions` in `dist/index.json`.
+- Link verification (`src/check_urls.py`): checks all `source_url`s in `dist/*.json` out of band.
+- `docs/book-quotes.md`: parked ideation for the future `book` ("guess the book") dataset, including pre-1928 P.G. Wodehouse on Gutenberg.
+
+## what to do next
+
+1. **Wire into `chota-bot`:** swap `tools/bootprint.ts` for `dist/facts.json`, filter `puzzles.json` by `question.length <= 320` for the 80 mm receipt box, and use `dist/books.json` + `dist/authors.json` for quote-clock popovers (`blurb`, `tidbit`, `wikipedia_url`, `cover_url`/`photo_url`).
+2. **Grow `facts.json` if/when rotation feels thin:** 152 verified entries covers ~7 months of weekday sheets without repeats; keep the bar high ("worth reading", not filler).
+3. **Optional puzzle polish:** 13 puzzles sit in Jev's review band (`uv run python src/judge.py puzzle --report`) — eyeball and trim/drop any you don't love.
+4. **Bonus Jev pass (backlog):** run `ko decide --choice "kids,family,mature"` over the 3,352 `unrated` entries in `dist/clock-quotes.json`.
+
+## rules
+
+- Don't edit `../chota-bot`. If chota needs a change, add it under "for chota" below.
+- No real family names; this repo is public.
+- Build core stays stdlib-only. Scrapers and the judging script may use deps (`scrape` group, or a separate script).
+- Commit only when KO asks.
+
+## for chota
+
+- When `dist/facts.json` exists, chota swaps `tools/bootprint.ts` for a daily pick from it.
+- Filter `puzzles.json` by `question.length <= 320` when printing the 80 mm receipt box (longer puzzles stay in the dataset for screen/Friday-sheet use).
+- Quote clock page can load `dist/books.json` + `dist/authors.json` for click/hover popovers (`blurb`, `tidbit`, `wikipedia_url`, `cover_url` / `photo_url`, `years`).
+- chota could print yesterday's puzzle answer; every puzzle already has one.

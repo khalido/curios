@@ -1,6 +1,6 @@
 # curios
 
-A curated library of content datasets for dashboards, kiosks, and daily briefs. Quote datasets and a puzzle pool today — facts and trivia planned. Plain JSON files — no accounts, no API. Grab a file from [`dist/`](dist/) and wire it in.
+A curated library of content datasets for dashboards, kiosks, and daily briefs. Quote datasets, a puzzle pool, and short verified facts — plain JSON files, no accounts, no API. Grab a file from [`dist/`](dist/) and wire it in.
 
 Fetch a dataset directly without cloning:
 
@@ -19,14 +19,14 @@ Swap the filename for any built file in the table below.
 | comic | [`dist/comic-quotes.json`](dist/comic-quotes.json) | `[entry, ...]` | Quotes from comic strips, with speaker and strip date. |
 | movie | — | `[entry, ...]` | Movie quotes. Planned, no entries yet. |
 | book | — | `[entry, ...]` | General (non-time-keyed) book quotes. Planned, no entries yet. |
-| puzzle | [`dist/puzzles.json`](dist/puzzles.json) | `[entry, ...]` | Puzzles and riddles across six categories, each with a `difficulty` and optional answer. |
-| fact | — | `[entry, ...]` | Short interesting facts. Planned, no entries yet. |
+| puzzle | [`dist/puzzles.json`](dist/puzzles.json) | `[entry, ...]` | 139 puzzles and riddles across six categories, each with a `difficulty`, `source_url`, and answer. |
+| fact | [`dist/facts.json`](dist/facts.json) | `[entry, ...]` | 152 short verified facts across ten topics, each under 140 characters with a primary `source_url`. |
 
 Discover everything programmatically from [`dist/index.json`](dist/index.json) — a machine-readable catalog of the built datasets (filename, fetch URL, shape, fields, counts, `schema_version`). Per-dataset build metrics (coverage, per-source breakdowns) live in [`dist/stats.json`](dist/stats.json); the full per-file schema with examples is in [`dist/README.md`](dist/README.md).
 
 ## clock
 
-**4,676 quotes across 1,431 of 1,440 minutes — 99.4% coverage.** 9 minutes empty.
+**4,685 quotes across all 1,440 of 1,440 minutes — 100% coverage.**
 
 ```json
 {
@@ -100,12 +100,27 @@ Discover everything programmatically from [`dist/index.json`](dist/index.json) �
 }
 ```
 
-`dist/puzzles.json` is a flat array of **98 hand-curated** puzzles. Two fields to filter on, and they're independent:
+`dist/puzzles.json` is a flat array of **139 sourced puzzles** (public-domain Project Gutenberg collections by Henry Dudeney, Lewis Carroll, and *The Book of Riddles*, plus classic math/logic/science puzzles with reference links). Two fields to filter on, and they're independent:
 
 - `category` — one of six canonical buckets: `logic`, `math`, `science`, `spatial`, `riddle`, `wordplay`. The finer label (`trap`, `mystery`, `knights-knaves`, `anagram`, …) is in the optional `tags` array.
 - `difficulty` — `easy` < `medium` < `hard`, separate from `rating`. A `kids` puzzle can be `hard`; a `family` one `easy`. So a kids' kiosk can show easy kids puzzles, a pub screen hard ones.
 
-`answer` is optional in the schema (show the question, reveal the answer separately) but present on every current entry, each with a short *why* — and many carry a bit of history (the Monty Hall / vos Savant saga, young Gauss, Sherlock Holmes's silent dog). `attribution` credits a known originator or `classic` for folk puzzles. Longer puzzles use real `\n` newlines to split the scene from the question; render them as line breaks. Per-category and per-difficulty counts are in [`dist/index.json`](dist/index.json) and [`dist/stats.json`](dist/stats.json).
+`answer` is optional in the schema (show the question, reveal the answer separately) but present on every current entry, each with a short *why*. Every entry also carries a verified `source_url` (Project Gutenberg page or primary reference). `attribution` credits a known originator or `classic` for folk puzzles. Longer puzzles use real `\n` newlines to split the scene from the question; render them as line breaks. Consumers with tight layouts (like an 80 mm thermal receipt) can filter by `question.length <= 320` (137 of 139 fit). Per-category, per-difficulty, and length stats are in [`dist/index.json`](dist/index.json) and [`dist/stats.json`](dist/stats.json).
+
+## fact
+
+```json
+{
+  "fact": "A platypus shuts its eyes, ears, and nostrils underwater, tracking prey through 40,000 electric sensors in its bill.",
+  "category": "animals",
+  "rating": "kids",
+  "lang": "en",
+  "source": "australian-museum",
+  "source_url": "https://australian.museum/learn/animals/mammals/platypus/"
+}
+```
+
+`dist/facts.json` is a flat array of **152 verified one-sentence facts** across ten topics (`space`, `animals`, `ocean`, `body`, `science`, `inventions`, `history`, `words`, `australia`, `ai`). Every entry fits within 140 characters (two receipt lines) and links to a primary or encyclopedic `source_url` (NASA, NOAA, Britannica, Smithsonian, Australian Museum, CSIRO, NIH, Nobel Prize, DeepMind, Merriam-Webster).
 
 ## shared fields
 
@@ -119,24 +134,40 @@ Three fields are common to every entry of every dataset:
 
 Quote datasets (clock, tv, comic, movie, book) additionally share a `quote` field. Type-specific fields vary — see [`dist/README.md`](dist/README.md) for each dataset's full schema.
 
-## book enrichment
+## book & author enrichment
 
-[`dist/books.json`](dist/books.json) is an optional companion to the clock dataset — Open Library metadata keyed by quote title. Roughly **85% of clock-quote occurrences have an enriched book entry** (covers, descriptions, OL links); the long tail of obscure books doesn't, so fall back gracefully.
+Two optional companion files enrich the clock dataset for book/author popovers (listed under `companions` in [`dist/index.json`](dist/index.json)):
+
+- **[`dist/books.json`](dist/books.json)** — **1,496 books** (~89.6% of clock-quote occurrences), keyed by quote title (`books[quote.title]`). Carries Open Library covers, first publish year, descriptions, plus `wikipedia_url` and short `blurb` (218) / `tidbit` (56) hooks on the highest-frequency titles.
+- **[`dist/authors.json`](dist/authors.json)** — **all 1,192 clock authors** (100% of clock-quote occurrences), keyed by author name (`authors[quote.author]`). Carries `years`, `books_in_clock`, `photo_url`, `wikipedia_url` (938), `openlibrary_url` (1,138), plus short `blurb` (734) and `tidbit` (399) hooks.
 
 ```json
+// books["Slaughterhouse-Five"]
 {
-  "Slaughterhouse-Five": {
-    "openlibrary_url": "https://openlibrary.org/works/OL98459W",
-    "cover_url": "https://covers.openlibrary.org/b/id/12727001-L.jpg",
-    "author": "Kurt Vonnegut",
-    "first_publish_year": 1968,
-    "first_sentence": "All this happened, more or less.",
-    "description": "Slaughterhouse-Five is one of the world's great anti-war books..."
-  }
+  "openlibrary_url": "https://openlibrary.org/works/OL98459W",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Slaughterhouse-Five",
+  "cover_url": "https://covers.openlibrary.org/b/id/12727001-L.jpg",
+  "author": "Kurt Vonnegut",
+  "first_publish_year": 1968,
+  "blurb": "…",
+  "tidbit": "…"
+}
+
+// authors["P.G. Wodehouse"]
+{
+  "name": "P.G. Wodehouse",
+  "quote_count": 12,
+  "books_in_clock": ["Three Men and a Maid", "Uncle Fred in the Springtime", "Jeeves and the Feudal Spirit"],
+  "years": "1881–1975",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/P._G._Wodehouse",
+  "openlibrary_url": "https://openlibrary.org/authors/OL14090681A",
+  "photo_url": "https://…",
+  "blurb": "Feather-light British farce where hapless aristocrats land in absurd scrapes and calm valets rescue them. Jeeves and Bertie Wooster never age.",
+  "tidbit": "After leaving school he took a job at a bank, disliked the work, and turned to writing stories in his spare time."
 }
 ```
 
-Lookup is a single dict access: `books[quote.title]`. The cover URL serves the `-L` size — swap for `-S`/`-M` if you want smaller. Not every entry has every field. Design notes: [`docs/enrichment.md`](docs/enrichment.md).
+Not every entry has every optional field (`cover_url`, `photo_url`, `blurb`, `tidbit`), so fall back gracefully. The Open Library cover URL serves the `-L` size — swap for `-S`/`-M` if you want smaller. Design notes: [`docs/enrichment.md`](docs/enrichment.md).
 
 ## rebuild
 
@@ -155,9 +186,11 @@ The build is deterministic — a no-source-changed run produces a byte-identical
 
 Each dataset is built from snapshots committed under [`sources/`](sources/), so the build is reproducible offline.
 
-- clock — [JohannesNE/literature-clock](https://github.com/JohannesNE/literature-clock) (3,459 kept) and [brianpipa/literaryclock-scifi-fantasy](https://github.com/brianpipa/literaryclock-scifi-fantasy) (1,217 kept), deduped across both.
+- clock — [JohannesNE/literature-clock](https://github.com/JohannesNE/literature-clock) (3,459 kept), [brianpipa/literaryclock-scifi-fantasy](https://github.com/brianpipa/literaryclock-scifi-fantasy) (1,217 kept), and 9 verified gap-fills in [`sources/clock/curios-gaps.jsonl`](sources/clock/curios-gaps.jsonl) (100% minute coverage).
 - tv — scraped one page at a time; the Bluey set is from [cubbyathome.com](https://www.cubbyathome.com/bluey-quotes-80049565).
 - comic — the Calvin and Hobbes set is from [TVTropes](https://tvtropes.org/pmwiki/pmwiki.php/Quotes/CalvinAndHobbes).
+- puzzle — 51 public-domain Project Gutenberg puzzles (Dudeney, Carroll, *The Book of Riddles*) + 88 sourced classics, all with verified `source_url`.
+- fact — 152 one-sentence facts across 10 topics, each with a verified primary/encyclopedic `source_url`.
 
 Full provenance and how to add a source: [`sources/README.md`](sources/README.md), [`docs/sources.md`](docs/sources.md), [`docs/build-notes.md`](docs/build-notes.md).
 

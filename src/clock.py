@@ -57,6 +57,13 @@ SOURCES = {
 }
 
 
+# Optional local curated JSONL sources (offline, committed under sources/clock/).
+# Each line carries: time, time_phrase, quote, title, author, rating (and optional source_url).
+JSONL_SOURCES = {
+    "curios-gaps": CLOCK_DIR / "curios-gaps.jsonl",
+}
+
+
 def fetch_all() -> None:
     CLOCK_DIR.mkdir(parents=True, exist_ok=True)
     for name, cfg in SOURCES.items():
@@ -90,6 +97,78 @@ def load_source(name: str):
 # typo "nswf" are recognized so we drop them cleanly; anything else means
 # the row is malformed (a quote bled into this cell during CSV parsing).
 KNOWN_NSFW_TOKENS = {"", "sfw", "unknown", "nsfw", "nswf"}
+
+
+# Upstream CSV typo fixes — `johannesne.csv` uses raw pipe-split (QUOTE_NONE)
+# and mixes spelling variants across contributors. Kept small and explicit.
+AUTHOR_ALIASES = {
+    "C Mantis": "C. Mantis",
+    "Donald E Westlake": "Donald E. Westlake",
+    "G.J Minett": "G.J. Minett",
+    "Hunter S Thompson": "Hunter S. Thompson",
+    "JG Ballard": "J.G. Ballard",
+    "JK Rowling": "J.K. Rowling",
+    "J.R.R Tolkien": "J.R.R. Tolkien",
+    "KateThompson": "Kate Thompson",
+    "Patrick RobinsonHamilton": "Patrick Robinson-Hamilton",
+    "Philip K Dick": "Philip K. Dick",
+    "WG Sebald": "W.G. Sebald",
+}
+
+
+def clean_author(raw: str) -> str:
+    """Clean upstream CSV artifacts and unify initial spacing on author names."""
+    s = clean_text(raw)
+    s = s.replace("\\ ", " ").replace("’", "'")
+    # Strip stray unmatched trailing/leading quotes from QUOTE_NONE rows
+    if s.endswith('"') and s.count('"') % 2 == 1:
+        s = s[:-1].strip()
+    if s.startswith('"') and s.count('"') % 2 == 1:
+        s = s[1:].strip()
+    # Unify spaced initials (J. K. Rowling → J.K. Rowling) and missing space after dot (L.P.Hartley → L.P. Hartley)
+    s = re.sub(r"\b([A-Z])\.\s+(?=[A-Z]\.)", r"\1.", s)
+    s = re.sub(r"\b([A-Z]\.)([A-Z][a-z])", r"\1 \2", s)
+    return AUTHOR_ALIASES.get(s, s)
+
+
+def clean_title(raw: str) -> str:
+    """Clean upstream CSV artifacts on book titles."""
+    s = clean_text(raw)
+    s = s.replace("\\ ", " ").replace("’", "'").replace("‘", "'")
+    if s.endswith('"') and s.count('"') % 2 == 1:
+        s = s[:-1].strip()
+    if s.startswith('"') and s.count('"') % 2 == 1:
+        s = s[1:].strip()
+    return s
+
+
+def _canonicalize_field(entries: list[dict], field: str) -> None:
+    """Unify case/punctuation variants (e.g. 'Thud' vs 'Thud!') to the most frequent spelling."""
+    groups: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    for e in entries:
+        val = e[field]
+        if val:
+            groups[normalize_for_key(val)][val] += 1
+    canon: dict[str, str] = {}
+    for key, counts in groups.items():
+        if len(counts) > 1:
+            # Prefer highest count, then punctuation (-, !, .), then Title Case, then alphabetical
+            best = max(
+                counts,
+                key=lambda v: (
+                    counts[v],
+                    sum(ch in "-!.'" for ch in v),
+                    sum(1 for w in v.split() if w and w[0].isupper()),
+                    -len(v),
+                    v,
+                ),
+            )
+            canon[key] = best
+    if canon:
+        for e in entries:
+            k = normalize_for_key(e[field])
+            if k in canon:
+                e[field] = canon[k]
 
 
 def dedup_key(time: str, quote: str) -> tuple:
@@ -130,11 +209,14 @@ def rating_from_nsfw(value: str) -> str | None:
 
 def process():
     by_time: dict[str, list[dict]] = defaultdict(list)
-    flat: list[dict] = []
     seen: set[tuple] = set()
 
     drops_by_source = {name: defaultdict(int) for name in SOURCES}
     kept_by_source = {name: 0 for name in SOURCES}
+    for name, path in JSONL_SOURCES.items():
+        if path.exists():
+            drops_by_source[name] = defaultdict(int)
+            kept_by_source[name] = 0
     split_failures = 0
 
     for source_name in SOURCES:
@@ -168,8 +250,8 @@ def process():
                 continue
 
             quote = clean_text(quote_raw)
-            title = clean_text(title_raw)
-            author = clean_text(author_raw)
+            title = clean_title(title_raw)
+            author = clean_author(author_raw)
             time_phrase = clean_text(phrase_raw)
 
             key = dedup_key(time, quote)
@@ -196,8 +278,67 @@ def process():
                 "source": source_name,
             }
             by_time[time].append(entry)
-            flat.append({"time": time, **entry})
             kept_by_source[source_name] += 1
+
+    for source_name, path in JSONL_SOURCES.items():
+        if not path.exists():
+            continue
+        drops = drops_by_source[source_name]
+        for lineno, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            line = line.strip()
+            if not line:
+                continue
+            raw = json.loads(line)
+            time = raw.get("time", "")
+            if time not in ALL_TIMES_SET:
+                drops["invalid_time"] += 1
+                continue
+            rating = raw.get("rating", "family")
+            if rating not in ("kids", "family", "unrated"):
+                sys.exit(f"FAIL: {path.name}:{lineno} bad rating {rating!r}")
+            url = raw.get("source_url")
+            if url is not None and (
+                not isinstance(url, str) or not url.startswith(("http://", "https://"))
+            ):
+                sys.exit(f"FAIL: {path.name}:{lineno} bad source_url {url!r}")
+            quote = clean_text(raw["quote"])
+            title = clean_title(raw["title"])
+            author = clean_author(raw["author"])
+            time_phrase = clean_text(raw["time_phrase"])
+            key = dedup_key(time, quote)
+            if key in seen:
+                drops["duplicates"] += 1
+                continue
+            seen.add(key)
+            before, after = split_around_phrase(quote, time_phrase)
+            if before is None:
+                split_failures += 1
+            entry = {
+                "quote": quote,
+                "before": before,
+                "time_phrase": time_phrase,
+                "after": after,
+                "title": title,
+                "author": author,
+                "rating": rating,
+                "lang": raw.get("lang", "en"),
+                "source": source_name,
+            }
+            if url:
+                entry["source_url"] = url
+            by_time[time].append(entry)
+            kept_by_source[source_name] += 1
+
+    # Unify case/punctuation spelling variants across CSV sources so lookups
+    # into dist/books.json and dist/authors.json hit one canonical key.
+    all_entries = [e for entries in by_time.values() for e in entries]
+    _canonicalize_field(all_entries, "author")
+    _canonicalize_field(all_entries, "title")
+    flat = [
+        {"time": t, **e}
+        for t in sorted(by_time)
+        for e in by_time[t]
+    ]
 
     return by_time, flat, {
         "kept_by_source": kept_by_source,
@@ -270,7 +411,7 @@ def build(fetch: bool = True) -> dict:
     if fetch:
         fetch_all()
     else:
-        for name, cfg in SOURCES.items():
+        for cfg in SOURCES.values():
             if not cfg["file"].exists():
                 sys.exit(f"--no-fetch given but {cfg['file']} does not exist")
 
@@ -285,7 +426,7 @@ def build(fetch: bool = True) -> dict:
 def verify() -> None:
     keyed = json.loads(OUTPUT.read_text(encoding="utf-8"))
     required = set(REQUIRED)
-    valid_sources = set(SOURCES)
+    valid_sources = set(SOURCES) | set(JSONL_SOURCES)
     total = 0
     for time, entries in keyed.items():
         if not re.match(r"^\d{2}:\d{2}$", time):
@@ -297,7 +438,7 @@ def verify() -> None:
                 sys.exit(f"FAIL: {time} entry missing keys {missing}")
             if e["source"] not in valid_sources:
                 sys.exit(f"FAIL: {time} entry has unknown source {e['source']!r}")
-            if e["rating"] not in ("family", "unrated"):
+            if e["rating"] not in ("kids", "family", "unrated"):
                 sys.exit(f"FAIL: {time} entry has bad rating {e['rating']!r}")
             # before is None iff after is None — both indicate the time
             # phrase couldn't be located. Consumers must null-check.

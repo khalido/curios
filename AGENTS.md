@@ -1,20 +1,22 @@
 # curios — agent guide
 
+**Start with [`docs/handover.md`](docs/handover.md):** who uses this data (mostly chota's printed sheets), and what to work on now.
+
 A curated library of content datasets for dashboards, kiosks, and daily briefs. Each dataset is a plain JSON file in `dist/` — anyone can grab one and wire it in. No accounts, no API.
 
-The built datasets today are all quote types (clock, tv, comic, with movie/book planned). The project scope is broader — puzzles, facts, and trivia are planned (see roadmap); the name `curios` reflects that, not just quotes. The clock dataset is the original and most mature.
+Five datasets are built today: `clock`, `tv`, `comic`, `puzzle`, and `fact`. `movie` and `book` are wired into the pipeline but unsourced. The clock dataset is the original and most mature.
 
 ## the datasets
 
 | Dataset | Output | Shape | State |
 | --- | --- | --- | --- |
-| clock | `dist/clock-quotes.json` | `{ "HH:MM": [entry] }` | 4,676 quotes, 99.4% minute coverage |
+| clock | `dist/clock-quotes.json` | `{ "HH:MM": [entry] }` | 4,685 quotes, 100% minute coverage (1,440/1,440) |
 | tv | `dist/tv-quotes.json` | `[entry]` flat array | 89 quotes (Bluey) |
 | comic | `dist/comic-quotes.json` | `[entry]` flat array | 122 quotes (Calvin and Hobbes) |
 | movie | `dist/movie-quotes.json` | `[entry]` flat array | no sources yet |
 | book | `dist/book-quotes.json` | `[entry]` flat array | no sources yet |
-| puzzle | `dist/puzzles.json` | `[entry]` flat array | 98 hand-curated; 6 categories, easy/medium/hard |
-| fact | `dist/facts.json` | `[entry]` flat array | type built, no sources yet |
+| puzzle | `dist/puzzles.json` | `[entry]` flat array | 139 entries (51 Gutenberg + 88 sourced classics; 6 categories, all with `source_url`) |
+| fact | `dist/facts.json` | `[entry]` flat array | 152 entries across 10 topics, all ≤140 chars with verified `source_url` |
 
 `book` is general, non-time-keyed book quotes — distinct from `clock`, which is literary quotes that happen to mention a time. `dist/books.json` is separate again: Open Library *metadata* enriching the clock dataset, not a quote set.
 
@@ -27,20 +29,28 @@ the one-off scrapers. `sources/` is pure data: committed upstream snapshots.
 src/
   build.py        runner — builds every dataset, or one via --only
   clock.py        the clock pipeline (minute-keyed, its own shape)
-  flat.py         the tv/comic/movie/book pipeline (flat arrays, shared shape)
+  flat.py         the flat-array pipeline (tv, comic, movie, book, puzzle, fact)
   common.py       shared helpers — clean_text, ratings, write_json, paths
-  enrich_books.py Open Library enrichment for the clock dataset
+  enrich_books.py Open Library + Wikipedia enrichment for the clock dataset (`dist/books.json`)
+  enrich_authors.py Open Library + Wikipedia enrichment for clock authors (`dist/authors.json`)
+  judge.py        Jev decision-model triage wrapper around `ko decide`
+  check_urls.py   out-of-band HTTP link checker for `dist/*.json`
   wayback.py      scraper helper — fetch a page via the Wayback Machine
   fetch_*.py      one-off scrapers (fetch_bluey, fetch_calvin_hobbes, ...) —
                   each fetches + parses a source into a sources/<type>/
                   snapshot. Not part of the build; kept so the scrape repeats.
 sources/
-  clock/          johannesne.csv, scifi-fantasy.csv, guardian-2011.csv, urdu.jsonl
+  clock/          johannesne.csv, scifi-fantasy.csv, curios-gaps.jsonl,
+                  books_overrides.json, guardian-2011.csv, urdu.jsonl
   tv/             bluey.jsonl
   comic/          calvin-hobbes.jsonl
   puzzle/         one file per canonical category: logic.jsonl, math.jsonl,
                   science.jsonl, spatial.jsonl, riddle.jsonl, wordplay.jsonl
-                  (a movie/ and book/ folder get created when first sourced)
+  fact/           one file per canonical topic (space, animals, ocean, body,
+                  science, inventions, history, words, australia, ai)
+                  (movie/ and book/ get created when first sourced)
+decisions/        Jev question configs (`<type>.json`) and stored probability logs (`<type>-judgments.jsonl`)
+prompts/          checked-in generation prompts (e.g. `book-popover.md`, `author-popover.md`)
 dist/             all outputs, plus a README.md documenting each file's schema
 docs/             internal design notes, not user-facing
 ```
@@ -80,7 +90,7 @@ Every entry, every dataset, carries `rating`, `lang`, `source`. Quote datasets (
 
 **movie / book** — flat, same machinery. movie requires `quote, speaker, movie, rating, source`; book requires `quote, author, title, rating, source`.
 
-**puzzle / fact** — flat, same machinery. puzzle requires `question, category, difficulty, rating, source` (`answer` and `tags` optional). `category` is one of six canonical buckets (`logic, math, science, spatial, riddle, wordplay`); the finer label goes in `tags`. `difficulty` is `easy`/`medium`/`hard` (`DIFFICULTY_ORDER` in `common.py`) — orthogonal to `rating`. fact requires `fact, rating, source`.
+**puzzle / fact** — flat, same machinery. puzzle requires `question, category, difficulty, rating, source, source_url` (`answer` and `tags` optional; `max_length: 600`, `receipt_limit: 320`). `category` is one of six canonical buckets (`logic, math, science, spatial, riddle, wordplay`); the finer label goes in `tags`. `difficulty` is `easy`/`medium`/`hard` (`DIFFICULTY_ORDER` in `common.py`) — orthogonal to `rating`. fact requires `fact, category, rating, source, source_url` (`category` validated against `FACT_CATEGORIES`; `max_length: 200`, `receipt_limit: 140`).
 
 Entries are flat — no `{meta, payload}` envelope. The shared fields and type-specific fields sit at the same level, which keeps parsing trivial on constrained consumers (Pi Pico etc.); the envelope's only real win — a uniform `type` discriminator — is moot when each `dist/` file is type-homogeneous. Per-type config (required fields, primary text field, output filename, sort key) is the `TYPES` dict in `flat.py`. The full per-file schema with examples is [`dist/README.md`](dist/README.md) — keep that in sync when a schema changes.
 
@@ -94,7 +104,7 @@ uv run python src/build.py --no-fetch      # use committed clock sources/
 uv run python src/build.py --verify        # sanity-check the outputs
 ```
 
-Only the clock build fetches from the network (its two upstream CSVs). The tv/comic/movie/book builds only ever read committed `sources/<type>/*.jsonl` snapshots — scraping happens out of band (see below). The build is deterministic: a no-source-changed run produces a byte-identical diff. Every output is sorted.
+Only the clock build fetches from the network (its two upstream CSVs). Flat datasets only ever read committed `sources/<type>/*.jsonl` snapshots — scraping happens out of band (see below). The build is deterministic: a no-source-changed run produces a byte-identical diff. Every output is sorted.
 
 `dist/stats.json` aggregates per-dataset counts. An `--only` build merges into the existing file rather than dropping the other datasets' stats.
 
@@ -104,11 +114,11 @@ Only the clock build fetches from the network (its two upstream CSVs). The tv/co
 
 ```bash
 uv run python src/enrich_books.py            # fetch missing books from Open Library
-uv run python src/enrich_books.py --recheck  # force re-fetch every pair
-uv run python src/enrich_books.py --limit 20 # try first N (for testing)
+uv run python src/enrich_books.py --overrides --wiki-top 300
+uv run python src/enrich_authors.py --top 300
 ```
 
-Walks `dist/clock-quotes.json`, looks each unique book up against Open Library, writes `dist/books.json`. Idempotent — reruns skip what's already enriched. Misses go to `dist/books_misses.txt` (gitignored — working artifact). Design notes: [`docs/enrichment.md`](docs/enrichment.md).
+`enrich_books.py` walks `dist/clock-quotes.json`, applies `sources/clock/books_overrides.json`, fetches Open Library + Wikipedia metadata, and writes `dist/books.json` (sorted, preserving `blurb`/`tidbit`). `enrich_authors.py` mirrors it for `dist/authors.json` (keyed by author name). Both are idempotent; misses go to `dist/books_misses.txt` (gitignored). Design notes: [`docs/enrichment.md`](docs/enrichment.md).
 
 ## adding a source
 
@@ -120,28 +130,31 @@ Scrapers may use dependencies the build can't — they live in the `scrape` depe
 
 ## conventions
 
-- The build core (`build.py`, `clock.py`, `flat.py`, `common.py`) is stdlib-only — it reads committed snapshots, never the network for tv/comic/movie/book. The clock fetch uses `urllib`. Scrapers and `enrich_books.py` may take deps; add via `uv add` (`--group scrape` for scrapers).
+- The build core (`build.py`, `clock.py`, `flat.py`, `common.py`) is stdlib-only — it reads committed snapshots, never the network for flat datasets. The clock fetch uses `urllib`. Scrapers and `enrich_books.py` may take deps; add via `uv add` (`--group scrape` for scrapers).
+- Out-of-band curation and judging can use the local `ko` CLI (`ko fetch`, `ko llm`, `ko decide`). Keep `ko` calls out of the build core.
 - Snapshots in `sources/` are committed so the build reproduces offline.
 - Outputs stay deterministic and sorted.
 - One output format per dataset: JSON. (No jsonl/csv — a `--csv` flag is a one-function add if a consumer ever needs it.)
 - README is for users — short, direct, no internal narration. Internal design goes in `docs/`.
 - Voice for prose in this repo: short paragraphs, lowercase `##` headings, concrete > abstract, no buzzwords or marketing exclamation marks. Land the take in one sentence, hedges in one sentence, not a paragraph.
 
-## roadmap
+## backlog
 
-No half-finished features. In declining order of value-per-effort:
+Active priorities live in [`docs/handover.md`](docs/handover.md) — check there first. Longer-term items, parked until active work is done:
 
-1. **More tv/comic/movie/book sources.** The flat pipeline is built and proven on Bluey (tv) and Calvin and Hobbes (comic). Each new source is one scraper + one snapshot. Kids want more quotes — more kids' shows (`rating: "kids"`) is the obvious next move.
-2. **More puzzles, and fact sources.** Puzzles are at 98 hand-curated entries across six canonical categories (logic, math, science, spatial, riddle, wordplay), each tagged with `difficulty` and optional `tags` (`sources/puzzle/<category>.jsonl`). The build validates `category` against the six-bucket whitelist (`PUZZLE_CATEGORIES` in `flat.py`). `stats.json`/`index.json` expose `category_breakdown` and `difficulty_breakdown` (canonically ordered). Thinnest bucket is `wordplay` (10); `kids`-rated is 22/98; difficulty is 21 easy / 53 medium / 24 hard. Many carry provenance in `attribution` — a "puzzles with a history" thread (Gauss, Édouard Lucas, Josephus, Monty Hall / Marilyn vos Savant, and detective deductions from Conan Doyle, Chesterton, Poe, Christie-style). Longer entries use `\n` newlines to separate scene from question (preserved through `clean_text`, which collapses inline whitespace but keeps newlines). The `fact` type is still built but unsourced — a space-facts pool to replace chota's live `bootprint` API is the obvious first source. Don't bake selection (by-minute / by-day) into the data — that's a consumer concern.
-3. **`books_overrides.json` for top unmatched books.** Manual `(title, author) → OLID` for deep cuts OL search misses. Biggest gap: Murakami's *Blind Willow, Sleeping Woman* (42 quotes). Ten entries lifts clock-quote book coverage 3–5%. See [`docs/enrichment.md`](docs/enrichment.md).
-4. **Authors enrichment.** Mirror `enrich_books.py` — walk authors, fetch OL author records, write `authors.json`. Adds bio + photo per author.
-5. **Episode numbers for tv.** The Bluey source gives season + episode title but no `SxEy` number. A small title→number map (Bluey episodes are well documented) would let tv entries carry a proper `episode` field.
-6. **Kid-friendly blurbs via LLM.** Rewrite OL book descriptions for younger readers, grounded on the OL text + sample quotes. ~$3 one-time on a cheap model. Defer until the description gap actually bites.
+1. **Book quotes ("guess the book").** Public-domain classics via Gutendex (including pre-1928 P.G. Wodehouse Jeeves/Psmith/Blandings books — cheap via Helium/`ko llm` + Jev), a `sources/book/sources.json` registry, and an LLM-proposes / human-curates flow. Design note: [`docs/book-quotes.md`](docs/book-quotes.md).
+2. **More tv/comic/movie sources.** Each new source is one scraper + one snapshot. Bluey and Calvin and Hobbes are enough for now; add more kids' shows or movie quotes when chota's rotation feels thin.
+3. **Expand `books.json` blurb tail.** All 1,192 clock authors (100% of quotes) are in `authors.json` (`734` blurbs, `399` tidbits); `books.json` has `1,496` books (`218` blurbs, `56` tidbits). Run `--wiki-top 800` + Helium + Jev whenever you want deeper book-level blurb coverage.
+4. **Episode numbers for tv.** The Bluey source gives season + episode title but no `SxEy` number. A small title→number map would let tv entries carry a proper `episode` field.
+
+Don't bake selection (by-minute / by-day) into any dataset — that's a consumer concern.
 
 ## related references
 
+- [`docs/handover.md`](docs/handover.md) — current priorities, consumer context (`chota`), and acceptance criteria.
 - [`docs/sources.md`](docs/sources.md) — clock-source provenance, evaluated-and-rejected list, future candidates.
 - [`docs/build-notes.md`](docs/build-notes.md) — pipeline internals, how to add a source.
 - [`docs/enrichment.md`](docs/enrichment.md) — Open Library book enrichment, design decisions.
 - [`docs/themed-quotes.md`](docs/themed-quotes.md) — original design draft for the non-clock datasets; mostly superseded now that the flat pipeline is built.
+- [`docs/book-quotes.md`](docs/book-quotes.md) — "guess the book" book-quotes design note (ideation/parked): public-domain sourcing, the `sources/book/sources.json` registry, and the cheap LLM-proposes-human-curates workflow.
 - [`sources/README.md`](sources/README.md) — what's in `sources/` and where each snapshot comes from.

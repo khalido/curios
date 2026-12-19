@@ -173,9 +173,7 @@ array.
 
 ## puzzles.json — built
 
-Puzzles and riddles. Flat array. **98 entries**, all hand-curated. Longer
-puzzles use real `\n` newlines to separate the scene from the question (and the
-solution from any history note) — render them as line breaks.
+Puzzles and riddles. Flat array. **139 entries**, all with verified `source_url` links (public-domain Gutenberg books + sourced classics). Longer puzzles use real `\n` newlines — render them as line breaks. Consumers with tight layouts (like 80 mm thermal receipts) can filter by `question.length <= 320` (137 of 139 fit).
 
 - `category` — one of six canonical buckets: `logic`, `math`, `science`,
   `spatial`, `riddle`, `wordplay`. Filter on this.
@@ -209,38 +207,69 @@ solution from any history note) — render them as line breaks.
 ]
 ```
 
-## facts.json — planned
+## facts.json — built
 
-Short interesting facts. Flat array. `image` and `category` are optional.
+Short interesting facts. Flat array. Every entry carries a canonical `category` (`space`, `animals`, `ocean`, `body`, `science`, `inventions`, `history`, `words`, `australia`, `ai`) and a verified `source_url` to a primary or encyclopedic source. All entries fit within 140 characters (two 80 mm thermal receipt lines). `image` is optional.
 
 ```json
 [
   {
-    "fact": "A day on Venus is longer than its year — it rotates slower than it orbits the Sun.",
-    "category": "space",
-    "image": "https://…",
-    "rating": "family",
+    "fact": "A platypus shuts its eyes, ears, and nostrils underwater, tracking prey through 40,000 electric sensors in its bill.",
+    "category": "animals",
+    "rating": "kids",
     "lang": "en",
-    "source": "…"
+    "source": "australian-museum",
+    "source_url": "https://australian.museum/learn/animals/mammals/platypus/"
   }
 ]
 ```
 
 ## books.json — built
 
-Not a quote dataset — Open Library **metadata** enriching the books behind the
-clock dataset. Keyed by quote title; lookup is `books[quote.title]`. Roughly
-85% of clock-quote occurrences have an entry. See [`docs/enrichment.md`](../docs/enrichment.md).
+Not a quote dataset — Open Library + Wikipedia **metadata** enriching the books
+behind the clock dataset, keyed by quote title (`books[quote.title]`). **1,496
+entries** (~89.6% of clock-quote occurrences). Top books also carry short
+`ko-voice` popover fields (**218 `blurb`s**, **56 Jev-vetted `tidbit`s**) and
+`wikipedia_url`. Prompts live in `prompts/book-popover.md`; Jev rubric in
+`decisions/popover.json`. See [`docs/enrichment.md`](../docs/enrichment.md).
 
 ```json
 {
   "Slaughterhouse-Five": {
     "openlibrary_url": "https://openlibrary.org/works/OL98459W",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Slaughterhouse-Five",
     "cover_url": "https://covers.openlibrary.org/b/id/12727001-L.jpg",
     "author": "Kurt Vonnegut",
     "first_publish_year": 1968,
     "first_sentence": "All this happened, more or less.",
+    "blurb": "…",
+    "tidbit": "…",
     "description": "…"
+  }
+}
+```
+
+## authors.json — built
+
+Open Library + Wikipedia **metadata** for clock authors, keyed by author name
+(`authors[quote.author]`). Covers **all 1,192 clock authors** (100% of clock-quote
+occurrences), with `years`, `books_in_clock`, `wikipedia_url` (`938`),
+`openlibrary_url` (`1,138`), `photo_url` (74.6% of quotes), plus short
+`ko-voice` `blurb` (**734** entries, 77.6% of quotes) and Jev-vetted `tidbit`
+(**399** entries) for quote-clock popovers (`prompts/author-popover.md`).
+
+```json
+{
+  "John le Carré": {
+    "name": "John le Carré",
+    "quote_count": 10,
+    "books_in_clock": ["Tinker, Tailor, Soldier, Spy"],
+    "years": "1931–2020",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/John_le_Carr%C3%A9",
+    "openlibrary_url": "https://openlibrary.org/authors/OL19015A",
+    "photo_url": "https://…",
+    "blurb": "English spy novelist (1931–2020) whose morally grey Cold War thrillers include The Spy Who Came in from the Cold and The Little Drummer Girl.",
+    "tidbit": "Before writing full time, David Cornwell worked for both MI5 and MI6."
   }
 }
 ```

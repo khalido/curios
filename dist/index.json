@@ -11,10 +11,11 @@
       "shape": "keyed",
       "key": "HH:MM",
       "description": "Literary quotes that mention a time of day — for literary clocks.",
-      "total_entries": 4676,
+      "total_entries": 4685,
       "rating_breakdown": {
-        "family": 1324,
-        "unrated": 3352
+        "family": 1332,
+        "unrated": 3352,
+        "kids": 1
       },
       "fields": {
         "required": [
@@ -75,23 +76,23 @@
       "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/puzzles.json",
       "shape": "flat",
       "description": "Puzzles and riddles, with optional answers.",
-      "total_entries": 98,
+      "total_entries": 139,
       "rating_breakdown": {
-        "kids": 22,
-        "family": 76
+        "kids": 45,
+        "family": 94
       },
       "category_breakdown": {
-        "logic": 24,
-        "math": 23,
-        "science": 13,
-        "spatial": 13,
-        "riddle": 15,
-        "wordplay": 10
+        "logic": 28,
+        "math": 43,
+        "science": 14,
+        "spatial": 19,
+        "riddle": 22,
+        "wordplay": 13
       },
       "difficulty_breakdown": {
-        "easy": 21,
-        "medium": 53,
-        "hard": 24
+        "easy": 36,
+        "medium": 73,
+        "hard": 30
       },
       "fields": {
         "required": [
@@ -99,9 +100,43 @@
           "category",
           "difficulty",
           "rating",
-          "source"
+          "source",
+          "source_url"
         ],
         "text": "question"
+      }
+    },
+    "fact": {
+      "file": "facts.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/facts.json",
+      "shape": "flat",
+      "description": "Short interesting facts.",
+      "total_entries": 152,
+      "rating_breakdown": {
+        "family": 35,
+        "kids": 117
+      },
+      "category_breakdown": {
+        "space": 16,
+        "animals": 16,
+        "ocean": 18,
+        "body": 17,
+        "science": 17,
+        "inventions": 10,
+        "history": 13,
+        "words": 15,
+        "australia": 13,
+        "ai": 17
+      },
+      "fields": {
+        "required": [
+          "fact",
+          "category",
+          "rating",
+          "source",
+          "source_url"
+        ],
+        "text": "fact"
       }
     }
   },
@@ -111,7 +146,14 @@
       "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/books.json",
       "shape": "keyed",
       "key": "title",
-      "description": "Open Library metadata enriching the clock dataset, keyed by quote title."
+      "description": "Open Library + Wikipedia metadata, popover blurbs, and tidbits enriching the clock dataset, keyed by quote title."
+    },
+    "authors": {
+      "file": "authors.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/authors.json",
+      "shape": "keyed",
+      "key": "author",
+      "description": "Open Library + Wikipedia metadata, popover blurbs, and tidbits for clock authors, keyed by author name."
     }
   }
 }

@@ -9,7 +9,7 @@ dependencies = [
     "httpx>=0.28.1",
 ]
 
-# Scraping deps — used only by the one-off `sources/<type>/fetch_*.py`
+# Scraping deps — used only by the one-off `src/fetch_*.py`
 # scripts, never by the build. Install with `uv sync --group scrape`.
 [dependency-groups]
 scrape = [

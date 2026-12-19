@@ -9,7 +9,7 @@ Entries are flat — no `{meta, payload}` envelope. Every type shares the fields
 `source`, `rating`, `lang` at the top level; the rest are type-specific. Flat
 keeps the data trivial to parse on constrained consumers (Pi Pico etc.).
 
-There is no fetch step — scrapers (`sources/<type>/fetch_*.py`) produce the
+There is no fetch step — scrapers (`src/fetch_*.py`) produce the
 snapshots out of band; the build only reads them.
 
 Run via the `build.py` runner, or stand-alone:
@@ -35,6 +35,20 @@ from common import (
 # The six canonical puzzle categories. The finer label lives in `tags`. Kept
 # here (not common.py) because it's per-type config, like the rest of TYPES.
 PUZZLE_CATEGORIES = ["logic", "math", "science", "spatial", "riddle", "wordplay"]
+
+# Canonical fact categories — one pool across ten topics for daily briefs.
+FACT_CATEGORIES = [
+    "space",
+    "animals",
+    "ocean",
+    "body",
+    "science",
+    "inventions",
+    "history",
+    "words",
+    "australia",
+    "ai",
+]
 
 
 def _order_counts(counts: dict, order: list) -> dict:
@@ -88,17 +102,23 @@ TYPES = {
         # `category` is one of six canonical buckets (logic, math, science,
         # spatial, riddle, wordplay); finer labels go in the optional `tags`.
         # `difficulty` (easy/medium/hard) is orthogonal to `rating`.
-        "required": ["question", "category", "difficulty", "rating", "source"],
+        # `max_length` is a generous sanity cap — great puzzles can be long,
+        # and tight-layout consumers (e.g. 80 mm thermal receipts) filter by
+        # `receipt_limit` (320 chars) themselves.
+        "required": ["question", "category", "difficulty", "rating", "source", "source_url"],
         "categories": PUZZLE_CATEGORIES,
+        "max_length": 600,
+        "receipt_limit": 320,
         "sort": ("category", "difficulty", "question"),
     },
     "fact": {
         "text": "fact",
         "output": "facts.json",
-        "required": ["fact", "rating", "source"],
-        # `category` is optional for facts (unlike puzzles), so it's not in the
-        # sort key — sort on the one field every fact is guaranteed to carry.
-        "sort": ("fact",),
+        "required": ["fact", "category", "rating", "source", "source_url"],
+        "categories": FACT_CATEGORIES,
+        "max_length": 200,
+        "receipt_limit": 140,
+        "sort": ("category", "fact"),
     },
 }
 
@@ -143,8 +163,19 @@ def process(type_name: str):
                 sys.exit(
                     f"FAIL: {snapshot.name}:{lineno} bad category {raw.get('category')!r}"
                 )
+            url = raw.get("source_url")
+            if url is not None and (
+                not isinstance(url, str) or not url.startswith(("http://", "https://"))
+            ):
+                sys.exit(f"FAIL: {snapshot.name}:{lineno} bad source_url {url!r}")
 
             raw[text_field] = clean_text(raw[text_field])
+            max_len = cfg.get("max_length")
+            if max_len and len(raw[text_field]) > max_len:
+                sys.exit(
+                    f"FAIL: {snapshot.name}:{lineno} {text_field} length "
+                    f"{len(raw[text_field])} exceeds max_length {max_len}"
+                )
             key = normalize_for_key(raw[text_field])[:120]
             if key in seen:
                 drops["duplicates"] += 1
@@ -184,6 +215,22 @@ def stats(type_name: str, entries: list[dict], kept_by_source: dict, drops: dict
         )
     if difficulty_counts:
         st["difficulty_breakdown"] = _order_counts(difficulty_counts, DIFFICULTY_ORDER)
+    cfg = TYPES[type_name]
+    if entries:
+        text_field = cfg["text"]
+        lengths = sorted(len(e[text_field]) for e in entries)
+        length_stats = {
+            "min": lengths[0],
+            "median": lengths[len(lengths) // 2],
+            "max": lengths[-1],
+        }
+        receipt_limit = cfg.get("receipt_limit")
+        if receipt_limit:
+            length_stats["receipt_limit"] = receipt_limit
+            length_stats["within_receipt_limit"] = sum(
+                1 for n in lengths if n <= receipt_limit
+            )
+        st["text_length"] = length_stats
     return st
 
 
@@ -228,6 +275,18 @@ def verify(type_name: str) -> None:
         allowed_cats = cfg.get("categories")
         if allowed_cats and e.get("category") not in allowed_cats:
             sys.exit(f"FAIL: {path.name}[{i}] bad category {e.get('category')!r}")
+        url = e.get("source_url")
+        if url is not None and (
+            not isinstance(url, str) or not url.startswith(("http://", "https://"))
+        ):
+            sys.exit(f"FAIL: {path.name}[{i}] bad source_url {url!r}")
+        max_len = cfg.get("max_length")
+        text_field = cfg["text"]
+        if max_len and len(e[text_field]) > max_len:
+            sys.exit(
+                f"FAIL: {path.name}[{i}] {text_field} length "
+                f"{len(e[text_field])} exceeds max_length {max_len}"
+            )
     print(f"{type_name} verify ok — {len(data)} entries")
 
 

@@ -1,0 +1,38 @@
+{
+  "type": "puzzle",
+  "model": "jev",
+  "questions": [
+    {
+      "id": "fair_puzzle",
+      "kind": "yes_no",
+      "question": "Is this a fair puzzle where the answer follows from the question and everyday or school knowledge, without the answer inventing an unmentioned detail about the scene?",
+      "fields": ["question", "answer"],
+      "keep": 0.75,
+      "drop": 0.25
+    },
+    {
+      "id": "one_clear_answer",
+      "kind": "yes_no",
+      "question": "Does this puzzle have one clear, logical answer rather than a vague stretch or arbitrary guess?",
+      "fields": ["question", "answer"],
+      "keep": 0.75,
+      "drop": 0.25
+    },
+    {
+      "id": "no_diagram_needed",
+      "kind": "yes_no",
+      "question": "Can a reader understand and solve this puzzle from the text alone without seeing a diagram or picture?",
+      "fields": ["question"],
+      "keep": 0.75,
+      "drop": 0.25
+    },
+    {
+      "id": "kid_10yo_fit",
+      "kind": "yes_no",
+      "question": "Could a curious 10-year-old engage with this puzzle and follow the answer?",
+      "fields": ["question", "answer"],
+      "keep": 0.70,
+      "drop": 0.25
+    }
+  ]
+}

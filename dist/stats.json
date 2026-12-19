@@ -1,22 +1,12 @@
 {
   "clock": {
-    "total_entries": 4676,
-    "minutes_covered": 1431,
+    "total_entries": 4685,
+    "minutes_covered": 1440,
     "minutes_total": 1440,
-    "coverage_pct": 99.38,
-    "missing_minutes": [
-      "01:41",
-      "04:44",
-      "05:31",
-      "06:06",
-      "06:07",
-      "06:18",
-      "12:31",
-      "12:34",
-      "19:44"
-    ],
+    "coverage_pct": 100.0,
+    "missing_minutes": [],
     "distribution": {
-      "single": 249,
+      "single": 258,
       "two": 545,
       "three_plus": 637,
       "more_than_five": 109,
@@ -45,12 +35,14 @@
       ]
     },
     "rating_breakdown": {
-      "family": 1324,
-      "unrated": 3352
+      "family": 1332,
+      "unrated": 3352,
+      "kids": 1
     },
     "by_source": {
       "johannesne": 3459,
-      "scifi-fantasy": 1217
+      "scifi-fantasy": 1217,
+      "curios-gaps": 9
     },
     "build_drops": {
       "johannesne": {
@@ -60,7 +52,8 @@
       "scifi-fantasy": {
         "duplicates": 177,
         "malformed": 6
-      }
+      },
+      "curios-gaps": {}
     },
     "split_failures": 0,
     "sources": [
@@ -82,7 +75,12 @@
     "rating_breakdown": {
       "kids": 89
     },
-    "build_drops": {}
+    "build_drops": {},
+    "text_length": {
+      "min": 12,
+      "median": 65,
+      "max": 233
+    }
   },
   "comic": {
     "total_entries": 122,
@@ -92,31 +90,107 @@
     "rating_breakdown": {
       "family": 122
     },
-    "build_drops": {}
+    "build_drops": {},
+    "text_length": {
+      "min": 26,
+      "median": 230,
+      "max": 1210
+    }
   },
   "puzzle": {
-    "total_entries": 98,
+    "total_entries": 139,
     "by_source": {
-      "curios-opus-4.7": 58,
-      "curios-opus-4.8": 40
+      "curios-opus-4.7": 51,
+      "curios-opus-4.8": 37,
+      "gutenberg-dudeney-amusements": 24,
+      "gutenberg-dudeney-canterbury": 10,
+      "gutenberg-carroll-tangled-tale": 7,
+      "gutenberg-book-of-riddles": 10
     },
     "rating_breakdown": {
-      "kids": 22,
-      "family": 76
+      "kids": 45,
+      "family": 94
     },
     "build_drops": {},
     "category_breakdown": {
-      "logic": 24,
-      "math": 23,
-      "science": 13,
-      "spatial": 13,
-      "riddle": 15,
-      "wordplay": 10
+      "logic": 28,
+      "math": 43,
+      "science": 14,
+      "spatial": 19,
+      "riddle": 22,
+      "wordplay": 13
     },
     "difficulty_breakdown": {
-      "easy": 21,
-      "medium": 53,
-      "hard": 24
+      "easy": 36,
+      "medium": 73,
+      "hard": 30
+    },
+    "text_length": {
+      "min": 20,
+      "median": 167,
+      "max": 334,
+      "receipt_limit": 320,
+      "within_receipt_limit": 137
+    }
+  },
+  "fact": {
+    "total_entries": 152,
+    "by_source": {
+      "riemannhypothesissolved": 1,
+      "flywire": 1,
+      "arxiv": 2,
+      "openai": 1,
+      "github-shopify": 1,
+      "deepmind": 6,
+      "nobelprize": 1,
+      "anthropic": 1,
+      "mit-news": 1,
+      "nasa-jpl": 1,
+      "vesuvius-challenge": 1,
+      "australian-museum": 7,
+      "britannica": 40,
+      "smithsonian": 11,
+      "geoscience-australia": 1,
+      "csiro": 7,
+      "bom": 1,
+      "unesco": 3,
+      "parks-australia": 1,
+      "cleveland-clinic": 2,
+      "nih": 9,
+      "medlineplus": 1,
+      "british-museum": 2,
+      "lemelson-mit": 2,
+      "noaa": 16,
+      "nist": 2,
+      "cern": 1,
+      "usgs": 1,
+      "nasa": 14,
+      "esa": 2,
+      "merriam-webster": 12
+    },
+    "rating_breakdown": {
+      "family": 35,
+      "kids": 117
+    },
+    "build_drops": {},
+    "category_breakdown": {
+      "space": 16,
+      "animals": 16,
+      "ocean": 18,
+      "body": 17,
+      "science": 17,
+      "inventions": 10,
+      "history": 13,
+      "words": 15,
+      "australia": 13,
+      "ai": 17
+    },
+    "text_length": {
+      "min": 56,
+      "median": 114,
+      "max": 138,
+      "receipt_limit": 140,
+      "within_receipt_limit": 152
     }
   }
 }

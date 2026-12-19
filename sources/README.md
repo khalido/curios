@@ -14,6 +14,8 @@ pair, the scraper kept so the scrape is reproducible.
 | --- | ---: | --- | --- |
 | [`johannesne.csv`](clock/johannesne.csv) | ~3,600 | ✅ | Pipe-separated CSV: `time \| time_phrase \| quote \| title \| author \| nsfw`. From [JohannesNE/literature-clock](https://github.com/JohannesNE/literature-clock) — the canonical, actively-maintained literary-clock dataset. |
 | [`scifi-fantasy.csv`](clock/scifi-fantasy.csv) | ~1,400 | ✅ | Same shape as JohannesNE, RFC 4180 quoted. From [brianpipa/literaryclock-scifi-fantasy](https://github.com/brianpipa/literaryclock-scifi-fantasy) — a focused sci-fi/fantasy curation. ~87% not in JohannesNE. |
+| [`curios-gaps.jsonl`](clock/curios-gaps.jsonl) | 9 | ✅ | Verified literary, poetry, memoir, and diary quotes filling the final 9 empty minutes to bring clock coverage to 1,440/1,440 (100%). |
+| [`books_overrides.json`](clock/books_overrides.json) | 6 | ✅ (enrich) | Manual `title → Open Library work ID` overrides for top unmatched books (Murakami, Archer, P.D. James, etc.) read by `src/enrich_books.py`. |
 | [`urdu.jsonl`](clock/urdu.jsonl) | 34 | ❌ parked | Hand-curated Urdu shers, verified against [Rekhta.org](https://www.rekhta.org/). Bucketed by time-of-day. Not yet wired into the build — see the mapping below. |
 | [`guardian-2011.csv`](clock/guardian-2011.csv) | 935 | ❌ historical | The original Guardian 2011 crowd-sourced list. Long since absorbed by JohannesNE; preserved in case the Guardian takes the [page](https://www.theguardian.com/books/table/2011/apr/21/literary-clock) down. Produced by `src/fetch_guardian.py`. |
 
@@ -35,27 +37,35 @@ The build picks up every `*.jsonl` in `tv/` automatically. A `movie/` and `book/
 
 ## puzzle/
 
-Hand-curated, not scraped. Each file is one canonical `category`, drafted
-against a shared family brief (curious kids 10+, science-and-mysteries
-leanings, leans into discussion-starters and the occasional laugh). No
-fetcher — edit the JSONL by hand to grow the pool. The build globs every
-`*.jsonl` here regardless of filename, so the `category` field inside each
-entry is what matters; the per-category files are just for tidiness.
+One file per canonical `category`. The build globs every `*.jsonl` here regardless of filename, validates `category` against `PUZZLE_CATEGORIES`, enforces `source_url` and `max_length: 600`, and records receipt-fit counts (≤320 chars) in `dist/stats.json`.
 
-Every entry carries a `category` (one of the six below), a `difficulty`
-(`easy`/`medium`/`hard`, independent of `rating`), and an optional `tags`
-array holding the finer label (`trap`, `mystery`, `knights-knaves`, `anagram`,
-`geometry`, …). `source` records the curation batch + drafting model:
-`curios-opus-4.7` for the original 58, `curios-opus-4.8` for the later 40.
+Sources: **51 public-domain Project Gutenberg puzzles** — Henry Dudeney (*Amusements in Mathematics* `#16713`, *The Canterbury Puzzles* `#27635`), Lewis Carroll (*A Tangled Tale* `#29042`), and *The Book of Riddles* (`#36571`) — plus **88 tightened classics** (`curios-opus-4.7` / `curios-opus-4.8`) backfilled with verified reference `source_url`s. Every entry carries `difficulty` (`easy`/`medium`/`hard`), `answer`, and `source_url`.
 
 | File (category) | Rows | Description |
 | --- | ---: | --- |
-| [`logic.jsonl`](puzzle/logic.jsonl) | 24 | Logic puzzles (knights/knaves, three-hats, 12 coins, Tower of Hanoi, the Josephus circle), lateral thinking (monk on the mountain, the walking bus driver), and detective deductions with real provenance (Holmes's silent dog, Father Brown, Poe, Christie-style). |
-| [`math.jsonl`](puzzle/math.jsonl) | 23 | Counter-intuitive math: traps (bat-and-ball, snail-in-well, widgets), counting (chessboard squares, MISSISSIPPI, the young-Gauss sum), water-pouring jugs, the wine-and-water mix, probability (Monty Hall / vos Savant, birthday paradox). |
-| [`science.jsonl`](puzzle/science.jsonl) | 13 | "Why does X happen" science questions — sky blue, ice floats, the boat-and-rock water level, why stars twinkle, the penny myth, helium balloon in a car. |
-| [`spatial.jsonl`](puzzle/spatial.jsonl) | 13 | Visualisation and geometry — painted cubes, ant on a cube/can, the nine-dots and mutilated-chessboard classics, clock angles, Möbius strip. |
-| [`riddle.jsonl`](puzzle/riddle.jsonl) | 15 | The Sphinx and Bilbo-style "what am I" riddles (candle, echo, shadow, river, egg, stamp, hole, clock, shirt). |
-| [`wordplay.jsonl`](puzzle/wordplay.jsonl) | 10 | Word tricks and anagrams (SHORT → SHORTER, QUEUE, TYPEWRITER, LISTEN → SILENT, bookkeeper). |
+| [`logic.jsonl`](puzzle/logic.jsonl) | 28 | Logic, kinship, river/pulley crossings, knights/knaves, hats, and detective deductions (Dudeney, Carroll, Smullyan, Conan Doyle, classics). |
+| [`math.jsonl`](puzzle/math.jsonl) | 43 | Counter-intuitive math, rates, clocks, counting, probability, and classic Dudeney/Carroll arithmetic problems. |
+| [`science.jsonl`](puzzle/science.jsonl) | 14 | "Why does X happen" physics, astronomy, and everyday science puzzles (plus Dudeney's *Carpenter's Puzzle*). |
+| [`spatial.jsonl`](puzzle/spatial.jsonl) | 19 | Visualisation, geometry, packing, and unfolding (*The Spider and the Fly*, painted cubes, Möbius strip, nine dots, bookworm). |
+| [`riddle.jsonl`](puzzle/riddle.jsonl) | 22 | 10 verbatim 19th-century verse riddles from Gutenberg's *The Book of Riddles* plus 12 classic folk riddles. |
+| [`wordplay.jsonl`](puzzle/wordplay.jsonl) | 13 | Anagrams, keyboard/letter tricks, Dudeney's *Paradox Party* wordplay, and Carroll's *The Pigs*. |
+
+## fact/
+
+One file per canonical topic (`FACT_CATEGORIES` in `src/flat.py`). Every entry is one concrete sentence under 140 characters (fits two lines on an 80 mm thermal receipt) with an HTTP-verified `source_url` to a primary or encyclopedic source (NASA, NOAA, Britannica, Smithsonian, Australian Museum, CSIRO, NIH, Merriam-Webster, Nobel Prize, DeepMind, arXiv, etc.) and vetted by Jev via `src/judge.py`.
+
+| File (category) | Description |
+| --- | --- |
+| `space.jsonl` | Planetary extremes, moons, spacecraft, and orbital physics (NASA, ESA, Britannica). |
+| `animals.jsonl` | Surprising animal biology, senses, and behaviour (Australian Museum, Smithsonian, Britannica). |
+| `ocean.jsonl` | Deep sea, currents, reefs, and marine life (NOAA, Smithsonian, CSIRO, Britannica). |
+| `body.jsonl` | Human anatomy, senses, and biology (NIH, MedlinePlus, Cleveland Clinic, Britannica). |
+| `science.jsonl` | Physics, chemistry, materials, and measurement (CERN, NIST, CSIRO, USGS, Britannica). |
+| `inventions.jsonl` | Real origins of everyday inventions (Smithsonian, Lemelson-MIT, Britannica). |
+| `history.jsonl` | Vivid, verified historical milestones (Britannica, British Museum, UNESCO). |
+| `words.jsonl` | Word origins, writing systems, and language facts (Merriam-Webster, Britannica). |
+| `australia.jsonl` | Australian wildlife, geology, and science (Australian Museum, CSIRO, Geoscience Australia, Parks Australia, BOM). |
+| `ai.jsonl` | Real things AI has done — verified proofs, lab discoveries, robotics, and science milestones. |
 
 ## urdu bucket → HH:MM mapping
 

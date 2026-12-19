@@ -1,0 +1,30 @@
+{
+  "type": "fact",
+  "model": "jev",
+  "questions": [
+    {
+      "id": "worth_reading",
+      "kind": "yes_no",
+      "question": "Is this fact genuinely interesting or illuminating — something a curious adult or 10-year-old would actually want to read and remember, rather than dry textbook filler?",
+      "fields": ["fact"],
+      "keep": 0.75,
+      "drop": 0.25
+    },
+    {
+      "id": "concrete_claim",
+      "kind": "yes_no",
+      "question": "Does this state one specific, concrete verifiable fact rather than a vague generalization or opinion?",
+      "fields": ["fact"],
+      "keep": 0.75,
+      "drop": 0.25
+    },
+    {
+      "id": "supported_by_excerpt",
+      "kind": "yes_no",
+      "question": "Does the excerpt directly state or confirm the exact claim made in fact?",
+      "fields": ["fact", "excerpt"],
+      "keep": 0.80,
+      "drop": 0.30
+    }
+  ]
+}

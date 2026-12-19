@@ -1,11 +1,13 @@
 """Build runner — produces every quote dataset in `dist/`.
 
-Each quote type has its own pipeline:
+Each dataset has its own pipeline:
   - clock  → dist/clock-quotes.json   (minute-keyed, src/clock.py)
   - tv     → dist/tv-quotes.json      (flat, src/flat.py)
   - movie  → dist/movie-quotes.json   (flat, src/flat.py)
   - book   → dist/book-quotes.json    (flat, src/flat.py)
   - comic  → dist/comic-quotes.json   (flat, src/flat.py)
+  - puzzle → dist/puzzles.json        (flat, src/flat.py)
+  - fact   → dist/facts.json          (flat, src/flat.py)
 
 `dist/stats.json` aggregates coverage and counts for every type.
 
@@ -94,19 +96,29 @@ def build_index(all_stats: dict) -> dict:
         "stats_url": RAW_BASE + "stats.json",
         "datasets": datasets,
     }
-    # books.json is an optional companion to the clock dataset, produced by
-    # enrich_books.py (not the build) — list it when present so consumers can
-    # discover it, but keep it out of `datasets` (it's metadata, not a quote set).
+    # books.json and authors.json are optional companions to the clock dataset,
+    # produced by enrich_books.py / enrich_authors.py (not the build) — list
+    # whichever exist so consumers can discover them for popovers, while
+    # keeping them out of `datasets` (metadata, not quote sets).
+    companions: dict[str, dict] = {}
     if (DIST_DIR / "books.json").exists():
-        index["companions"] = {
-            "books": {
-                "file": "books.json",
-                "url": RAW_BASE + "books.json",
-                "shape": "keyed",
-                "key": "title",
-                "description": "Open Library metadata enriching the clock dataset, keyed by quote title.",
-            }
+        companions["books"] = {
+            "file": "books.json",
+            "url": RAW_BASE + "books.json",
+            "shape": "keyed",
+            "key": "title",
+            "description": "Open Library + Wikipedia metadata, popover blurbs, and tidbits enriching the clock dataset, keyed by quote title.",
         }
+    if (DIST_DIR / "authors.json").exists():
+        companions["authors"] = {
+            "file": "authors.json",
+            "url": RAW_BASE + "authors.json",
+            "shape": "keyed",
+            "key": "author",
+            "description": "Open Library + Wikipedia metadata, popover blurbs, and tidbits for clock authors, keyed by author name.",
+        }
+    if companions:
+        index["companions"] = companions
     return index
 
 

@@ -1,0 +1,30 @@
+{
+  "type": "popover",
+  "model": "jev",
+  "questions": [
+    {
+      "id": "grounded",
+      "kind": "yes_no",
+      "question": "Does the excerpt directly state or support the claim in tidbit?",
+      "fields": ["tidbit", "excerpt"],
+      "keep": 0.75,
+      "drop": 0.40
+    },
+    {
+      "id": "cool_hook",
+      "kind": "yes_no",
+      "question": "Would this tidbit make a curious reader say 'oh, that's cool' or want to read the book/author — rather than dry publication trivia like release dates, sales figures, chapter layout, tour timing, or award nominations?",
+      "fields": ["tidbit"],
+      "keep": 0.70,
+      "drop": 0.35
+    },
+    {
+      "id": "inviting_blurb",
+      "kind": "yes_no",
+      "question": "Does this blurb make a curious reader want to check out the book or author — giving a clear sense of the vibe and appeal — rather than dry encyclopedia bio or generic publisher hype?",
+      "fields": ["blurb"],
+      "keep": 0.70,
+      "drop": 0.35
+    }
+  ]
+}

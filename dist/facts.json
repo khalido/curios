@@ -1,0 +1,1218 @@
+[
+  {
+    "fact": "A 17-million-line Lean proof of the Riemann Hypothesis spans 175,187 modules and was verified by five independent checkers.",
+    "category": "ai",
+    "rating": "family",
+    "source": "riemannhypothesissolved",
+    "source_url": "https://riemannhypothesissolved.com/status/",
+    "lang": "en"
+  },
+  {
+    "fact": "AI helped neuroscientists map the first complete adult fruit fly brain: nearly 140,000 neurons wired by over 50 million synapses.",
+    "category": "ai",
+    "rating": "kids",
+    "source": "flywire",
+    "source_url": "https://flywire.ai/",
+    "lang": "en"
+  },
+  {
+    "fact": "AI vision software called MaskTerial spots atom-thin flakes under a microscope that take human physicists hours to find by eye.",
+    "category": "ai",
+    "rating": "family",
+    "source": "arxiv",
+    "source_url": "https://arxiv.org/abs/2412.09333",
+    "lang": "en"
+  },
+  {
+    "fact": "About 10,000 AI agents worked in parallel to help find a new solution to the classic Navier–Stokes fluid equations.",
+    "category": "ai",
+    "rating": "family",
+    "source": "openai",
+    "source_url": "https://openai.com/index/navier-stokes-solution/",
+    "lang": "en"
+  },
+  {
+    "fact": "An AI loop ran ~100 overnight experiments on Shopify's page renderer, making it 53% faster while all 974 tests still passed.",
+    "category": "ai",
+    "rating": "family",
+    "source": "github-shopify",
+    "source_url": "https://github.com/Shopify/liquid/pull/2056",
+    "lang": "en"
+  },
+  {
+    "fact": "DeepMind and EPFL trained an AI to sculpt superheated fusion plasma inside a tokamak reactor, adjusting magnets 10,000 times a second.",
+    "category": "ai",
+    "rating": "family",
+    "source": "deepmind",
+    "source_url": "https://deepmind.google/blog/accelerating-fusion-science-through-learned-plasma-control/",
+    "lang": "en"
+  },
+  {
+    "fact": "DeepMind's AlphaFold2 predicted the 3D shapes of over 200 million proteins—nearly all known to science—winning the 2024 Chemistry Nobel.",
+    "category": "ai",
+    "rating": "kids",
+    "source": "nobelprize",
+    "source_url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+    "lang": "en"
+  },
+  {
+    "fact": "DeepMind's AlphaProof and AlphaGeometry 2 solved 4 of 6 International Math Olympiad problems, reaching human silver-medal level.",
+    "category": "ai",
+    "rating": "kids",
+    "source": "deepmind",
+    "source_url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/",
+    "lang": "en"
+  },
+  {
+    "fact": "DeepMind's AlphaTensor AI found a faster way to multiply 4×4 matrices, breaking a 50-year-old math record set in 1969.",
+    "category": "ai",
+    "rating": "family",
+    "source": "deepmind",
+    "source_url": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+    "lang": "en"
+  },
+  {
+    "fact": "DeepMind's GraphCast AI forecasts 10 days of global weather in under a minute, beating traditional supercomputer models on 90% of targets.",
+    "category": "ai",
+    "rating": "kids",
+    "source": "deepmind",
+    "source_url": "https://deepmind.google/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/",
+    "lang": "en"
+  },
+  {
+    "fact": "DeepMind's Ithaca AI restores missing words in 2,500-year-old damaged Greek stone inscriptions and dates them within 30 years.",
+    "category": "ai",
+    "rating": "kids",
+    "source": "deepmind",
+    "source_url": "https://deepmind.google/blog/predicting-the-past-with-ithaca/",
+    "lang": "en"
+  },
+  {
+    "fact": "In 2016, AlphaGo played \"Move 37\" against world champion Lee Sedol—a move so unexpected humans put its odds at 1 in 10,000.",
+    "category": "ai",
+    "rating": "kids",
+    "source": "deepmind",
+    "source_url": "https://deepmind.google/research/alphago/",
+    "lang": "en"
+  },
+  {
+    "fact": "In 24 hours, 100 AI agents scanned 600 billion DNA bases and predicted a new protein family confirmed on its first lab test.",
+    "category": "ai",
+    "rating": "family",
+    "source": "anthropic",
+    "source_url": "https://www.anthropic.com/conjectures",
+    "lang": "en"
+  },
+  {
+    "fact": "MIT researchers used a neural network to screen millions of molecules and discover halicin, an antibiotic that kills superbugs.",
+    "category": "ai",
+    "rating": "kids",
+    "source": "mit-news",
+    "source_url": "https://news.mit.edu/2020/artificial-intelligence-identifies-new-antibiotic-0220",
+    "lang": "en"
+  },
+  {
+    "fact": "NASA's Mars Perseverance rover uses onboard AI called AutoNav to steer around boulders and craters without waiting for Earth.",
+    "category": "ai",
+    "rating": "kids",
+    "source": "nasa-jpl",
+    "source_url": "https://www.jpl.nasa.gov/news/nasas-self-driving-perseverance-mars-rover-takes-the-wheel/",
+    "lang": "en"
+  },
+  {
+    "fact": "Researchers trained a robot arm with AI to peel atom-thin crystal flakes off tape faster and more reliably than human hands.",
+    "category": "ai",
+    "rating": "kids",
+    "source": "arxiv",
+    "source_url": "https://arxiv.org/abs/2411.06891",
+    "lang": "en"
+  },
+  {
+    "fact": "Using 3D X-rays and AI to spot faint ink, researchers read a 2,000-year-old charred Herculaneum scroll without unrolling it.",
+    "category": "ai",
+    "rating": "kids",
+    "source": "vesuvius-challenge",
+    "source_url": "https://scrollprize.org/",
+    "lang": "en"
+  },
+  {
+    "fact": "A blue-lined octopus stays pale and camouflaged until threatened, flashing bright blue rings to warn of its deadly venom.",
+    "category": "animals",
+    "rating": "family",
+    "source": "australian-museum",
+    "source_url": "https://australian.museum/learn/animals/molluscs/blue-lined-octopus/",
+    "lang": "en"
+  },
+  {
+    "fact": "A bombardier beetle mixes two stored chemicals inside an abdominal chamber to fire a boiling, 100 °C spray at predators.",
+    "category": "animals",
+    "rating": "family",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/bombardier-beetle",
+    "lang": "en"
+  },
+  {
+    "fact": "A platypus shuts its eyes, ears, and nostrils underwater, tracking prey through 40,000 electric sensors in its bill.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "australian-museum",
+    "source_url": "https://australian.museum/learn/animals/mammals/platypus/",
+    "lang": "en"
+  },
+  {
+    "fact": "A ruby-throated hummingbird can fly backward, and its heart jumps from 225 beats a minute at rest to over 1,200 in flight.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "smithsonian",
+    "source_url": "https://nationalzoo.si.edu/animals/ruby-throated-hummingbird",
+    "lang": "en"
+  },
+  {
+    "fact": "About 80% of a superb lyrebird's song is mimicry, copying chainsaws, car engines, dog barks, and other birds.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "australian-museum",
+    "source_url": "https://australian.museum/learn/animals/birds/superb-lyrebird/",
+    "lang": "en"
+  },
+  {
+    "fact": "An echidna is an egg-laying mammal whose sharp defensive spines are actually stiffened, modified hairs.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "australian-museum",
+    "source_url": "https://australian.museum/learn/animals/mammals/short-beaked-echidna/",
+    "lang": "en"
+  },
+  {
+    "fact": "An electric eel stacks thousands of muscle-like cells like batteries to deliver 600-to-1,000-volt shocks.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/electric-eel",
+    "lang": "en"
+  },
+  {
+    "fact": "An octopus has three hearts and copper-based blood that turns bright blue when it carries oxygen.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/octopus-mollusk",
+    "lang": "en"
+  },
+  {
+    "fact": "Archerfish knock insects off overhanging branches with water jets, adjusting their aim for how water bends light.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/archer-fish",
+    "lang": "en"
+  },
+  {
+    "fact": "Despite necks over six feet long, giraffes have only seven neck bones—the exact same count as humans.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/giraffe",
+    "lang": "en"
+  },
+  {
+    "fact": "Honeybees perform a figure-eight waggle dance inside dark hives to tell nestmates the angle and distance to flowers from the sun.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/honeybee",
+    "lang": "en"
+  },
+  {
+    "fact": "Leafcutter ants don't eat the leaves they haul underground; they chew them into compost to farm their own fungus crop.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/leafcutter-ant",
+    "lang": "en"
+  },
+  {
+    "fact": "Polar bears have black skin under clear, hollow fur that scatters sunlight to look white and traps air for warmth.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/story/why-are-polar-bears-white",
+    "lang": "en"
+  },
+  {
+    "fact": "Sea otters lack blubber, staying warm with the densest fur on Earth—up to a million hairs per square inch.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/sea-otter",
+    "lang": "en"
+  },
+  {
+    "fact": "Sperm whales are Earth's loudest animals, firing 230-decibel sonar clicks to hunt squid in total darkness.",
+    "category": "animals",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/sperm-whale",
+    "lang": "en"
+  },
+  {
+    "fact": "Vampire bats use infrared heat sensors on their faces to spot warm blood vessels beneath a sleeping animal's skin.",
+    "category": "animals",
+    "rating": "family",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/vampire-bat",
+    "lang": "en"
+  },
+  {
+    "fact": "A platypus dives with eyes, ears, and nostrils shut, hunting shrimp by sensing muscle electricity with its bill.",
+    "category": "australia",
+    "rating": "kids",
+    "source": "australian-museum",
+    "source_url": "https://australian.museum/learn/animals/mammals/platypus/",
+    "lang": "en"
+  },
+  {
+    "fact": "About 80% of a superb lyrebird's song is mimicry, copying kookaburras, dog barks, camera shutters, and even chainsaws.",
+    "category": "australia",
+    "rating": "kids",
+    "source": "australian-museum",
+    "source_url": "https://australian.museum/learn/animals/birds/superb-lyrebird/",
+    "lang": "en"
+  },
+  {
+    "fact": "Australia drifts north about 7 cm a year, forcing officials to shift the nation's map coordinates 1.8 metres northeast for 2020.",
+    "category": "australia",
+    "rating": "kids",
+    "source": "geoscience-australia",
+    "source_url": "https://www.ga.gov.au/news/news-archive/australia-officially-moves-1.8-metres-northeast",
+    "lang": "en"
+  },
+  {
+    "fact": "CSIRO and the Reserve Bank invented plastic polymer banknotes, releasing the world's first in Australia in 1988.",
+    "category": "australia",
+    "rating": "kids",
+    "source": "csiro",
+    "source_url": "https://www.csiropedia.csiro.au/polymer-banknotes/",
+    "lang": "en"
+  },
+  {
+    "fact": "CSIRO radio astronomers built key fast-Wi-Fi tech in the 1990s by turning space-signal math onto indoor radio echoes.",
+    "category": "australia",
+    "rating": "kids",
+    "source": "csiro",
+    "source_url": "https://csiropedia.csiro.au/wireless-lans/",
+    "lang": "en"
+  },
+  {
+    "fact": "CSIRO's 64-metre Parkes dish received the live Apollo 11 moonwalk TV feed in 1969, watched by 600 million people worldwide.",
+    "category": "australia",
+    "rating": "kids",
+    "source": "csiro",
+    "source_url": "https://csiropedia.csiro.au/parkes-radio-telescope-and-the-apollo-11-moon-landing/",
+    "lang": "en"
+  },
+  {
+    "fact": "Each spring over the Gulf of Carpentaria, Morning Glory roll clouds stretch up to 1,000 km long and race at 60 km/h.",
+    "category": "australia",
+    "rating": "kids",
+    "source": "bom",
+    "source_url": "https://media.bom.gov.au/social/blog/2129/meet-the-locals-when-the-weather-gives-the-place-character/",
+    "lang": "en"
+  },
+  {
+    "fact": "Echidnas lay eggs and have no nipples, so a baby puggle laps milk oozing straight from skin patches on its mother's belly.",
+    "category": "australia",
+    "rating": "kids",
+    "source": "australian-museum",
+    "source_url": "https://australian.museum/learn/animals/mammals/short-beaked-echidna/",
+    "lang": "en"
+  },
+  {
+    "fact": "Eucalyptus trees near Kalgoorlie pull microscopic gold particles—a fifth as wide as a hair—from deep underground into their leaves.",
+    "category": "australia",
+    "rating": "kids",
+    "source": "csiro",
+    "source_url": "https://csiropedia.csiro.au/gilding-the-gum-tree-scientists-strike-gold-in-leaves/",
+    "lang": "en"
+  },
+  {
+    "fact": "K'gari, the world's largest sand island, grows tall rainforests directly out of its sand dunes.",
+    "category": "australia",
+    "rating": "kids",
+    "source": "unesco",
+    "source_url": "https://whc.unesco.org/en/list/630/",
+    "lang": "en"
+  },
+  {
+    "fact": "Like an iceberg, most of Uluru sits hidden—its massive rock slabs extend up to 6 kilometres underground.",
+    "category": "australia",
+    "rating": "kids",
+    "source": "parks-australia",
+    "source_url": "https://parksaustralia.gov.au/uluru/discover/nature/geology/",
+    "lang": "en"
+  },
+  {
+    "fact": "Western Australia's Shark Bay hosts living stromatolites—microbe colonies representing some of Earth's oldest life forms.",
+    "category": "australia",
+    "rating": "family",
+    "source": "unesco",
+    "source_url": "https://whc.unesco.org/en/list/578/",
+    "lang": "en"
+  },
+  {
+    "fact": "Wombats mould cube-shaped poo inside their intestines so their scent-marking droppings won't roll off rocks and logs.",
+    "category": "australia",
+    "rating": "kids",
+    "source": "csiro",
+    "source_url": "https://blog.doublehelix.csiro.au/revealed-the-secret-to-wombats-cube-poo/",
+    "lang": "en"
+  },
+  {
+    "fact": "Babies are born with 275 to 300 bones, many of soft cartilage that fuse as you grow to leave 206 adult bones.",
+    "category": "body",
+    "rating": "kids",
+    "source": "cleveland-clinic",
+    "source_url": "https://health.clevelandclinic.org/how-many-bones-does-a-baby-have",
+    "lang": "en"
+  },
+  {
+    "fact": "Every eye has a natural blind spot where the optic nerve exits—your brain quietly paints in the missing patch.",
+    "category": "body",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/science/blind-spot",
+    "lang": "en"
+  },
+  {
+    "fact": "Far from useless, your appendix shelters helpful gut bacteria in biofilms to restock your intestine after illness.",
+    "category": "body",
+    "rating": "family",
+    "source": "nih",
+    "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12128343/",
+    "lang": "en"
+  },
+  {
+    "fact": "Identical twins share the same DNA yet have different fingerprints, shaped by tiny shifts inside the womb.",
+    "category": "body",
+    "rating": "kids",
+    "source": "medlineplus",
+    "source_url": "https://medlineplus.gov/genetics/understanding/traits/fingerprints/",
+    "lang": "en"
+  },
+  {
+    "fact": "Pound for pound, your masseter jaw muscle is your strongest, helping your molars bite with up to 600 newtons.",
+    "category": "body",
+    "rating": "family",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/science/masseter",
+    "lang": "en"
+  },
+  {
+    "fact": "The school \"tongue map\" is a myth—every area of your tongue with taste buds can sense sweet, salty, sour, and bitter.",
+    "category": "body",
+    "rating": "kids",
+    "source": "smithsonian",
+    "source_url": "https://www.smithsonianmag.com/science-nature/neat-and-tidy-map-tastes-tongue-you-learned-school-all-wrong-180963407/",
+    "lang": "en"
+  },
+  {
+    "fact": "Tooth enamel is the hardest substance in your body, packed with mineral crystals and containing no living cells.",
+    "category": "body",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/science/enamel-tooth",
+    "lang": "en"
+  },
+  {
+    "fact": "You can be up to an inch taller in the morning than at night because gravity squeezes your spine all day.",
+    "category": "body",
+    "rating": "kids",
+    "source": "nih",
+    "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1459276/",
+    "lang": "en"
+  },
+  {
+    "fact": "You carry about 38 trillion bacteria alongside 30 trillion human cells—nearly a one-to-one tie, not ten-to-one.",
+    "category": "body",
+    "rating": "family",
+    "source": "nih",
+    "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4991899/",
+    "lang": "en"
+  },
+  {
+    "fact": "You shed about 40,000 skin cells a day and replace your entire outer layer of skin roughly once every 30 days.",
+    "category": "body",
+    "rating": "kids",
+    "source": "cleveland-clinic",
+    "source_url": "https://my.clevelandclinic.org/health/body/10978-skin",
+    "lang": "en"
+  },
+  {
+    "fact": "Your bone marrow makes about two million red blood cells every second, each tossing its nucleus to hold more oxygen.",
+    "category": "body",
+    "rating": "family",
+    "source": "nih",
+    "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742207/",
+    "lang": "en"
+  },
+  {
+    "fact": "Your brain is only 2% of your body weight, yet it burns about 20% of your resting oxygen and calories.",
+    "category": "body",
+    "rating": "kids",
+    "source": "nih",
+    "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC124895/",
+    "lang": "en"
+  },
+  {
+    "fact": "Your brain tissue has no pain receptors, which lets surgeons operate on awake patients—headaches hurt outside it.",
+    "category": "body",
+    "rating": "family",
+    "source": "nih",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK560787/",
+    "lang": "en"
+  },
+  {
+    "fact": "Your gut packs more neurons than your entire spinal cord, letting your \"second brain\" run digestion on its own.",
+    "category": "body",
+    "rating": "family",
+    "source": "nih",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK11136/",
+    "lang": "en"
+  },
+  {
+    "fact": "Your hyoid bone is the only bone in your body not joined to another bone—it floats in your neck, held by muscles.",
+    "category": "body",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/science/hyoid-bone",
+    "lang": "en"
+  },
+  {
+    "fact": "Your nose can tell apart more than one trillion different scents, far outnumbering the colors your eyes see.",
+    "category": "body",
+    "rating": "kids",
+    "source": "nih",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/24653035/",
+    "lang": "en"
+  },
+  {
+    "fact": "Your smallest bone is the stapes in your middle ear—smaller than a rice grain, it carries sound to your inner ear.",
+    "category": "body",
+    "rating": "kids",
+    "source": "nih",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK560621/",
+    "lang": "en"
+  },
+  {
+    "fact": "A 2,100-year-old Greek bronze device used more than 30 interlocking gears to predict eclipses and track the Olympic Games.",
+    "category": "history",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/topic/Antikythera-mechanism",
+    "lang": "en"
+  },
+  {
+    "fact": "A 3,750-year-old clay tablet in the British Museum is a furious customer complaint about a merchant delivering bad copper.",
+    "category": "history",
+    "rating": "kids",
+    "source": "british-museum",
+    "source_url": "https://www.britishmuseum.org/collection/object/W_1953-0411-71",
+    "lang": "en"
+  },
+  {
+    "fact": "A painted fast-food counter unearthed in Pompeii served street snacks of mallard duck, goat, pork, fish, and snails.",
+    "category": "history",
+    "rating": "kids",
+    "source": "smithsonian",
+    "source_url": "https://www.smithsonianmag.com/smart-news/ancient-pompeiians-stopped-at-this-snack-bar-to-feast-on-snails-fish-and-wine-180976657/",
+    "lang": "en"
+  },
+  {
+    "fact": "Ancient Roman seawalls grow stronger over time as seawater reacts with volcanic ash in the concrete to form interlocking crystals.",
+    "category": "history",
+    "rating": "kids",
+    "source": "smithsonian",
+    "source_url": "https://www.smithsonianmag.com/smart-news/why-ancient-roman-concrete-is-so-strong-180963845/",
+    "lang": "en"
+  },
+  {
+    "fact": "Aztecs and Maya spent cacao beans like coins—100 could buy a turkey, and fraudsters stuffed empty shells with dirt or wax.",
+    "category": "history",
+    "rating": "kids",
+    "source": "smithsonian",
+    "source_url": "https://www.smithsonianmag.com/history/what-we-know-about-the-earliest-history-of-chocolate-180954114/",
+    "lang": "en"
+  },
+  {
+    "fact": "First-century engineer Heron of Alexandria designed a coin-operated machine that dispensed measured holy water in temples.",
+    "category": "history",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/biography/Heron-of-Alexandria",
+    "lang": "en"
+  },
+  {
+    "fact": "For about 3,800 years, Egypt's Great Pyramid of Giza stood as the tallest human-made structure on Earth.",
+    "category": "history",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/topic/Great-Pyramid-of-Giza",
+    "lang": "en"
+  },
+  {
+    "fact": "Kidnapped by pirates at 25, Julius Caesar told them to raise his ransom from 20 to 50 talents—then hunted them down once freed.",
+    "category": "history",
+    "rating": "family",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/story/the-time-julius-caesar-was-captured-by-pirates",
+    "lang": "en"
+  },
+  {
+    "fact": "Only 66 years after the first airplane flight, Apollo 11 carried wood and fabric from the 1903 Wright Flyer to the Moon.",
+    "category": "history",
+    "rating": "kids",
+    "source": "smithsonian",
+    "source_url": "https://airandspace.si.edu/collection-objects/wood-and-fabric-1903-wright-flyer-apollo11/nasm_A19721288000",
+    "lang": "en"
+  },
+  {
+    "fact": "Scottish clockmaker Alexander Bain patented an electric fax machine in 1843, 33 years before the telephone was patented.",
+    "category": "history",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/technology/fax",
+    "lang": "en"
+  },
+  {
+    "fact": "The 1896 Anglo-Zanzibar War lasted no more than 40 minutes, making it the shortest recorded war in history.",
+    "category": "history",
+    "rating": "family",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/event/Anglo-Zanzibar-War",
+    "lang": "en"
+  },
+  {
+    "fact": "The Rosetta Stone unlocked hieroglyphs even though its three-script text was a tax-break decree for a 13-year-old king.",
+    "category": "history",
+    "rating": "kids",
+    "source": "british-museum",
+    "source_url": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+    "lang": "en"
+  },
+  {
+    "fact": "Woolly mammoths survived on an Arctic island until about 2000 BCE, centuries after Egypt built the Great Pyramid.",
+    "category": "history",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/woolly-mammoth",
+    "lang": "en"
+  },
+  {
+    "fact": "Bubble Wrap started in 1957 as a failed attempt to heat-seal two shower curtains into trendy 3D plastic wallpaper.",
+    "category": "inventions",
+    "rating": "kids",
+    "source": "smithsonian",
+    "source_url": "https://www.smithsonianmag.com/innovation/the-accidental-invention-of-bubble-wrap-180971151/",
+    "lang": "en"
+  },
+  {
+    "fact": "George de Mestral invented Velcro after a microscope showed tiny hooks on burdock burrs stuck to his dog's fur.",
+    "category": "inventions",
+    "rating": "kids",
+    "source": "lemelson-mit",
+    "source_url": "https://lemelson.mit.edu/resources/george-de-mestral",
+    "lang": "en"
+  },
+  {
+    "fact": "Mary Anderson invented windshield wipers in 1903 after seeing a New York trolley driver lean out in sleet to wipe his glass by hand.",
+    "category": "inventions",
+    "rating": "kids",
+    "source": "lemelson-mit",
+    "source_url": "https://lemelson.mit.edu/resources/mary-anderson",
+    "lang": "en"
+  },
+  {
+    "fact": "Play-Doh started as a putty for rolling coal soot off wallpaper before a teacher turned it into classroom modeling clay.",
+    "category": "inventions",
+    "rating": "kids",
+    "source": "smithsonian",
+    "source_url": "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/",
+    "lang": "en"
+  },
+  {
+    "fact": "René Laënnec invented the stethoscope in 1816 by rolling up paper to avoid pressing his ear to a young woman's chest.",
+    "category": "inventions",
+    "rating": "family",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/biography/Rene-Laennec",
+    "lang": "en"
+  },
+  {
+    "fact": "The tin can was patented 48 years before the can opener, so early cans told buyers to use a chisel and hammer.",
+    "category": "inventions",
+    "rating": "kids",
+    "source": "smithsonian",
+    "source_url": "https://www.smithsonianmag.com/smart-news/why-can-opener-wasnt-invented-until-almost-50-years-after-can-180964590/",
+    "lang": "en"
+  },
+  {
+    "fact": "When Ernő Rubik built his first wooden cube in 1974 to teach 3D movement, it took him a month to solve it himself.",
+    "category": "inventions",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/topic/Rubiks-Cube",
+    "lang": "en"
+  },
+  {
+    "fact": "Wilhelm Röntgen discovered X-rays in 1895 when a nearby screen glowed in the dark beside a glass tube wrapped in black cardboard.",
+    "category": "inventions",
+    "rating": "family",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/biography/Wilhelm-Rontgen",
+    "lang": "en"
+  },
+  {
+    "fact": "William Cubitt invented the treadmill in 1818 as a prison machine where convicts climbed endless steps to grind corn or pump water.",
+    "category": "inventions",
+    "rating": "family",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/technology/treadwheel",
+    "lang": "en"
+  },
+  {
+    "fact": "Édouard Bénédictus invented safety glass after dropping a flask coated with dried plastic film that held the shards together.",
+    "category": "inventions",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/technology/safety-glass",
+    "lang": "en"
+  },
+  {
+    "fact": "A deep-ocean \"sound channel\" guides acoustic waves so low-frequency sounds travel thousands of miles without fading.",
+    "category": "ocean",
+    "rating": "family",
+    "source": "noaa",
+    "source_url": "https://oceanservice.noaa.gov/facts/sound.html",
+    "lang": "en"
+  },
+  {
+    "fact": "A mantis shrimp's punch accelerates like a .22-caliber bullet, forming collapsing bubbles whose shockwaves stun prey.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/mantis-shrimp",
+    "lang": "en"
+  },
+  {
+    "fact": "A single drop of water takes about 1,000 years to travel the globe along the ocean's deep conveyor belt current.",
+    "category": "ocean",
+    "rating": "family",
+    "source": "noaa",
+    "source_url": "https://oceanservice.noaa.gov/education/tutorial_currents/04conveyor1.html",
+    "lang": "en"
+  },
+  {
+    "fact": "A single ocean bacterium called Prochlorococcus makes up to 20% of Earth's oxygen—more than all tropical rainforests combined.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "noaa",
+    "source_url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
+    "lang": "en"
+  },
+  {
+    "fact": "Coral reefs cover only 1% of the ocean, yet they provide habitat for at least 25% of all marine life.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "noaa",
+    "source_url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral07_importance.html",
+    "lang": "en"
+  },
+  {
+    "fact": "Earth's largest waterfall sits underwater in the Denmark Strait, plunging nearly two miles as cold water sinks.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "noaa",
+    "source_url": "https://oceanservice.noaa.gov/facts/largest-waterfall.html",
+    "lang": "en"
+  },
+  {
+    "fact": "Earth's longest mountain range, the 40,389-mile mid-ocean ridge, lies roughly 90% underwater.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "noaa",
+    "source_url": "https://oceanservice.noaa.gov/facts/midoceanridge.html",
+    "lang": "en"
+  },
+  {
+    "fact": "Greenland sharks are Earth's oldest living vertebrates, surviving 250 to over 500 years in cold Arctic seas.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "noaa",
+    "source_url": "https://oceanservice.noaa.gov/facts/greenland-shark.html",
+    "lang": "en"
+  },
+  {
+    "fact": "Humans have seen less than 0.001% of the deep seafloor—an area roughly the size of Rhode Island.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "noaa",
+    "source_url": "https://oceanexplorer.noaa.gov/facts/explored.html",
+    "lang": "en"
+  },
+  {
+    "fact": "Life at deep-sea hydrothermal vents runs without sunlight, fueled by microbes making food from chemicals.",
+    "category": "ocean",
+    "rating": "family",
+    "source": "noaa",
+    "source_url": "https://oceanexplorer.noaa.gov/edu/themes/vents-and-volcanoes/lessons/fueling-life.html",
+    "lang": "en"
+  },
+  {
+    "fact": "Measured from its base on the Pacific seafloor, Mauna Kea rises over 10,210 meters—taller than Mount Everest.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "noaa",
+    "source_url": "https://oceanservice.noaa.gov/facts/highestpoint.html",
+    "lang": "en"
+  },
+  {
+    "fact": "Parrotfish graze algae off coral reefs and poop out hundreds of pounds of fine white sand every year.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "noaa",
+    "source_url": "https://oceanservice.noaa.gov/facts/sand.html",
+    "lang": "en"
+  },
+  {
+    "fact": "Rogue waves are sudden walls of water more than twice as tall as nearby waves—and can strike even in light winds.",
+    "category": "ocean",
+    "rating": "family",
+    "source": "noaa",
+    "source_url": "https://oceanservice.noaa.gov/facts/roguewaves.html",
+    "lang": "en"
+  },
+  {
+    "fact": "Roughly 80% of animals living 200 to 1,000 meters beneath the surface make their own glowing light.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "noaa",
+    "source_url": "https://oceanexplorer.noaa.gov/facts/bioluminescence.html",
+    "lang": "en"
+  },
+  {
+    "fact": "Sea otters have the densest fur on Earth—up to 1,000,000 hairs per square inch—to stay warm without blubber.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/sea-otter",
+    "lang": "en"
+  },
+  {
+    "fact": "The ocean's deepest point, Challenger Deep in the Mariana Trench, plunges 10,935 meters—nearly seven miles down.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "noaa",
+    "source_url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+    "lang": "en"
+  },
+  {
+    "fact": "When a dead whale sinks to the deep ocean floor, its bones feed a thriving deep-sea ecosystem for decades.",
+    "category": "ocean",
+    "rating": "family",
+    "source": "noaa",
+    "source_url": "https://oceanservice.noaa.gov/facts/whale-fall.html",
+    "lang": "en"
+  },
+  {
+    "fact": "When injured or stressed, the tiny immortal jellyfish can reset its life cycle back to a baby polyp.",
+    "category": "ocean",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/animal/immortal-jellyfish",
+    "lang": "en"
+  },
+  {
+    "fact": "A lightning bolt heats the air around it to about 50,000°F (27,760°C)—roughly five times hotter than the Sun's surface.",
+    "category": "science",
+    "rating": "kids",
+    "source": "noaa",
+    "source_url": "https://www.weather.gov/safety/lightning-temperature",
+    "lang": "en"
+  },
+  {
+    "fact": "A second isn't defined by Earth's spin anymore; it's exactly 9,192,631,770 microwave ticks of a cesium-133 atom.",
+    "category": "science",
+    "rating": "family",
+    "source": "nist",
+    "source_url": "https://www.nist.gov/si-redefinition/definitions-si-base-units",
+    "lang": "en"
+  },
+  {
+    "fact": "Autumn leaves don't invent their yellow and orange; those pigments sit hidden under green chlorophyll all summer.",
+    "category": "science",
+    "rating": "kids",
+    "source": "smithsonian",
+    "source_url": "https://www.smithsonianmag.com/smithsonian-institution/why-do-leaves-change-color-in-the-fall-180965319/",
+    "lang": "en"
+  },
+  {
+    "fact": "CERN cools the Large Hadron Collider's magnets to 1.9 K (-271.3°C), colder than deep outer space at 2.7 K.",
+    "category": "science",
+    "rating": "family",
+    "source": "cern",
+    "source_url": "https://home.cern/science/engineering/cryogenics-low-temperatures-high-performance",
+    "lang": "en"
+  },
+  {
+    "fact": "Diamond and pencil lead are both pure carbon—one locks atoms in 3D pyramids, the other stacks slippery sheets.",
+    "category": "science",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/science/carbon-chemical-element",
+    "lang": "en"
+  },
+  {
+    "fact": "Earth's inner core is roughly as hot as the Sun's surface, yet 3.5 million atmospheres of pressure squeeze it solid.",
+    "category": "science",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/science/Earths-core",
+    "lang": "en"
+  },
+  {
+    "fact": "Earth's tectonic plates drift at about the speed your fingernails grow—roughly 2.5 centimetres a year at the Mid-Atlantic.",
+    "category": "science",
+    "rating": "kids",
+    "source": "usgs",
+    "source_url": "https://www.usgs.gov/faqs/how-fast-do-tectonic-plates-move",
+    "lang": "en"
+  },
+  {
+    "fact": "Gallium is a solid metal at room temperature that melts into a silver puddle at 29.76°C in your bare hand.",
+    "category": "science",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/science/gallium",
+    "lang": "en"
+  },
+  {
+    "fact": "Lightning packs enough shock to warp quartz inside rocks—an atomic scar once thought to come only from meteorites.",
+    "category": "science",
+    "rating": "family",
+    "source": "smithsonian",
+    "source_url": "https://www.smithsonianmag.com/science-nature/lightning-strikes-can-change-rocks-atomic-structure-180956291/",
+    "lang": "en"
+  },
+  {
+    "fact": "NASA's silica aerogel is made from the same sand as glass yet is 99.8% air, making it the world's lightest solid.",
+    "category": "science",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://www.jpl.nasa.gov/news/guinness-records-names-jpls-aerogel-worlds-lightest-solid",
+    "lang": "en"
+  },
+  {
+    "fact": "Peeling pencil graphite with sticky tape in 2004 isolated graphene: one atom thick and 200 times stronger than steel.",
+    "category": "science",
+    "rating": "family",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/science/graphene",
+    "lang": "en"
+  },
+  {
+    "fact": "Plastic banknotes started with Australia's CSIRO in 1988, replacing cotton paper with tough, clear-windowed polymer.",
+    "category": "science",
+    "rating": "kids",
+    "source": "csiro",
+    "source_url": "https://csiropedia.csiro.au/polymer-banknotes/",
+    "lang": "en"
+  },
+  {
+    "fact": "Popcorn explodes when a droplet of water inside its hard hull flashes to steam near 200°C and turns the starch inside out.",
+    "category": "science",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/question/Why-do-corn-kernels-pop",
+    "lang": "en"
+  },
+  {
+    "fact": "Quartz watches vibrate a tiny crystal 32,768 times a second—2 to the 15th—so a chip halves it 15 times to tick once.",
+    "category": "science",
+    "rating": "family",
+    "source": "nist",
+    "source_url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=50647",
+    "lang": "en"
+  },
+  {
+    "fact": "Stainless steel resists rust because its chromium reacts with air to form an invisible protective oxide film.",
+    "category": "science",
+    "rating": "family",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/technology/stainless-steel",
+    "lang": "en"
+  },
+  {
+    "fact": "That fresh rain smell has a name—petrichor—coined by CSIRO scientists in 1964 for plant oils sprayed from dry soil.",
+    "category": "science",
+    "rating": "kids",
+    "source": "csiro",
+    "source_url": "https://www.csiro.au/en/news/all/articles/2015/march/the-smell-of-rain-how-our-scientists-invented-a-new-word",
+    "lang": "en"
+  },
+  {
+    "fact": "Water hits peak density at 4°C and expands as it freezes, so ice floats and lakes freeze from the top down.",
+    "category": "science",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/story/why-does-water-freeze-from-the-top-down",
+    "lang": "en"
+  },
+  {
+    "fact": "A sunrise-to-sunrise day on Mercury takes 176 Earth days — twice as long as its 88-day year.",
+    "category": "space",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/summary/Mercury-planet",
+    "lang": "en"
+  },
+  {
+    "fact": "Apollo astronauts' footprints stay in Moon dust because the Moon has no wind or rain to sweep them away.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/mission/lro/",
+    "lang": "en"
+  },
+  {
+    "fact": "Beneath its icy shell, Jupiter's moon Europa likely holds more than twice as much water as all Earth's oceans.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/jupiter/moons/europa/",
+    "lang": "en"
+  },
+  {
+    "fact": "In space, unlubricated metal surfaces can wear down and stick together in a process called cold welding.",
+    "category": "space",
+    "rating": "family",
+    "source": "esa",
+    "source_url": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Science_of_friction_keeping_things_moving_in_space",
+    "lang": "en"
+  },
+  {
+    "fact": "Just one teaspoon of neutron star matter would weigh as much as Mount Everest.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/universe/stories/quick-reads/whats-inside-a-dead-star/",
+    "lang": "en"
+  },
+  {
+    "fact": "NASA's Parker Solar Probe hit 430,000 mph flying past the Sun — faster than any human-made object has ever moved.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/",
+    "lang": "en"
+  },
+  {
+    "fact": "Orbiting Earth every 90 minutes, astronauts on the International Space Station see 16 sunrises and sunsets each day.",
+    "category": "space",
+    "rating": "kids",
+    "source": "esa",
+    "source_url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Where_is_the_International_Space_Station",
+    "lang": "en"
+  },
+  {
+    "fact": "Saturn is less dense than liquid water, making it the only planet in our solar system that could float.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/saturn/facts/",
+    "lang": "en"
+  },
+  {
+    "fact": "Saturn's main rings stretch 282,000 kilometers from the planet yet are typically just 10 meters thick.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/saturn/facts/",
+    "lang": "en"
+  },
+  {
+    "fact": "Saturn's moon Titan has clouds, rain, rivers, and seas made of liquid methane and ethane instead of water.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/saturn/moons/titan/",
+    "lang": "en"
+  },
+  {
+    "fact": "Sunlight takes about eight minutes to reach Earth, so you always see the Sun as it looked eight minutes ago.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/earth/facts/",
+    "lang": "en"
+  },
+  {
+    "fact": "Sunsets on Mars glow blue because fine dust in the Martian sky lets blue light pass through best.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/resource/sunset-in-mars-gale-crater/",
+    "lang": "en"
+  },
+  {
+    "fact": "The Sun holds 99.8% of all the mass in our solar system.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/sun/facts/",
+    "lang": "en"
+  },
+  {
+    "fact": "Uranus tilts nearly 98 degrees, so it spins sideways and orbits the Sun like a rolling ball.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/uranus/facts/",
+    "lang": "en"
+  },
+  {
+    "fact": "Venus is hotter than Mercury despite being farther from the Sun, reaching 467°C — hot enough to melt lead.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/venus/facts/",
+    "lang": "en"
+  },
+  {
+    "fact": "Voyager 1 is more than 26 billion kilometers away — so far that a light-speed radio signal takes a full day to reach it.",
+    "category": "space",
+    "rating": "kids",
+    "source": "nasa",
+    "source_url": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/",
+    "lang": "en"
+  },
+  {
+    "fact": "\"Checkmate\" comes from the Persian phrase shāh māt, meaning \"the king is helpless\" or \"the king is dead.\"",
+    "category": "words",
+    "rating": "kids",
+    "source": "merriam-webster",
+    "source_url": "https://www.merriam-webster.com/dictionary/checkmate",
+    "lang": "en"
+  },
+  {
+    "fact": "\"Clue\" used to be spelled \"clew\" and meant a ball of yarn, echoing Theseus using thread to escape the Labyrinth.",
+    "category": "words",
+    "rating": "kids",
+    "source": "merriam-webster",
+    "source_url": "https://www.merriam-webster.com/dictionary/clue",
+    "lang": "en"
+  },
+  {
+    "fact": "\"Curfew\" comes from Old French coverfeu (\"cover fire\"), a medieval evening bell ordering townspeople to bank hearth fires.",
+    "category": "words",
+    "rating": "family",
+    "source": "merriam-webster",
+    "source_url": "https://www.merriam-webster.com/dictionary/curfew",
+    "lang": "en"
+  },
+  {
+    "fact": "\"Emoji\" has no link to \"emotion\"—it comes from Japanese e (\"picture\") and moji (\"character\").",
+    "category": "words",
+    "rating": "kids",
+    "source": "merriam-webster",
+    "source_url": "https://www.merriam-webster.com/dictionary/emoji",
+    "lang": "en"
+  },
+  {
+    "fact": "\"Helicopter\" splits into Greek heliko- (\"spiral\") and pteron (\"wing\"), not \"heli\" and \"copter.\"",
+    "category": "words",
+    "rating": "kids",
+    "source": "merriam-webster",
+    "source_url": "https://www.merriam-webster.com/dictionary/helicopter",
+    "lang": "en"
+  },
+  {
+    "fact": "\"Muscle\" comes from Latin musculus, meaning \"little mouse,\" because flexing muscles looked like mice under the skin.",
+    "category": "words",
+    "rating": "kids",
+    "source": "merriam-webster",
+    "source_url": "https://www.merriam-webster.com/dictionary/muscle",
+    "lang": "en"
+  },
+  {
+    "fact": "\"Nickname\" began as \"an ekename\" (\"an extra name\") before speakers slid the \"n\" from \"an\" onto the start of the noun.",
+    "category": "words",
+    "rating": "kids",
+    "source": "merriam-webster",
+    "source_url": "https://www.merriam-webster.com/dictionary/nickname",
+    "lang": "en"
+  },
+  {
+    "fact": "\"Robot\" comes from the Czech word robota (\"forced labor\"), coined for artificial workers in Karel Čapek's 1920 play R.U.R.",
+    "category": "words",
+    "rating": "kids",
+    "source": "merriam-webster",
+    "source_url": "https://www.merriam-webster.com/dictionary/robot",
+    "lang": "en"
+  },
+  {
+    "fact": "\"Squirrel\" traces back to the Greek skiouros, meaning \"shadow-tail,\" for the way its bushy tail shades its body.",
+    "category": "words",
+    "rating": "kids",
+    "source": "merriam-webster",
+    "source_url": "https://www.merriam-webster.com/dictionary/squirrel",
+    "lang": "en"
+  },
+  {
+    "fact": "\"Window\" comes from Old Norse vindauga, literally \"wind eye,\" for an unglazed roof or wall hole that let air and light in.",
+    "category": "words",
+    "rating": "kids",
+    "source": "merriam-webster",
+    "source_url": "https://www.merriam-webster.com/dictionary/window",
+    "lang": "en"
+  },
+  {
+    "fact": "Ancient Greeks sometimes wrote boustrophedon (\"as the ox turns\"), switching left-to-right and right-to-left every other line.",
+    "category": "words",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/topic/boustrophedon",
+    "lang": "en"
+  },
+  {
+    "fact": "At age 15, Louis Braille turned a 12-dot military \"night writing\" code into the six-dot tactile alphabet named for him.",
+    "category": "words",
+    "rating": "kids",
+    "source": "britannica",
+    "source_url": "https://www.britannica.com/biography/Louis-Braille",
+    "lang": "en"
+  },
+  {
+    "fact": "English named the fruit \"orange\" before the color, dropping the initial \"n\" from forms like Arabic nāranj by the 1500s.",
+    "category": "words",
+    "rating": "kids",
+    "source": "merriam-webster",
+    "source_url": "https://www.merriam-webster.com/dictionary/orange",
+    "lang": "en"
+  },
+  {
+    "fact": "On Spain's La Gomera island, Silbo Gomero turns spoken Spanish into whistles that carry across ravines up to 5 kilometers.",
+    "category": "words",
+    "rating": "kids",
+    "source": "unesco",
+    "source_url": "https://ich.unesco.org/en/RL/whistled-language-of-the-island-of-la-gomera-canary-islands-00172",
+    "lang": "en"
+  },
+  {
+    "fact": "The word \"ampersand\" comes from reciting \"&\" at the end of the alphabet as \"and, per se, and,\" slurred into one word.",
+    "category": "words",
+    "rating": "kids",
+    "source": "merriam-webster",
+    "source_url": "https://www.merriam-webster.com/dictionary/ampersand",
+    "lang": "en"
+  }
+]
