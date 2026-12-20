@@ -67,6 +67,38 @@
       }
     ]
   },
+  "on-this-day": {
+    "total_entries": 732,
+    "days_covered": 366,
+    "days_total": 366,
+    "coverage_pct": 100.0,
+    "missing_days": [],
+    "by_source": {
+      "wikipedia-onthisday": 732
+    },
+    "rating_breakdown": {
+      "kids": 647,
+      "family": 85
+    },
+    "category_breakdown": {
+      "space": 241,
+      "science": 50,
+      "inventions": 120,
+      "exploration": 105,
+      "nature": 17,
+      "culture": 91,
+      "history": 78,
+      "australia": 30
+    },
+    "build_drops": {},
+    "text_length": {
+      "min": 42,
+      "median": 101,
+      "max": 134,
+      "receipt_limit": 140,
+      "within_receipt_limit": 732
+    }
+  },
   "tv": {
     "total_entries": 89,
     "by_source": {

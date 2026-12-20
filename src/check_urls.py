@@ -20,9 +20,10 @@ import httpx
 
 import clock
 import flat
+import on_this_day
 from common import DIST_DIR
 
-ALL_TYPES = ["clock", *flat.TYPES]
+ALL_TYPES = ["clock", "on-this-day", *flat.TYPES]
 
 BOT_HEADERS = {
     "User-Agent": "curios-verifier/1.0 (+https://github.com/khalido/curios)",
@@ -42,8 +43,8 @@ def collect_urls(types: list[str]) -> dict[str, list[str]]:
     """Map each unique source_url to the list of dataset types that reference it."""
     url_to_types: dict[str, list[str]] = defaultdict(list)
     for t in types:
-        if t == "clock":
-            path = clock.OUTPUT
+        if t in ("clock", "on-this-day"):
+            path = clock.OUTPUT if t == "clock" else on_this_day.OUTPUT
             if not path.exists():
                 continue
             keyed = json.loads(path.read_text(encoding="utf-8"))

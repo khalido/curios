@@ -1,7 +1,8 @@
 [
   {
     "question": "A fan says of the footballers he knows: 'Four have broken their left arm, five have broken their right arm, two have a sound right arm, and three have a sound left arm.' What is the smallest number of players he could know?",
-    "answer": "7 players. Every player's left arm is either broken (4) or sound (3), giving 4 + 3 = 7—and likewise 5 + 2 = 7 for right arms; for instance, two players could have both arms broken, two only a broken left, and three only a broken right.",
+    "hint": "Every player has one left arm and one right arm—what happens when you pair broken and sound?",
+    "answer": "7 players. Each player's left arm is broken (4) or sound (3), so 4 + 3 = 7. Right arms confirm it: 5 + 2 = 7. For instance, two broke both arms, two broke only their left, and three broke only their right.",
     "category": "logic",
     "difficulty": "easy",
     "rating": "kids",
@@ -17,7 +18,8 @@
   },
   {
     "question": "A man pushes his car up to a hotel and immediately realises he's bankrupt. Why?",
-    "answer": "He's playing Monopoly. His token (the car) has landed on a square with a hotel he can't afford. The puzzle works because every detail — pushing the car, the hotel, going bankrupt — sounds like a real-life crisis, but they're literal moves in a board game.",
+    "hint": "Where can pushing a tiny car onto a hotel square wipe out all your money in one move?",
+    "answer": "He is playing Monopoly. His car token landed on a rival's hotel square and drained his cash. Every real-sounding clue is a literal move in a board game.",
     "category": "logic",
     "difficulty": "easy",
     "tags": [
@@ -31,7 +33,8 @@
   },
   {
     "question": "First Lady: \"And was he related to you, dear?\" Second Lady: \"Oh, yes. You see, that gentleman's mother was my mother's mother-in-law, but he is not on speaking terms with my papa.\" First Lady: \"Oh, indeed!\" (But you could see that she was not much wiser.) How was the gentleman related to the Second Lady?",
-    "answer": "He was the second lady's uncle. Her mother's mother-in-law is her paternal grandmother, so that woman's son is either her father or her uncle — and since he is not on speaking terms with her father, he must be her uncle.",
+    "hint": "Who is your mother's mother-in-law, and who are her sons?",
+    "answer": "Her uncle. Her mother's mother-in-law is her father's mother, so that woman's son is her father or her uncle. Since he is not on speaking terms with her father, he must be her uncle.",
     "category": "logic",
     "difficulty": "easy",
     "rating": "kids",
@@ -46,7 +49,8 @@
   },
   {
     "question": "Place three empty teacups on a table and put 10 lumps of sugar into them so that there is an odd number of lumps in every cup. How can it be done?",
-    "answer": "Put one cup inside another. For example, place 7 lumps in the first cup, 2 lumps in the second cup, and 1 lump in the third cup, then set the third cup inside the second—so the cups hold 7, 3, and 1 lumps, all odd numbers.",
+    "hint": "Do all three teacups have to sit separately on the table?",
+    "answer": "Nest one cup inside another. Put 7 lumps in cup 1, 2 in cup 2, and 1 in cup 3, then set cup 3 inside cup 2. The cups now hold 7, 3, and 1 lumps—all odd.",
     "category": "logic",
     "difficulty": "easy",
     "rating": "kids",
@@ -61,7 +65,8 @@
   },
   {
     "question": "Trapped in a high castle tower, a jester finds a rope that is too short to reach the ground. He divides the rope in half, ties the two pieces together, and climbs safely down. How could that work?",
-    "answer": "He divided the rope lengthwise, not across. By untwisting its strands into two thinner ropes of the same original length and tying them end to end, he made a rope nearly twice as long.",
+    "hint": "Does dividing a rope in half always mean cutting across its width?",
+    "answer": "He split it lengthwise. Untwisting the strands gave two thinner ropes, each the original length. Tied end to end, they reached nearly twice as far.",
     "category": "logic",
     "difficulty": "easy",
     "rating": "kids",
@@ -76,7 +81,8 @@
   },
   {
     "question": "100 people stand in a circle numbered 1 to 100. Starting with 1, each person eliminates the next living person (1 removes 2, 3 removes 4, and so on) around the circle until one remains. Which number survives?",
-    "answer": "Position 73. Find the largest power of 2 up to 100 (64), subtract (100 - 64 = 36), then double and add 1: 2 × 36 + 1 = 73. Known as the Josephus problem, after historian Flavius Josephus.",
+    "hint": "Test circles of 2, 4, and 8 people first—who always survives when the count doubles?",
+    "answer": "Position 73. Find the largest power of 2 up to 100 (64). Subtract it to get 36, then double and add 1: 2 × 36 + 1 = 73. After 36 eliminations, 64 people remain and position 73 starts the doubling round.",
     "category": "logic",
     "difficulty": "hard",
     "tags": [
@@ -91,7 +97,8 @@
   },
   {
     "question": "A man (195 lb), youth (105 lb), boy (90 lb), and 75-lb treasure box must escape from a high window using a pulley with two baskets. Each basket holds at most two people (or one plus the box), and no descending person can outweigh the rising basket by over 15 lb (the box can drop alone). How do all four get down?",
-    "answer": "In 11 trips: drop the box (75); boy down, box up (90 vs 75); youth down, boy up (105 vs 90); drop box; man down, youth and box up (195 vs 180); drop box; boy down, box up; drop box; youth down, boy up; boy down, box up; drop box.",
+    "hint": "How can the 75-lb box act as a counterweight to step people down 15 lb at a time?",
+    "answer": "11 trips: drop box; boy down, box up (90 vs 75); youth down, boy up (105 vs 90); drop box; man down, youth and box up (195 vs 180); drop box; boy down, box up; drop box; youth down, boy up; boy down, box up; drop box.",
     "category": "logic",
     "difficulty": "hard",
     "rating": "family",
@@ -106,7 +113,8 @@
   },
   {
     "question": "On an island where knights always tell the truth and knaves always lie, you meet A, B, and C. A says, \"All three of us are knaves.\" B says, \"Exactly one of us is a knight.\" What is each?",
-    "answer": "A is a knave, B is a knight, C is a knave. A can't be a knight (a knight wouldn't call himself a knave), so A is a knave and at least one of them is a knight. If B were a knave, zero knights would make A truthful — contradiction. So B is the sole knight and C is a knave.",
+    "hint": "Start with A: could a truth-teller ever claim that all three of them are liars?",
+    "answer": "A is a knave, B is a knight, and C is a knave. A cannot be a knight, so A lies and at least one is a knight. If B were a knave, zero knights would make A truthful, so B is the sole knight and C is a knave.",
     "category": "logic",
     "difficulty": "hard",
     "tags": [
@@ -120,7 +128,8 @@
   },
   {
     "question": "Three kids stand in a line wearing hats drawn from 3 red and 2 blue. The back kid sees two hats ahead; the middle sees the front hat; the front sees none.\nAsked if they know their own hat colour, the back kid says no, then the middle says no. The front kid says, \"Mine is red.\" How?",
-    "answer": "Only 2 blue hats exist. If the back kid saw two blues, they'd know theirs was red — so the front two aren't both blue. Hearing that, if the middle kid saw a blue hat in front, they'd know theirs was red — yet they also said no. So the front hat must be red.",
+    "hint": "If the back kid saw two blue hats ahead, what would they have known at once?",
+    "answer": "The front two cannot both be blue. Only 2 blue hats exist, so the back kid's 'no' rules out two blues. Hearing that, the middle kid would know theirs was red if they saw blue ahead. Their 'no' proves the front hat is red.",
     "category": "logic",
     "difficulty": "hard",
     "tags": [
@@ -135,7 +144,8 @@
   },
   {
     "question": "Twelve identical coins include one fake, either heavier or lighter than the rest. Using a balance scale only three times, how do you find the fake and tell whether it's heavy or light?",
-    "answer": "Three weighings give 3^3 = 27 outcomes, just enough for 12 × 2 = 24 cases. Split into three groups of four (A, B, C) and weigh A vs B. If balanced, the fake is in C; weigh 3 of C against 3 known-good coins, then one final weighing pins it. If A vs B tips, swap coins between pans with known-good fillers so the tilt narrows to 3 suspects with direction locked.",
+    "hint": "For the first weighing, what happens when you split 12 coins into three equal groups of four?",
+    "answer": "Weigh groups A and B (four coins each), leaving C aside. If balanced, the fake is in C; weigh 3 of C against 3 good coins, then finish in one weigh. If A tips, swap suspects with good coins to narrow to 3 with direction known. Three weighings give 27 outcomes for 24 cases.",
     "category": "logic",
     "difficulty": "hard",
     "tags": [
@@ -150,7 +160,8 @@
   },
   {
     "question": "Two guards stand at a fork: one path leads to safety, one to a pit. One guard always tells the truth, the other always lies, and you don't know which is which. You get one yes-or-no question to one guard. What do you ask?",
-    "answer": "Point to a path and ask either guard: \"If I asked the other guard whether this path is safe, would they say yes?\" Then do the opposite. One guard lies, so the answer always passes through exactly one lie — flipping it gives the truth.",
+    "hint": "How do you aim one question so the answer passes through the liar once, no matter whom you ask?",
+    "answer": "Point to a path and ask either guard: 'If I asked the other guard whether this path is safe, would they say yes?' Then do the opposite. The answer passes through one lie and one truth, so flipping it gives the safe path.",
     "category": "logic",
     "difficulty": "hard",
     "tags": [
@@ -165,7 +176,8 @@
   },
   {
     "question": "You have two ropes. Each burns for exactly 60 minutes end to end, but unevenly — one half might take 10 minutes and the other 50. With only a lighter, how do you measure 45 minutes?",
-    "answer": "Light rope A at both ends and rope B at one end. Rope A finishes in 30 minutes regardless of uneven burn. The instant it finishes, light rope B's other end — its remaining 30 minutes burn in 15. 30 + 15 = 45.",
+    "hint": "No matter how unevenly a rope burns, how long does it last if you light both ends at once?",
+    "answer": "Light rope A at both ends and rope B at one end. Rope A burns out in 30 minutes despite uneven burn. At that instant, light rope B's other end so its remaining 30 minutes burn in 15. Together that gives 45 minutes.",
     "category": "logic",
     "difficulty": "hard",
     "tags": [
@@ -179,7 +191,8 @@
   },
   {
     "question": "A bus driver goes past a stop sign, turns left at a 'no left turn' sign, and heads the wrong way down a one-way street — right in front of a police officer, who does nothing. How?",
-    "answer": "He's walking, not driving. Road signs for vehicles don't apply on foot.",
+    "hint": "The puzzle names his job, but does it ever say he was driving a bus?",
+    "answer": "He is walking, not driving. Traffic signs for vehicles do not apply on foot.",
     "category": "logic",
     "difficulty": "medium",
     "tags": [
@@ -193,7 +206,8 @@
   },
   {
     "question": "A cellarman must split 7 full large bottles, 7 full small bottles, 5 empty large bottles, and 5 empty small bottles fairly among 3 people. A large bottle holds twice as much wine as a small one, and each person must get the same wine and the same count of each bottle size. How?",
-    "answer": "Give one person 3 full large, 1 full small, 1 empty large, and 3 empty small bottles. Give each of the other two 2 full large, 3 full small, 2 empty large, and 1 empty small bottles. Everyone receives 7 small-bottles' worth of wine, 4 large bottles, and 4 small bottles.",
+    "hint": "Count the wine in small-bottle units first—how many units and bottles does each person get?",
+    "answer": "One gets 3 full large, 1 full small, 1 empty large, and 3 empty small. The other two each get 2 full large, 3 full small, 2 empty large, and 1 empty small. Every share equals 7 small-bottles of wine, 4 large bottles, and 4 small.",
     "category": "logic",
     "difficulty": "medium",
     "rating": "family",
@@ -208,7 +222,8 @@
   },
   {
     "question": "A certain family party consisted of 1 grandfather, 1 grandmother, 2 fathers, 2 mothers, 4 children, 3 grandchildren, 1 brother, 2 sisters, 2 sons, 2 daughters, 1 father-in-law, 1 mother-in-law, and 1 daughter-in-law — yet only seven persons were present. Can you show how this might be?",
-    "answer": "The seven people were two little girls and a boy, their father and mother, and their father's father and mother. Each person fills multiple roles across the three generations.",
+    "hint": "In a three-generation family, how many labels can one person wear at the same time?",
+    "answer": "Two little girls, a boy, their parents, and their father's parents. Seven people in three generations cover every role because each adult is both a parent and a child or in-law.",
     "category": "logic",
     "difficulty": "medium",
     "rating": "kids",
@@ -224,7 +239,8 @@
   },
   {
     "question": "A farmer must ferry a fox, a chicken, and a sack of grain across a river. His boat fits only him and one item. Left alone, the fox eats the chicken and the chicken eats the grain. How does he get all three across?",
-    "answer": "Take the chicken across; return alone. Take the fox across; bring the chicken back. Take the grain across; return alone. Finally, take the chicken across. The key move is bringing the chicken back.",
+    "hint": "Must every item you ferry to the far bank stay there right away?",
+    "answer": "Take the chicken over and return alone. Take the fox over and bring the chicken back. Swap in the grain, return alone, then fetch the chicken. Bringing the chicken back is the key move.",
     "category": "logic",
     "difficulty": "medium",
     "tags": [
@@ -238,7 +254,8 @@
   },
   {
     "question": "A governor wants to give the smallest possible dinner party and invites his father's brother-in-law, his brother's father-in-law, his father-in-law's brother, and his brother-in-law's father. What is the fewest number of guests he could have?",
-    "answer": "One guest. Through intermarriage between two families, a single man can fill all four roles at once: he can be the host's mother's brother, his father-in-law's brother, his brother's wife's father, and his sister's husband's father.",
+    "hint": "Could all four family titles describe the exact same man?",
+    "answer": "One guest. If two families intermarry, one man can be the host's mother's brother, father-in-law's brother, brother's wife's father, and sister's husband's father at once.",
     "category": "logic",
     "difficulty": "medium",
     "rating": "family",
@@ -254,7 +271,8 @@
   },
   {
     "question": "A man lives on the tenth floor. Every morning he rides the elevator to the ground floor. Coming home, he rides to the seventh floor and walks up three flights — unless it's raining, or someone else is in the elevator. Why?",
-    "answer": "He's short. The 7 button is the highest he can reach. When it rains, he uses his umbrella to press 10; when someone else is there, he asks them.",
+    "hint": "What do an umbrella and a taller passenger both help him reach?",
+    "answer": "He is short. Button 7 is the highest he can reach. On rainy days he presses 10 with his umbrella, and with company he asks them to press it.",
     "category": "logic",
     "difficulty": "medium",
     "tags": [
@@ -268,7 +286,8 @@
   },
   {
     "question": "A man marries many women, one after another, and never divorces any of them — yet he breaks no law. How?",
-    "answer": "He's a minister, priest, or celebrant — he officiates their weddings to other people.",
+    "hint": "Besides getting married yourself, what else can the verb 'marries' mean?",
+    "answer": "He officiates weddings. As a minister, priest, or celebrant, he marries couples to each other rather than to himself.",
     "category": "logic",
     "difficulty": "medium",
     "tags": [
@@ -282,7 +301,8 @@
   },
   {
     "question": "A racehorse vanishes from its stable the night before a big race. A watchdog slept in the yard, yet none of the stable-hands heard it bark. What did Sherlock Holmes conclude?",
-    "answer": "Whoever led the horse out was someone the dog knew well — a watchdog barks at strangers, not familiar faces. In Conan Doyle's 'Silver Blaze' (1892), it was the trainer himself.",
+    "hint": "How does a guard dog react to a stranger compared with someone it already knows?",
+    "answer": "Someone the dog knew took the horse. A watchdog barks at strangers, not familiar faces. In Conan Doyle's 'Silver Blaze' (1892), the culprit was the trainer.",
     "category": "logic",
     "difficulty": "medium",
     "tags": [
@@ -297,7 +317,8 @@
   },
   {
     "question": "Asked what day of the week it was, a countryman answered: \"When the day after to-morrow is yesterday, to-day will be as far from Sunday as to-day was from Sunday when the day before yesterday was to-morrow.\" What day of the week was it?",
-    "answer": "Sunday. When the day after tomorrow (Tuesday) is \"yesterday\", \"today\" will be Wednesday (three days after Sunday); when the day before yesterday (Friday) was \"tomorrow\", \"today\" was Thursday (three days before Sunday).",
+    "hint": "Swap 'day after tomorrow is yesterday' for a shift in days—how far forward does today jump?",
+    "answer": "Sunday. When the day after tomorrow (Tuesday) is 'yesterday', 'today' is Wednesday, 3 days past Sunday. When the day before yesterday (Friday) was 'tomorrow', 'today' was Thursday, 3 days before Sunday.",
     "category": "logic",
     "difficulty": "medium",
     "rating": "kids",
@@ -313,7 +334,8 @@
   },
   {
     "question": "At dawn Monday, a monk climbs a narrow mountain path at his own pace and reaches the summit by sunset. At dawn Tuesday, he walks back down the same path, reaching the bottom by sunset.\nProve he passes some spot on the path at the exact same time of day on both trips.",
-    "answer": "Picture two monks on the same day: one climbing up at dawn, one walking down at dawn. They must cross paths somewhere on the trail. That crossing is the same spot at the same time of day.",
+    "hint": "Instead of two days, picture two monks starting at the top and bottom at dawn together.",
+    "answer": "Put two monks on the path on the same day. One climbs at dawn while the other descends at dawn. They must cross paths somewhere, and that spot shares the same time of day.",
     "category": "logic",
     "difficulty": "medium",
     "tags": [
@@ -328,7 +350,8 @@
   },
   {
     "question": "Four runners — Ava, Ben, Cy, and Dee — finish a race with no ties. Ava finished neither first nor last. Ben beat Cy. Dee finished right after Ava. Cy was not last. What was the order?",
-    "answer": "Ben, Cy, Ava, Dee. Ava must be 2nd or 3rd. If Ava were 2nd, Dee would be 3rd, forcing Ben and Cy into 1st and 4th — impossible since Ben beat Cy and Cy wasn't last. So Ava is 3rd, Dee 4th, Ben 1st, Cy 2nd.",
+    "hint": "If you put Ava in 2nd place, can Ben beat Cy without putting Cy last?",
+    "answer": "Ben, Cy, Ava, Dee. Ava must be 2nd or 3rd. Putting Ava 2nd puts Dee 3rd, leaving Ben and Cy in 1st and 4th—impossible since Ben beat Cy and Cy was not last. So Ava is 3rd and Dee 4th.",
     "category": "logic",
     "difficulty": "medium",
     "tags": [
@@ -341,7 +364,8 @@
   },
   {
     "question": "Three brothers inherit 21 honey barrels: 7 full, 7 half-full, and 7 empty. Each must receive the exact same amount of honey and the same number of barrels, without pouring honey between barrels or taking more than 4 of any one kind. How do they divide them?",
-    "answer": "Each brother gets 7 barrels and 3.5 barrels' worth of honey: one takes 3 full, 1 half-full, and 3 empty; each of the other two takes 2 full, 3 half-full, and 2 empty. (Without the 'at most 4' rule, one could take 1 full, 5 half-full, and 1 empty.)",
+    "hint": "How many barrels and how much total honey must each brother end up with?",
+    "answer": "Each gets 7 barrels and 3.5 barrels of honey. One brother takes 3 full, 1 half-full, and 3 empty. The other two each take 2 full, 3 half-full, and 2 empty. (Without the 'at most 4' rule, 1 full, 5 half, and 1 empty also works.)",
     "category": "logic",
     "difficulty": "medium",
     "rating": "kids",
@@ -356,7 +380,8 @@
   },
   {
     "question": "Three pegs hold a stack of disks, each smaller than the one below. You move one disk at a time and never set a larger disk on a smaller one. What is the fewest moves to shift 3 disks to another peg — and 64 disks?",
-    "answer": "7 moves for 3 disks, and 2^64 - 1 (about 18 quintillion) for 64. Moving n disks takes 2^n - 1 moves. Édouard Lucas popularized the puzzle in 1883 with a legend of 64 golden disks — at one move per second, that's ~585 billion years.",
+    "hint": "Count the fewest moves for 1, 2, and 3 disks—how does each count build on the last?",
+    "answer": "7 moves for 3 disks, and 2^64 - 1 (about 18 quintillion) for 64. Each extra disk doubles the prior count plus one, giving 2^n - 1 moves. At one move per second, 64 disks take about 585 billion years.",
     "category": "logic",
     "difficulty": "medium",
     "tags": [
@@ -371,7 +396,8 @@
   },
   {
     "question": "Three switches outside a sealed room wire to three bulbs inside. You can flip the switches freely, but you may open the door only once. How do you match each switch to its bulb?",
-    "answer": "Switch 1 on for a few minutes, then off. Switch 2 on. Leave switch 3 off. Open the door: the lit bulb is switch 2, the warm dark bulb is switch 1, and the cold dark bulb is switch 3.",
+    "hint": "When a bulb turns off after running for a while, what clue does it still leave behind?",
+    "answer": "Flip switch 1 on for a few minutes, then off. Turn switch 2 on and leave switch 3 off. Open the door: the lit bulb is 2, the warm dark bulb is 1, and the cold dark bulb is 3.",
     "category": "logic",
     "difficulty": "medium",
     "tags": [
@@ -385,7 +411,8 @@
   },
   {
     "question": "Two fugitives—tall Lamson and short Marsh—leave tracks in soft soil straight to a cliff edge, where they end. Lamson's larger prints have a shorter stride, press deeper at the toes while Marsh's press at the heels, and sometimes overlap Marsh's—never the reverse. How did they escape?",
-    "answer": "Marsh walked alone to the cliff edge carrying Lamson's larger boots, swapped into them there, and walked backwards in his own path back to the road. Walking backwards accounts for the shorter stride, deeper toe impressions, and why the larger prints fell on top of the smaller ones.",
+    "hint": "What kind of walk makes your toes press deeper than your heels and shortens your stride?",
+    "answer": "Marsh walked alone carrying Lamson's boots, put them on at the cliff, and walked backwards along his own path. Walking backwards shortens the stride, digs the toes in deeper, and overlaps his earlier prints.",
     "category": "logic",
     "difficulty": "medium",
     "rating": "family",
@@ -401,7 +428,8 @@
   },
   {
     "question": "You meet two islanders. Knights always tell the truth; knaves always lie. Alex says, \"At least one of us is a knave.\" What are Alex and Blair?",
-    "answer": "Alex is a knight and Blair is a knave. If Alex were a knave, his statement would be true — impossible. So Alex is a knight, making Blair the knave. (Raymond Smullyan made knights-and-knaves famous.)",
+    "hint": "Suppose Alex is a knave—would that sentence be a lie or the truth?",
+    "answer": "Alex is a knight and Blair is a knave. If Alex were a knave, saying at least one of them is a knave would be true, a contradiction. So Alex tells the truth, which forces Blair to be the knave.",
     "category": "logic",
     "difficulty": "medium",
     "tags": [
@@ -415,7 +443,8 @@
   },
   {
     "question": "\"Mother, I wish you would give me a bicycle,\" said a girl of twelve the other day. \"I do not think you are old enough yet, my dear,\" was the reply. \"When I am only three times as old as you are you shall have one.\" Now, the mother's age is forty-five years. When may the young lady expect to receive her present?",
-    "answer": "In four and a half years. The daughter will then be 16½ and the mother 49½, which is three times 16½.",
+    "hint": "Their age gap never changes — when is that fixed gap exactly twice the girl's age?",
+    "answer": "In 4½ years. Their age gap stays 33 years forever. When the girl is 16½ and the mother is 49½, that gap is twice the girl's age, so the mother is three times as old.",
     "category": "math",
     "difficulty": "easy",
     "rating": "kids",
@@ -430,7 +459,8 @@
   },
   {
     "question": "A drawer holds 10 red socks and 10 blue socks, all mixed up. In the dark, how many socks must you pull out to be sure you have a matching pair?",
-    "answer": "3. With only 2 colours, by the third sock you must have repeated one — pigeonhole. Two socks could be one of each colour, but a third forces a match.",
+    "hint": "In the worst case, what do your first two socks look like?",
+    "answer": "3 socks. With two colours, your first two pulls can be one red and one blue. The third sock has to match one of them—the pigeonhole principle.",
     "category": "math",
     "difficulty": "easy",
     "tags": [
@@ -444,7 +474,8 @@
   },
   {
     "question": "Five sacks are weighed in groups: sacks 1 and 2 weigh 12 lb; 2 and 3 weigh 13.5 lb; 3 and 4 weigh 11.5 lb; 4 and 5 weigh 8 lb; and sacks 1, 3, and 5 together weigh 16 lb. How much does each sack weigh?",
-    "answer": "5.5, 6.5, 7, 4.5, and 3.5 lb (for sacks 1 to 5). Adding all five weighings gives 61 lb, which counts sack 3 three times and every other sack twice; subtracting twice the sum of the 1st and 4th weighings (40 lb) leaves 21 lb for three times sack 3, so sack 3 is 7 lb, and the rest follow.",
+    "hint": "Add all five weighings together — which single sack gets counted three times while the rest count twice?",
+    "answer": "5.5, 6.5, 7, 4.5, and 3.5 lb (sacks 1 to 5). Adding all five weighings gives 61 lb, counting sack 3 three times and the rest twice. Subtracting twice the 1st and 4th weighings (40 lb) leaves 21 lb for three sack 3s, so sack 3 is 7 lb.",
     "category": "math",
     "difficulty": "easy",
     "rating": "family",
@@ -460,7 +491,8 @@
   },
   {
     "question": "In a group of veterans, 70% have lost an eye, 75% have lost an ear, 80% have lost an arm, and 85% have lost a leg. What percentage, at least, must have lost all four?",
-    "answer": "10%. Adding the four injuries gives 70 + 75 + 80 + 85 = 310 injuries across 100 people, which provides 3 injuries for everyone plus a 4th injury for at least 10 people.",
+    "hint": "Hand out all injuries to 100 people, giving everyone up to 3 first — how many are left for a fourth?",
+    "answer": "10%. Adding the four counts gives 70 + 75 + 80 + 85 = 310 injuries across 100 people. Every person can take 3, leaving at least 10 people with a fourth.",
     "category": "math",
     "difficulty": "easy",
     "rating": "family",
@@ -476,7 +508,8 @@
   },
   {
     "question": "Sir Edwyn de Tudor calculated that if he rode fifteen miles an hour he would arrive at the castle an hour too soon, while if he rode ten miles an hour he would get there an hour too late. How far did Sir Edwyn have to ride?",
-    "answer": "60 miles. At 15 mph the ride takes 4 hours (1 hour too soon) and at 10 mph it takes 6 hours (1 hour too late), so the appointed time is 5 hours at 12 mph.",
+    "hint": "Both rides cover the same distance — how many hours separate arriving an hour early from an hour late?",
+    "answer": "60 miles. The two arrivals are 2 hours apart. At 15 mph, 60 miles takes 4 hours (one hour early), and at 10 mph it takes 6 hours (one hour late), so the target time is 5 hours.",
     "category": "math",
     "difficulty": "easy",
     "rating": "kids",
@@ -492,7 +525,8 @@
   },
   {
     "question": "Ten people at a party each shake hands once with every other person. How many handshakes happen in total?",
-    "answer": "45. Each pair shakes once, so the answer is the number of pairs from 10 people: C(10,2) = 10x9/2 = 45. The /2 is because A-shakes-B is the same handshake as B-shakes-A.",
+    "hint": "If each of the 10 people shakes 9 hands, how many times did you count each shake?",
+    "answer": "45 handshakes. Each of the 10 people shakes 9 hands, giving 90. Divide by 2 because A-shakes-B is the same shake as B-shakes-A: 10 × 9 / 2 = 45.",
     "category": "math",
     "difficulty": "easy",
     "tags": [
@@ -507,7 +541,8 @@
   },
   {
     "question": "A staircase has 8 steps (not counting the top landing). Starting at the bottom, you must reach the top landing twice (finishing there) and return to the ground floor once, stepping on every tread the exact same number of times, one step at a time. What is the fewest total steps?",
-    "answer": "19 steps, using each tread twice. Step to 1, back to the floor, then repeat 3 steps up and 1 back: 1, floor, 1, 2, 3, 2, 3, 4, 5, 4, 5, 6, 7, 6, 7, 8, landing, 8, landing.",
+    "hint": "You must go up, back down, and up again — what is the fewest equal times you can touch each tread?",
+    "answer": "19 steps, touching each tread twice. Step to 1, return to the floor, then repeat 3 up and 1 back: 1, floor, 1, 2, 3, 2, 3, 4, 5, 4, 5, 6, 7, 6, 7, 8, landing, 8, landing.",
     "category": "math",
     "difficulty": "hard",
     "rating": "family",
@@ -523,7 +558,8 @@
   },
   {
     "question": "Among all two-child families that have at least one boy (assuming boys and girls are equally likely), what fraction have two boys?",
-    "answer": "1/3. The four equally likely orders are BB, BG, GB, GG. Ruling out GG leaves three cases (BB, BG, GB), and only one has two boys. Martin Gardner popularized this in Scientific American.",
+    "hint": "Write out all four equally likely orders of two kids, then cross out the impossible one.",
+    "answer": "1/3. The four equally likely orders are BB, BG, GB, and GG. Drop GG and three cases remain (BB, BG, GB), with only one having two boys. Martin Gardner made this paradox famous in Scientific American.",
     "category": "math",
     "difficulty": "hard",
     "tags": [
@@ -537,7 +573,8 @@
   },
   {
     "question": "Can you write 100 as a mixed number using all nine digits (1–9) once each? Here is one way: 91 + 5742/638. Nine other ways also have two figures in the whole-number part, while the eleventh has only one figure there. Can you find this last form?",
-    "answer": "3 + 69258/714 = 100. Dividing 69,258 by 714 gives 97, and adding 3 equals 100 using all nine digits 1–9 once each.",
+    "hint": "Put a small single digit out front — what whole number must the remaining eight-digit fraction equal?",
+    "answer": "3 + 69258/714 = 100. Dividing 69,258 by 714 gives 97, and adding 3 hits 100. Every digit from 1 to 9 appears once.",
     "category": "math",
     "difficulty": "hard",
     "rating": "family",
@@ -553,7 +590,8 @@
   },
   {
     "question": "How many distinct rearrangements are there of the letters in MISSISSIPPI?",
-    "answer": "34,650. It's 11 letters with 1 M, 4 I's, 4 S's, 2 P's, so 11! / (1! 4! 4! 2!) = 39,916,800 / 1,152 = 34,650. Dividing by the factorials of the repeat counts cancels the rearrangements that look identical.",
+    "hint": "Count how many times each letter repeats, since swapping identical letters changes nothing.",
+    "answer": "34,650. The 11 letters have 1 M, 4 I's, 4 S's, and 2 P's. Divide 11 factorial by 4 factorial, 4 factorial, and 2 factorial to cancel identical swaps: 39,916,800 / 1,152 = 34,650.",
     "category": "math",
     "difficulty": "hard",
     "tags": [
@@ -568,7 +606,8 @@
   },
   {
     "question": "In a 24-hour day, how many times do the hour and minute hands of a clock overlap exactly?",
-    "answer": "22 times. In a day the minute hand goes around 24 times; the hour hand goes around twice. The minute hand laps the hour hand 24 - 2 = 22 times. The trap is guessing 24 because you forget the hour hand is also moving — the meetings drift, taking just over 65 minutes apart, so they don't all land neatly on the hour marks.",
+    "hint": "Compare how many full laps the minute hand makes with the hour hand's laps in 24 hours.",
+    "answer": "22 times. In 24 hours the minute hand makes 24 laps and the hour hand makes 2, so the minute hand laps it 24 - 2 = 22 times. Guessing 24 ignores the hour hand moving—the meetings fall a bit over 65 minutes apart.",
     "category": "math",
     "difficulty": "hard",
     "tags": [
@@ -582,7 +621,8 @@
   },
   {
     "question": "In a room of 23 people, what is roughly the probability that at least two share a birthday?",
-    "answer": "About 50% — just over, in fact (50.7%). It feels too low because we instinctively compare ourselves to others (23 comparisons), but the real count is pairs: C(23,2) = 253 pairs, each with a 1/365 shot. Multiply the chances that all 253 pairs miss and you get just under half.",
+    "hint": "Instead of comparing everyone to you, how many distinct pairs of people sit in a room of 23?",
+    "answer": "About 50% (50.7%). People expect lower odds because they count 23 comparisons to themselves. A room of 23 holds 253 distinct pairs, each with a 1/365 chance to match, so the odds of zero matches drop under half.",
     "category": "math",
     "difficulty": "hard",
     "tags": [
@@ -596,7 +636,8 @@
   },
   {
     "question": "On Friday, April 1, 1898, at noon, three clocks are set to 12:00. Clock A keeps true time, clock B gains one minute per day, and clock C loses one minute per day. If left unaltered, on what date and at what time will all three clocks next point to twelve o'clock together?",
-    "answer": "At noon on March 22, 1900. Clock B must gain 12 hours (720 minutes) and clock C must lose 12 hours, which takes 720 days — and 1900 was not a leap year, since century years are only leap years when divisible by 400.",
+    "hint": "How many minutes must a clock drift to hit 12:00 again, and was 1900 a leap year?",
+    "answer": "Noon on March 22, 1900. Clock B must gain 12 hours (720 minutes) and clock C must lose 12 hours, taking 720 days. Century years skip the leap day unless divisible by 400, so 1900 had no February 29.",
     "category": "math",
     "difficulty": "hard",
     "rating": "family",
@@ -612,7 +653,8 @@
   },
   {
     "question": "The combined ages of Mary and Ann are forty-four years, and Mary is twice as old as Ann was when Mary was half as old as Ann will be when Ann is three times as old as Mary was when Mary was three times as old as Ann. How old is Mary?",
-    "answer": "Mary is 27½ years old and Ann is 16½. Working backwards: when Mary was three times as old as Ann they were 16½ and 5½; when Ann is three times 16½ she will be 49½; when Mary was half that (24¾), Ann was 13¾ — and Mary is now twice 13¾.",
+    "hint": "Start at the last clause and work backward, keeping the gap between their ages fixed.",
+    "answer": "Mary is 27½ and Ann is 16½. Working back: when Mary was three times Ann's age, they were 16½ and 5½. When Ann reaches three times 16½, she is 49½; when Mary was half that (24¾), Ann was 13¾, and Mary is now twice 13¾.",
     "category": "math",
     "difficulty": "hard",
     "rating": "family",
@@ -627,7 +669,8 @@
   },
   {
     "question": "Two glasses sit side by side: one holds exactly one cup of water, the other exactly one cup of grape juice. You take a spoonful of juice and stir it into the water. Then you take a spoonful of that mixture and stir it back into the juice.\nIs there now more juice in the water glass, or more water in the juice glass?",
-    "answer": "Exactly equal amounts — neither is more. Here's the clean way to see it: both glasses end with exactly one cup again (a spoon out, a spoon back). So whatever juice is now missing from the juice glass must have been replaced by exactly that much water. The juice that left the juice glass is sitting in the water glass, and the water that took its place is the water that left the water glass — the two amounts have to match, no matter how much you stirred or how big the spoon was.",
+    "hint": "Both glasses end up with exactly one cup again — where did every drop of missing juice have to go?",
+    "answer": "Equal amounts. Both glasses hold one cup at the start and one cup at the end. Any juice missing from the juice glass moved into the water glass, and the water that replaced it matches that exact volume — no matter how you stirred.",
     "category": "math",
     "difficulty": "hard",
     "tags": [
@@ -641,7 +684,8 @@
   },
   {
     "question": "Two trains start at the same time, one from London to Liverpool, the other from Liverpool to London. If they arrive at their destinations one hour and four hours respectively after passing one another, how much faster is one train running than the other?",
-    "answer": "One train is running twice as fast as the other. Since the time t before passing satisfies t/1 = 4/t, they met after 2 hours, so one train took 3 hours in total and the other took 6.",
+    "hint": "If the trains met after t hours, how does each train's time before passing compare to the other's time after?",
+    "answer": "Twice as fast. Each train's pre-meeting time scales with the other's post-meeting time, so t/1 = 4/t gives t = 2 hours. One train takes 3 hours total and the other takes 6.",
     "category": "math",
     "difficulty": "hard",
     "rating": "family",
@@ -657,7 +701,8 @@
   },
   {
     "question": "What is the next number in this sequence: 1, 11, 21, 1211, 111221, 312211, ... ?",
-    "answer": "13112221. It is the look-and-say sequence: each term describes the previous one out loud. 312211 reads as 'one 3, one 1, two 2s, two 1s' → 13112221.\nJohn Conway, who named this 'look-and-say' sequence, proved something startling: its terms keep growing by the same ratio — about 1.303 — forever.",
+    "hint": "Read each term out loud as groups of matching digits — what do you hear for 1211?",
+    "answer": "13112221. Each term describes the previous term out loud: 312211 reads as one 3, one 1, two 2s, and two 1s. John Conway showed the terms keep growing by the same ratio, about 1.303, forever.",
     "category": "math",
     "difficulty": "hard",
     "tags": [
@@ -671,7 +716,8 @@
   },
   {
     "question": "You are on a game show. Behind one of three doors is a car; behind the other two are goats. You pick door 1. The host, who knows what is behind each door, opens door 3 to reveal a goat, then offers to let you switch to door 2. Should you switch?",
-    "answer": "Yes — switching wins 2/3 of the time, staying wins 1/3. Your first pick had a 1/3 chance of being right, so the other two doors together held 2/3. The host, who knows where the car is, always opens a goat door — that doesn't change your door's 1/3, so the whole 2/3 collapses onto the single remaining door. Famously, when Marilyn vos Savant gave this answer in her 1990 'Ask Marilyn' column in Parade, around 10,000 readers wrote in to say she was wrong — nearly 1,000 of them with PhDs. She was right. Even the great mathematician Paul Erdos only believed it after watching a computer play the game out.",
+    "hint": "Before the host opens a door, what share of the odds sits behind the two doors you did not pick?",
+    "answer": "Yes, switch. Your first pick keeps its 1/3 chance, while the other two doors held 2/3 together. Because the host always opens a goat door, that full 2/3 shifts to the one closed door left. Marilyn vos Savant got about 10,000 angry letters for this in 1990, nearly 1,000 from PhDs, yet she was right.",
     "category": "math",
     "difficulty": "hard",
     "tags": [
@@ -685,7 +731,8 @@
   },
   {
     "question": "A baker and a butcher in two villages send their errand boys to each other at the same time, each running at a steady pace. They first pass 720 yards from the baker's shop. Each rests 10 minutes at his destination and heads back, passing again 400 yards from the butcher's. How far apart are the shops?",
-    "answer": "1,760 yards (one mile). At the first meeting they have together covered 1 trip and the baker's boy has run 720 yards; at the second meeting (both having waited 10 minutes) they have covered 3 trips, so the baker's boy has run 3 x 720 = 2,160 yards—400 yards past the butcher's (2,160 - 400 = 1,760).",
+    "hint": "By the second meeting, how many full trips between the shops have the two boys covered combined?",
+    "answer": "1,760 yards (one mile). At the first meeting they finished 1 trip combined and the baker's boy ran 720 yards. By the second meeting they finished 3 trips, so he ran 3 × 720 = 2,160 yards — 400 yards past the butcher's (2,160 − 400 = 1,760).",
     "category": "math",
     "difficulty": "medium",
     "rating": "family",
@@ -701,7 +748,8 @@
   },
   {
     "question": "A bat and a ball cost $1.10 together. The bat costs $1.00 more than the ball. How much does the ball cost?",
-    "answer": "5 cents. The tempting answer is 10 cents, but then the bat would be $1.10 ($1 more) and the two would total $1.20 — too much. If the ball is 5c, the bat is $1.05, gap exactly $1, total exactly $1.10. The lesson: 'more than' means a gap, so the ball is half the leftover 10c.\nThis is the first question on Daniel Kahneman's Cognitive Reflection Test — even most students at top universities answer 10 cents, because the tempting answer arrives before we stop to check it.",
+    "hint": "If the ball were 10 cents, what would the bat cost — and what would both total?",
+    "answer": "5 cents. At 10 cents, the bat would cost $1.10 and the pair would hit $1.20. With a 5-cent ball and a $1.05 bat, the gap is $1.00 and the total is $1.10. That intuition trap opens Daniel Kahneman's Cognitive Reflection Test.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -715,7 +763,8 @@
   },
   {
     "question": "A farmer's man sells half his geese plus half a goose; then a third of the rest plus a third of a goose; then a quarter of the rest plus three-quarters of a goose; then a fifth of the rest plus a fifth of a goose. He returns with 19 geese, and no goose was ever cut. How many did he start with?",
-    "answer": "101 geese. Working backwards from 19: before the fifth-sale he had 24 (24 - 24/5 - 1/5 = 19), before the fourth-sale he had 33 (33 - 33/4 - 3/4 = 24), before the third-sale he had 50 (50 - 50/3 - 1/3 = 33), and at the start he had 101 (101 - 101/2 - 1/2 = 50).",
+    "hint": "Start at 19 geese and reverse each sale one step at a time — what was left before the last fifth?",
+    "answer": "101 geese. Working back from 19: before the last sale he had 24 (24 − 24/5 − 1/5 = 19). Earlier totals were 33 (33 − 33/4 − 3/4 = 24), 50 (50 − 50/3 − 1/3 = 33), and 101 at the start (101 − 101/2 − 1/2 = 50).",
     "category": "math",
     "difficulty": "medium",
     "rating": "family",
@@ -731,7 +780,8 @@
   },
   {
     "question": "A lily pad on a pond doubles in area every day. If it covers the whole pond on day 48, on what day did it cover half the pond?",
-    "answer": "Day 47. Doubling backwards: half-cover is one day before full cover. The trap is dividing 48 by 2 and answering day 24.",
+    "hint": "Step backwards one day from day 48—how much of the pond was covered then?",
+    "answer": "Day 47. If it doubles every day, it was half the size one day before filling the pond. Halving 48 to get day 24 is the trap.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -746,7 +796,8 @@
   },
   {
     "question": "A miller brings 5 loaves of bread and a weaver brings 3 loaves. A third traveller joins them, all three eat equal shares, and the traveller leaves 8 coins for his meal. How should the miller and the weaver fairly divide the 8 coins?",
-    "answer": "The miller gets 7 coins and the weaver gets 1. Sharing 8 loaves equally means each person ate 8/3 of a loaf: the miller supplied 15/3 and contributed 7/3 to the traveller's meal, while the weaver supplied 9/3 and contributed only 1/3.",
+    "hint": "If three people split 8 loaves evenly, how many loaves does each person actually give to the traveller?",
+    "answer": "7 coins to the miller, 1 to the weaver. Eight loaves split three ways is 8/3 each. The miller brought 15/3 and gave 7/3 to the traveller, while the weaver brought 9/3 and gave 1/3.",
     "category": "math",
     "difficulty": "medium",
     "rating": "family",
@@ -762,7 +813,8 @@
   },
   {
     "question": "A schoolteacher, hoping for a few minutes' peace, told the class to add up every whole number from 1 to 100. Almost at once one boy set down his slate with the answer. What is the sum, and what was his shortcut?",
-    "answer": "5050. Rather than adding left to right, pair the numbers from the outside in: 1 + 100 = 101, 2 + 99 = 101, 3 + 98 = 101, and so on. There are 50 such pairs, each totalling 101, so the sum is 50 x 101 = 5050. The boy in the story was Carl Friedrich Gauss, who grew up to be one of the greatest mathematicians who ever lived. The trick generalises: the numbers 1 to n add up to n x (n + 1) / 2.",
+    "hint": "Add the first number and the last number together, then keep pairing inward.",
+    "answer": "5,050. Pair from the outside in: 1 + 100 = 101, 2 + 99 = 101, and so on. Fifty pairs of 101 give 50 × 101 = 5,050. Carl Friedrich Gauss's trick generalizes to n × (n + 1) / 2.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -777,7 +829,8 @@
   },
   {
     "question": "A snail is at the bottom of a 10-metre well. Each day it climbs up 3 metres, but each night it slides back down 2 metres.\nHow many days does it take to climb out?",
-    "answer": "8 days. It's tempting to say the snail gains only 1 metre a day (up 3, back 2) and so needs 10 days — but on the day it reaches the top it's already out and won't slide back. After day 7 it has gained 7 metres (net 1 per day). On day 8 it climbs 3 more, from 7 to 10 metres, and is over the edge before night falls. So 8 days.",
+    "hint": "On the morning the snail reaches the top rim, does it still slide back that night?",
+    "answer": "8 days. After 7 days and nights, the snail is at 7 metres (net 1 metre per day). On day 8 it climbs 3 metres to 10 and leaves the well before night falls. It never slides back that final night.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -791,7 +844,8 @@
   },
   {
     "question": "Can you find the largest possible number containing any nine of the ten digits (calling nought a digit) that can be divided by 11 without a remainder? Can you also find the smallest possible number produced in the same way that is divisible by 11?",
-    "answer": "The largest is 987,652,413 (omitting 0) and the smallest is 102,347,586 (omitting 9). A number is divisible by 11 whenever the sums of its alternating digits differ by 0 or a multiple of 11.",
+    "hint": "Which digit should you drop first, and how do alternating digit sums test divisibility by 11?",
+    "answer": "987,652,413 (dropping 0) and 102,347,586 (dropping 9). A number divides by 11 when the sums of its alternating digits differ by 0 or a multiple of 11. Those two arrangements keep the outer digits as high or low as possible.",
     "category": "math",
     "difficulty": "medium",
     "rating": "family",
@@ -806,7 +860,8 @@
   },
   {
     "question": "Cars are whirling round a circular race track. Asked how many cars are in the race, a spectator replies: 'One-third of the cars in front of the white car added to three-quarters of those behind it gives the answer.' How many cars are racing?",
-    "answer": "13 cars. On a circular track, every other car is both in front of and behind the white car, so calling that count N gives (1/3)N + (3/4)N = N + 1, which solves to N = 12 other cars plus the white car = 13.",
+    "hint": "On a closed loop, how does the count of cars ahead of the white car compare to the count behind it?",
+    "answer": "13 cars. On a circle, every other car is both ahead of and behind the white car. Calling that count N gives (1/3)N + (3/4)N = N + 1, so N = 12 other cars plus the white car.",
     "category": "math",
     "difficulty": "medium",
     "rating": "family",
@@ -822,7 +877,8 @@
   },
   {
     "question": "How many minutes is it until six o'clock if fifty minutes ago it was four times as many minutes past three o'clock?",
-    "answer": "26 minutes. Fifty minutes ago it was 4:44 (104 minutes past three o'clock, which is 4 × 26), making the current time 5:34.",
+    "hint": "How many total minutes sit between 3:00 and 6:00, and what is left after removing those 50 minutes?",
+    "answer": "26 minutes. Between 3:00 and 6:00 are 180 minutes; removing the 50 minutes leaves 130 split as 4 parts to 1. One part is 26 minutes until 6:00 (5:34 now), so 50 minutes ago it was 4:44, which is 104 minutes past 3:00.",
     "category": "math",
     "difficulty": "medium",
     "rating": "kids",
@@ -837,7 +893,8 @@
   },
   {
     "question": "How many squares of any size are on a standard 8x8 chessboard?",
-    "answer": "204. Count by size: 64 single squares (8x8 positions), 49 2x2 squares (7x7 positions), 36 3x3, 25, 16, 9, 4, 1. That's 8^2 + 7^2 + ... + 1^2 = 204.",
+    "hint": "Count beyond 1×1 squares—how many spots can the top-left corner of a 2×2 or 3×3 square sit?",
+    "answer": "204 squares. Count by size: 64 of 1×1, 49 of 2×2, 36 of 3×3, then 25, 16, 9, 4, and 1. Add the squares from 8^2 down to 1^2 to get 204.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -851,7 +908,8 @@
   },
   {
     "question": "How many times does the digit 1 appear when you write out all the page numbers in a 100-page book, from 1 to 100?",
-    "answer": "21 times. Count by position. In the units place, 1 appears in 1, 11, 21, ... 91 — that's 10 times. In the tens place, 1 appears all through 10–19 — another 10 times. And the digit 1 appears once more in 100. So 10 + 10 + 1 = 21. The usual slip is to forget that 11 contains the digit twice, but the place-by-place count handles that automatically.",
+    "hint": "Count the 1s separately in the ones place, the tens place, and the hundreds place.",
+    "answer": "21 times. In the ones place, 1 appears 10 times (1, 11, ..., 91). In the tens place, it appears 10 times (10–19). In the hundreds place, once (100). Adding by place counts both 1s in 11: 10 + 10 + 1 = 21.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -865,7 +923,8 @@
   },
   {
     "question": "I am a two-digit number. The sum of my digits is 12, and if you reverse my digits the new number is 18 more than I am.\nWhat number am I?",
-    "answer": "57. If the digits are a (tens) and b (units), then a + b = 12 and (10b + a) - (10a + b) = 18, so 9(b - a) = 18, meaning b - a = 2. With a + b = 12 and b - a = 2, you get a = 5, b = 7. The number is 57.",
+    "hint": "Reverse a small number like 14 and 41—how does the gap compare with the difference in its digits?",
+    "answer": "57. Reversing digits a and b changes the value by 9 × (b - a). For a gap of 18, b - a must be 2. Together with a + b = 12, that gives a = 5 and b = 7.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -880,7 +939,8 @@
   },
   {
     "question": "If it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets?",
-    "answer": "5 minutes. The tempting answer is 100 minutes, but look at the rate: 5 machines make 5 widgets in 5 minutes, so each machine makes 1 widget in 5 minutes. Give yourself 100 machines and they each make their own widget at the same time — 100 widgets, still in 5 minutes.",
+    "hint": "How long does one machine take to make one widget?",
+    "answer": "5 minutes. Five machines make 5 widgets in 5 minutes, so each machine makes 1 widget in 5 minutes. Put 100 machines to work in parallel and they finish 100 widgets in the same 5 minutes.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -895,7 +955,8 @@
   },
   {
     "question": "Omnibuses leave a terminal in both directions every 15 minutes at a steady speed. A walker sets out along the road just as an outbound bus leaves, and meets an inbound bus 12.5 minutes later. How soon after meeting that bus will the next outbound bus overtake the walker?",
-    "answer": "In 6.25 minutes (6 minutes 15 seconds). Since the inbound bus reaches the terminal 2.5 minutes after passing the walker, buses go 5 times as fast as the walker; the overtaking bus is 15 minutes of bus-travel behind at the start, so it catches up after 18.75 minutes total, or 6.25 minutes after the meeting.",
+    "hint": "After meeting the walker, how long until the inbound bus hits the terminal — what does that tell you about speeds?",
+    "answer": "6.25 minutes (6 min 15 sec). The inbound bus reaches the terminal 2.5 minutes after passing the walker, so buses go 5 times faster. The next outbound bus starts 15 bus-minutes behind and catches up at 18.75 minutes total, or 6.25 minutes after the meeting.",
     "category": "math",
     "difficulty": "medium",
     "rating": "family",
@@ -911,7 +972,8 @@
   },
   {
     "question": "Suppose a smooth steel band fits snugly around the Earth's Equator, touching everywhere. If you add 6 yards to the band's length and raise it equally all the way round, roughly how far off the ground will it float?",
-    "answer": "Nearly 1 yard (about 0.955 yards, or just under 3 feet). Adding 6 yards to any circle's circumference increases its radius by 6 / (2π) ≈ 0.955 yards, whether the circle wraps around the Earth or an orange.",
+    "hint": "Write the circumference formula before and after adding 6 yards — does the Earth's radius stay or cancel?",
+    "answer": "Nearly 1 yard (about 0.955 yards, under 3 feet). Adding 6 yards to any circle lifts its radius by 6 / (2π), regardless of starting size. The result matches whether you wrap the Earth or an orange.",
     "category": "math",
     "difficulty": "medium",
     "rating": "family",
@@ -927,7 +989,8 @@
   },
   {
     "question": "Three friends split a $30 hotel room ($10 each). Later the clerk realises the room was only $25 and sends a bellhop with $5. The bellhop pockets $2 and gives each friend $1 back. So each friend paid $9 (total $27) and the bellhop has $2 — that's $29.\nWhere is the missing dollar?",
-    "answer": "There is no missing dollar — the question adds the wrong things. The friends paid $27 total: $25 went to the hotel, $2 to the bellhop. You should not add the bellhop's $2 to the $27; the $2 is already inside it.",
+    "hint": "Instead of adding the bellhop's $2 to the $27 paid, where did that $2 actually come from?",
+    "answer": "There is no missing dollar. The friends paid $27: $25 went to the hotel and $2 went to the bellhop. Adding the $2 to the $27 double-counts it because the $2 is already inside what they paid.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -941,7 +1004,8 @@
   },
   {
     "question": "Two donkeys run a one-mile race marked off in quarter-miles. They tie: the first three-quarters take 6¾ minutes, the first half-mile takes the same time as the second half, and the third quarter takes the same time as the last quarter. How long did it take to run the whole mile?",
-    "answer": "9 minutes. Because the third and fourth quarters took equal time and the two halves took equal time, the first three quarters took three-quarters of the total race time, so the final quarter took 2¼ minutes (6¾ + 2¼ = 9).",
+    "hint": "Since both halves take the same time and the last two quarters tie, what fraction of the race took 6¾ minutes?",
+    "answer": "9 minutes. Equal halves plus equal third and fourth quarters mean the first three quarters took three-quarters of the total time. So the last quarter took 2¼ minutes, and 6¾ + 2¼ = 9.",
     "category": "math",
     "difficulty": "medium",
     "rating": "kids",
@@ -957,7 +1021,8 @@
   },
   {
     "question": "Two trains are 100 km apart on the same track, heading toward each other at 50 km/h each. A fly starts on the nose of one train flying 75 km/h, bounces off the other train, comes back, bounces off the first train, and keeps zigzagging until the trains meet.\nHow far does the fly fly in total?",
-    "answer": "75 km. The hard way is to add up the infinite series of shrinking back-and-forth trips. The easy way: the trains close the 100 km gap at a combined 100 km/h, so they meet in exactly 1 hour. The fly was in the air, flying at 75 km/h, for that whole hour. 75 km/h x 1 h = 75 km. (Famously, when this was posed to John von Neumann he answered instantly. The questioner said 'ah, you saw the trick' — von Neumann said 'what trick? I just summed the series.')",
+    "hint": "Ignore the zigzags—how long until the two trains collide?",
+    "answer": "75 km. The trains close the 100 km gap at a combined 100 km/h, so they meet in 1 hour. The fly flies at 75 km/h for that whole hour, covering 75 km. (Asked this, John von Neumann reportedly summed the infinite series in his head.)",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -972,7 +1037,8 @@
   },
   {
     "question": "Two travellers walk from 3 o'clock to 9 o'clock along a level road, up a hill, and back the same way. Their pace is 4 mph on level ground, 3 mph uphill, and 6 mph downhill. What total distance did they walk, and (within half an hour) at what time did they reach the hilltop?",
-    "answer": "24 miles, reaching the hilltop within half an hour of 6:30 (between 6:00 and 7:00). Whether on level ground (1/4 + 1/4 hr) or on the hill (1/3 + 1/6 hr), every mile out and back takes half an hour, so in 6 hours they travel 12 miles each way. Covering 12 miles out takes between 3 hours (all level) and 4 hours (all uphill).",
+    "hint": "How long does one mile out and back take on the flat compared to one mile up and down the hill?",
+    "answer": "24 miles, reaching the hilltop between 6:00 and 7:00. Every mile out and back takes half an hour, whether flat (1/4 + 1/4 hr) or hilly (1/3 + 1/6 hr). In 6 hours they cover 12 miles each way, so reaching the top takes 3 to 4 hours.",
     "category": "math",
     "difficulty": "medium",
     "rating": "family",
@@ -988,7 +1054,8 @@
   },
   {
     "question": "What is the smallest positive whole number that is divisible by every integer from 1 to 10?",
-    "answer": "2520. You need the least common multiple of 1 through 10. The prime-power ceiling for each prime up to 10 is 2^3 (from 8), 3^2 (from 9), 5, and 7. Multiply: 8 x 9 x 5 x 7 = 2520.",
+    "hint": "What is the highest power of each prime (2, 3, 5, 7) that stays at or below 10?",
+    "answer": "2,520. Take the least common multiple of 1 through 10 using the highest prime powers up to 10: 2^3 (from 8), 3^2 (from 9), 5, and 7. Multiply 8 × 9 × 5 × 7 to get 2,520.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -1002,7 +1069,8 @@
   },
   {
     "question": "What letter comes next: O, T, T, F, F, S, S, E, ... ?",
-    "answer": "N. They are the first letters of the counting numbers: One, Two, Three, Four, Five, Six, Seven, Eight, Nine.",
+    "hint": "Say the counting numbers out loud and watch each word's first letter.",
+    "answer": "N. Each letter begins a counting number: One, Two, Three, Four, Five, Six, Seven, Eight, Nine.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -1017,7 +1085,8 @@
   },
   {
     "question": "You drive to your grandma's at 30 mph, then return along the same road at 60 mph.\nWhat is your average speed for the round trip?",
-    "answer": "40 mph, not 45. Average speed is total-distance over total-time. Say the trip is 60 miles each way: out takes 2 hours, back takes 1 hour, so 120 miles in 3 hours = 40 mph. The arithmetic mean of speeds only works if you spend equal time at each speed, not equal distance.",
+    "hint": "Try 60 miles each way—what is the total distance divided by the total time?",
+    "answer": "40 mph, not 45. At 60 miles each way, going takes 2 hours and returning takes 1. That is 120 miles in 3 hours, or 40 mph. Averaging speeds works only for equal times, not equal distances.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -1032,7 +1101,8 @@
   },
   {
     "question": "You have a 3-litre jug and a 5-litre jug, and a tap. Neither jug has any markings. How do you measure out exactly 4 litres?",
-    "answer": "Fill the 5-litre jug, then pour from it into the 3-litre jug until the small one is full. That leaves exactly 2 litres in the big jug. Empty the 3-litre jug and pour those 2 litres into it. Now fill the 5-litre jug again, and top up the 3-litre jug (which already holds 2, so it only takes 1 more). Pouring out that 1 litre leaves exactly 4 litres in the 5-litre jug.",
+    "hint": "Fill the 5-litre jug and pour into the 3-litre one—how does the leftover help next?",
+    "answer": "Fill the 5-litre jug and pour into the 3-litre jug to leave 2 litres. Empty the 3-litre jug and move those 2 litres into it. Fill the 5-litre jug again and top off the 3-litre jug with 1 litre, leaving 4 litres in the 5-litre jug.",
     "category": "math",
     "difficulty": "medium",
     "tags": [
@@ -1046,7 +1116,8 @@
   },
   {
     "question": "You roll three dice out of sight. Multiply the first die by 2 and add 5; multiply by 5 and add the second die; multiply by 10 and add the third die. When you tell me the final total (say 386), how do I instantly name all three rolls (1, 3, and 6)?",
-    "answer": "Subtract 250 from the total, and the three digits of the result are the three dice (386 − 250 = 136, so 1, 3, and 6). For rolls a, b, and c, the arithmetic computes ((2a + 5) × 5 + b) × 10 + c = 100a + 10b + c + 250.",
+    "hint": "Plug rolls a, b, and c into each step — what extra constant sits on top of 100a + 10b + c?",
+    "answer": "Subtract 250. The steps turn rolls a, b, and c into ((2a + 5) × 5 + b) × 10 + c, which equals 100a + 10b + c + 250. For 386, removing 250 leaves 136, so the dice are 1, 3, and 6.",
     "category": "math",
     "difficulty": "medium",
     "rating": "kids",
@@ -1062,7 +1133,8 @@
   },
   {
     "question": "'Tis true I have both face and hands,\nAnd move before your eyes,\nYet when I go, my body stands,\nAnd when I stand, I lie.",
-    "answer": "A clock. It has a dial face and moving hands, runs while its case stands still, and \"lies\" (shows the wrong time) when it stops.",
+    "hint": "What object has a face and hands, stays in one spot, and tells the wrong story when it stops?",
+    "answer": "A clock. Its case stays put while its hands run, and when it stops running, it lies by showing the wrong time.",
     "category": "riddle",
     "difficulty": "easy",
     "rating": "kids",
@@ -1077,7 +1149,8 @@
   },
   {
     "question": "I am tall when I am young, and short when I am old. I give light, but the wind is my enemy, and I weep without sadness. What am I?",
-    "answer": "A candle. It starts long and shrinks as it burns, gives off light, is blown out by wind, and 'weeps' melted wax down its sides.",
+    "hint": "What shrinks every hour it gives light, dies in a breeze, and drips down its own sides?",
+    "answer": "A candle. It starts tall and melts shorter as it burns. Wind blows out its flame, and warm wax drips like tears.",
     "category": "riddle",
     "difficulty": "easy",
     "rating": "kids",
@@ -1088,7 +1161,8 @@
   },
   {
     "question": "I follow you all day long, but vanish when night falls or a light shines straight above. I am tall in the morning, short at noon, and tall again at dusk. What am I?",
-    "answer": "A shadow. It needs light to exist, disappears in darkness or under an overhead sun, and stretches long when the sun is low — short when the sun is high overhead.",
+    "hint": "Where does the sun sit in the morning, at noon, and at dusk — and what moves along the ground with it?",
+    "answer": "A shadow. It needs light to show up and disappears in the dark or under direct overhead light. A low sun stretches it long; a high sun shrinks it short.",
     "category": "riddle",
     "difficulty": "easy",
     "rating": "kids",
@@ -1099,7 +1173,8 @@
   },
   {
     "question": "I have cities, but no houses. I have mountains, but no trees. I have rivers, but no fish. What am I?",
-    "answer": "A map. Everything on a map is represented, not real: city names without buildings, mountain shading without forests, blue lines without water or anything swimming in them.",
+    "hint": "Where can you see cities, peaks, and rivers laid out flat with nothing real living on them?",
+    "answer": "A map. Names stand in for buildings, shading stands in for mountains, and blue lines stand in for water — nothing on the page is alive.",
     "category": "riddle",
     "difficulty": "easy",
     "rating": "kids",
@@ -1110,7 +1185,8 @@
   },
   {
     "question": "I run but never walk, I have a bed but never sleep, I have a mouth but never eat, and I murmur but never talk. What am I?",
-    "answer": "A river. Rivers 'run' (flow), have a 'riverbed', empty into the sea at a 'mouth', and 'murmur' as water moves over stones — but they don't do any of these things the way a person would.",
+    "hint": "What moving thing in nature shares the words \"run,\" \"bed,\" and \"mouth\"?",
+    "answer": "A river. It runs downhill, rests on a riverbed, opens into the sea at a mouth, and murmurs over stones — none of it like a person.",
     "category": "riddle",
     "difficulty": "easy",
     "rating": "kids",
@@ -1121,7 +1197,8 @@
   },
   {
     "question": "I speak without a mouth and hear without ears. I have no body, but I come alive with the wind. What am I?",
-    "answer": "An echo. It repeats your voice without having a mouth, answers sounds without ears, has no physical body, and is carried on air.",
+    "hint": "What repeats your words across a canyon or empty hall with no body of its own?",
+    "answer": "An echo. Sound bounces back on the air to repeat your voice, without needing a mouth, ears, or a body.",
     "category": "riddle",
     "difficulty": "easy",
     "rating": "kids",
@@ -1132,7 +1209,8 @@
   },
   {
     "question": "The more you take, the more you leave behind. What are they?",
-    "answer": "Footsteps. Every step you take leaves another footprint behind you — so the more steps you take, the more you leave.",
+    "hint": "When you walk across wet sand, what do you leave behind each time you take another?",
+    "answer": "Footsteps. Every step you take forward leaves another print behind you.",
     "category": "riddle",
     "difficulty": "easy",
     "rating": "kids",
@@ -1143,7 +1221,8 @@
   },
   {
     "question": "Two bodies have I,\nThough both joined in one\nThe stiller I stand,\nThe faster I run.",
-    "answer": "An hourglass. Its two glass bulbs are joined at a narrow waist, and the sand flows smoothly only when it stands still.",
+    "hint": "What two-bulb timer runs best when left completely still so grains can fall?",
+    "answer": "An hourglass. Two glass bulbs join at a narrow waist, letting sand trickle smoothly while the frame stands still.",
     "category": "riddle",
     "difficulty": "easy",
     "rating": "kids",
@@ -1158,7 +1237,8 @@
   },
   {
     "question": "What force and strength cannot get through\nI with a gentle touch can do;\nAnd many in the streets would stand,\nWere I not, as friend, at hand.",
-    "answer": "A key. A gentle turn opens a locked door that brute strength cannot break through, letting people inside their homes.",
+    "hint": "What everyday pocket object lets you pass a locked barrier without using force?",
+    "answer": "A key. A gentle turn opens a door that raw strength cannot force.",
     "category": "riddle",
     "difficulty": "easy",
     "rating": "kids",
@@ -1173,7 +1253,8 @@
   },
   {
     "question": "What gets bigger the more you take away from it?",
-    "answer": "A hole. Every scoop of dirt you remove makes the hole larger, not smaller — taking away is exactly what grows it.",
+    "hint": "When you scoop more dirt out of the ground, what happens to the empty space?",
+    "answer": "A hole. Each scoop removes material, so taking more away makes the empty space grow larger.",
     "category": "riddle",
     "difficulty": "easy",
     "rating": "kids",
@@ -1184,7 +1265,8 @@
   },
   {
     "question": "What has a neck but no head, and two arms but no hands?",
-    "answer": "A shirt (or a sweater). It has a 'neck' where your head goes through and two 'arms' (the sleeves), but none of the body parts that would normally go with them.",
+    "hint": "Check what you wear on your upper body — which openings borrow names from body parts?",
+    "answer": "A shirt (or a sweater). Its collar forms a neck and its sleeves form two arms, with no head or hands attached.",
     "category": "riddle",
     "difficulty": "easy",
     "rating": "kids",
@@ -1195,7 +1277,8 @@
   },
   {
     "question": "What has hands but cannot clap?",
-    "answer": "A clock. Its 'hands' are the pointers that show the hours and minutes — they go round and round but can never come together to clap.",
+    "hint": "Which everyday object keeps parts called \"hands\" moving in circles instead of together?",
+    "answer": "A clock. Its pointers are called hands, and they sweep around the dial without ever clapping.",
     "category": "riddle",
     "difficulty": "easy",
     "rating": "kids",
@@ -1206,6 +1289,7 @@
   },
   {
     "question": "What is that which has been to-morrow, and will be yesterday?",
+    "hint": "Stand in yesterday, then stand in tomorrow — which single day do both phrases point to?",
     "answer": "Today. Yesterday's tomorrow was today, and tomorrow's yesterday will also be today.",
     "category": "riddle",
     "difficulty": "easy",
@@ -1221,7 +1305,8 @@
   },
   {
     "question": "First you throw away my outside, then cook my inside. Then you eat my outside, and throw away my inside. What am I?",
-    "answer": "Corn on the cob. You strip the husk (outside) and boil the kernels (inside). Then you eat the kernels — which are now on the outside of the cob — and throw away the cob (inside).",
+    "hint": "What food do you peel before boiling, nibble off the outside, and toss the bare core?",
+    "answer": "Corn on the cob. You peel the husk (outside) and boil the kernels (inside). Then you eat the kernels from the outside and toss the cob (inside).",
     "category": "riddle",
     "difficulty": "medium",
     "tags": [
@@ -1235,7 +1320,8 @@
   },
   {
     "question": "I never offend thee,\nYet thou dost me whip,\nWhich doth not amend me,\nThough I dance and skip;\nWhen I'm upright thou dost like me best,\nAnd severely dost whip me when I want to rest.",
-    "answer": "A spinning top. Traditional whipping tops were kept upright and spinning by flicking them with a small whip whenever they slowed down to rest.",
+    "hint": "What toy stays upright only while spinning fast and gets flicked again as it slows?",
+    "answer": "A spinning top. Old whipping tops stayed upright only when flicked with a small whip each time they slowed down.",
     "category": "riddle",
     "difficulty": "medium",
     "rating": "family",
@@ -1250,7 +1336,8 @@
   },
   {
     "question": "I was before the world began,\nAnd shall forever last;\nEre father Adam was a man,\nOr out of Eden cast.\nYour youthful moments I attend,\nAnd mitigate your grief;\nThe industrious peasant I befriend,\nTo pris'ners give relief.\nMake much of me if you are wise,\nAnd use me while you may,\nFor you will lose me in a trice,\nAs I for no man stay.",
-    "answer": "Time. It existed before creation and continues forever, eases grief, passes for everyone, and stops for no one.",
+    "hint": "What unseen thing slips away for everyone alike, even if you try to save or spend it?",
+    "answer": "Time. It started before the world, outlasts everyone, eases grief, and pauses for no one.",
     "category": "riddle",
     "difficulty": "medium",
     "rating": "family",
@@ -1265,7 +1352,8 @@
   },
   {
     "question": "My clothing's fine as velvet rare,\nThough under earth my dwellings are;\nAnd when above it I appear,\nMy enemies put me oft in fear.\nThe gard'ner does at me repine,\nI spoil his works as he does mine.",
-    "answer": "A mole. It has soft, velvety fur, lives in underground tunnels, and spoils garden beds just as the gardener digs up its burrows.",
+    "hint": "Think of a soft-furred animal that lives underground and leaves mounds across a garden.",
+    "answer": "A mole. It has soft velvet fur, digs underground tunnels, and wrecks garden beds while gardeners dig up its burrows.",
     "category": "riddle",
     "difficulty": "medium",
     "rating": "kids",
@@ -1281,7 +1369,8 @@
   },
   {
     "question": "My form is beauteous to the ravish'd sight,\nMy habit gay, my color gold or white;\nWhen ladies take the air, I without pride,\nA faithful partner am close by their side.\nI near their persons constantly remain,\nA favorite slave, bound with a golden chain;\nAnd though I can both speak and go alone,\nYet are my motions to myself unknown.",
-    "answer": "A watch. Worn on a gold chain (like a pocket watch), it ticks and moves on its own without knowing how it works.",
+    "hint": "In the 1800s, what small machine did someone carry on a gold chain that moved on its own?",
+    "answer": "A watch. Worn on a gold chain like a pocket watch, it keeps moving and ticking on its own with no mind behind the motion.",
     "category": "riddle",
     "difficulty": "medium",
     "rating": "family",
@@ -1296,7 +1385,8 @@
   },
   {
     "question": "My nose is long, my back is broad and round,\nAnd in cold weather of great use I'm found;\nNo load I carry, yet I puff and blow,\nAs much as heavy loaded porters do.",
-    "answer": "A pair of bellows. With a long nozzle and wide rounded sides, it puffs and blows air to fan a fire in cold weather.",
+    "hint": "What fireside tool blows air out a long snout when you squeeze its wide sides together?",
+    "answer": "A pair of bellows. It has a long nozzle and wide rounded sides that pump air to feed a fire.",
     "category": "riddle",
     "difficulty": "medium",
     "rating": "kids",
@@ -1311,7 +1401,8 @@
   },
   {
     "question": "Two twins we are, and, let it not surprise,\nAlike in every feature, shape, and size:\nWe're square, or round, of brass or iron made,\nSometimes of wood, yet useful found in trade;\nBut, to conclude, for all our daily pains,\nWe by the neck are often hung in chains.",
-    "answer": "A pair of scales. A balance scale has two identical pans of metal or wood hung by chains from a beam to weigh goods in trade.",
+    "hint": "Picture an old shopkeeper’s counter — what hanging twin pans were used in trade?",
+    "answer": "A pair of scales. Two matching pans of metal or wood hang by chains from a beam to balance and weigh goods.",
     "category": "riddle",
     "difficulty": "medium",
     "rating": "kids",
@@ -1326,7 +1417,8 @@
   },
   {
     "question": "What can travel all the way around the world while staying in one corner?",
-    "answer": "A postage stamp. It sits in the corner of an envelope and rides along to the other side of the world without ever leaving its spot.",
+    "hint": "What flat piece of paper rides across oceans while staying stuck to one corner?",
+    "answer": "A postage stamp. It stays glued to the corner of an envelope while the letter travels around the world.",
     "category": "riddle",
     "difficulty": "medium",
     "rating": "kids",
@@ -1337,7 +1429,8 @@
   },
   {
     "question": "What walks on four legs in the morning, two legs at noon, and three legs in the evening?",
-    "answer": "A human being. The 'day' is a whole life: a baby crawls on all fours, an adult walks upright, and an elder leans on a cane. Morning, noon, and evening stand in for the stages of life.",
+    "hint": "What if morning, noon, and evening mark stages of a life — and a cane counts as a third leg?",
+    "answer": "A human being. A baby crawls on four limbs, an adult walks on two legs, and an elder uses a cane as a third. The day stands for a whole life.",
     "category": "riddle",
     "difficulty": "medium",
     "tags": [
@@ -1352,7 +1445,8 @@
   },
   {
     "question": "A carpenter carves a pillar from a 3-by-1-by-1-foot block of wood and is paid for every cubic inch removed. The buyer objects that weight isn't reliable because the wood's inner core may differ in density from the outside. How can the carpenter easily prove the exact volume cut away?",
-    "answer": "Build a box with internal dimensions 3 by 1 by 1 feet, place the carved pillar inside, and fill the remaining space level with fine dry sand. Remove the pillar without spilling any sand—the volume of sand left in the box (1 cubic foot) equals the exact volume of wood cut away.",
+    "hint": "If weight can lie, how could you measure the missing wood by filling the empty space around the pillar?",
+    "answer": "Fill a matching 3×1×1-foot box around the pillar with fine dry sand. Level the top, then lift out the pillar without spilling. The sand left behind fills the exact space carved away — 1 cubic foot in all — ignoring any change in wood density.",
     "category": "science",
     "difficulty": "easy",
     "rating": "kids",
@@ -1368,7 +1462,8 @@
   },
   {
     "question": "Why can you see your breath on a cold day?",
-    "answer": "The air you breathe out is warm and almost saturated with water vapour from your lungs. When that warm wet air hits cold outside air, it cools so fast that the air can no longer hold all the vapour — the extra water condenses into millions of tiny liquid droplets, which is exactly what a cloud is. You're literally breathing out a tiny cloud. On a warm day the same vapour comes out, but the surrounding air can still hold it as invisible gas, so nothing condenses and you see nothing.",
+    "hint": "Warm breath holds invisible water gas — what happens when it suddenly meets freezing air?",
+    "answer": "It condenses into a tiny cloud. Warm breath leaves your lungs nearly full of invisible water vapor. Cold air chills it fast enough that the extra water turns into tiny liquid droplets you can see; warm air keeps it invisible.",
     "category": "science",
     "difficulty": "easy",
     "tags": [
@@ -1381,7 +1476,8 @@
   },
   {
     "question": "Why do we have day and night?",
-    "answer": "Because the Earth spins. Our planet turns all the way around once about every 24 hours, like a slow merry-go-round. The half facing the Sun has daytime; the half turned away is in its own shadow and has night. As the Earth keeps spinning, your spot rotates from the sunny side to the dark side and back — so it isn't the Sun moving across the sky, it's the ground under your feet turning.",
+    "hint": "Instead of the Sun circling us, what happens if a lamp shines on one side of a spinning globe?",
+    "answer": "Earth spins. It turns all the way around roughly once every 24 hours. The half facing the Sun gets day, and the half in its own shadow gets night. The Sun is not crossing the sky — the ground under your feet is turning.",
     "category": "science",
     "difficulty": "easy",
     "tags": [
@@ -1394,7 +1490,8 @@
   },
   {
     "question": "Why is the sky blue?",
-    "answer": "Sunlight is a mix of all colours, but when it hits the molecules in our atmosphere (mostly nitrogen and oxygen) the shorter, bluer wavelengths get scattered in every direction far more than the longer, redder ones. This is called Rayleigh scattering. So when you look at the sky away from the Sun, what you see is sunlight that has been bounced sideways into your eyes — and that scattered light is dominated by blue. At sunset the Sun's light travels through much more atmosphere to reach you, so by the time it arrives, almost all the blue has been scattered away and only the reds and oranges are left.",
+    "hint": "Sunlight holds every color — which wavelengths bounce sideways most easily off tiny air molecules?",
+    "answer": "Blue light scatters best. When sunlight hits air molecules, mostly nitrogen and oxygen, short blue wavelengths bounce sideways far more than long red ones. That effect, Rayleigh scattering, paints the sky blue. At sunset, light crosses more air, so the blue scatters away and reds and oranges stay.",
     "category": "science",
     "difficulty": "easy",
     "tags": [
@@ -1409,7 +1506,8 @@
   },
   {
     "question": "You're in a car holding the string of a helium balloon. The car accelerates forward hard. Which way does the balloon swing — back, or forward?",
-    "answer": "Forward. When the car accelerates, everything that has mass (you, the air inside the car, your coffee) gets pushed backwards relative to the car by inertia. The air inside the car is heavier than helium, so the air piles up at the back and the pressure becomes higher at the back than at the front. The light helium balloon floats away from high pressure toward low pressure — exactly the way it floats up away from the denser air below it on the ground. Acceleration acts like a sideways gravity, and helium always rises against gravity.",
+    "hint": "When the car speeds up, heavier cabin air piles up at the back — which way does lighter helium move?",
+    "answer": "Forward. Acceleration pushes heavier air toward the back of the car, creating higher pressure behind you than in front. A light helium balloon floats away from high pressure toward low pressure. Acceleration acts like sideways gravity, and helium rises against gravity.",
     "category": "science",
     "difficulty": "hard",
     "tags": [
@@ -1422,7 +1520,8 @@
   },
   {
     "question": "You're sitting in a small boat floating in a swimming pool, holding a heavy iron ball. You throw the ball over the side into the pool, and it sinks to the bottom. Does the water level in the pool rise, fall, or stay the same?",
-    "answer": "It falls — slightly. While the ball was in the boat, the boat had to float a little lower, pushing aside an amount of water equal to the ball's full weight. Once the ball is sunk, it only pushes aside water equal to its own volume. Iron is much denser than water, so a ball that weighs a lot takes up very little space — it displaces far less water sitting on the bottom than it did riding in the boat. Less water pushed aside means the level drops.",
+    "hint": "Does a dense ball push aside more water when a boat holds its whole weight, or only its own size underwater?",
+    "answer": "It falls slightly. Inside the boat, the iron ball makes the boat displace water equal to the ball's full weight. Sunk on the bottom, it displaces water equal only to its own volume. Because iron is much denser than water, it pushes aside less water once sunk.",
     "category": "science",
     "difficulty": "hard",
     "tags": [
@@ -1437,7 +1536,8 @@
   },
   {
     "question": "A penny is dropped from the top of the Empire State Building (about 380 m). When it hits the ground, will it punch through the pavement, kill someone, or barely sting?",
-    "answer": "It barely stings. A penny is light and flat, so air resistance catches up with gravity very quickly — it reaches terminal velocity (about 40 km/h, or 25 mph) after only about 15 m of fall. After that it doesn't speed up no matter how far it has left to drop, and it flutters down like a leaf. At 40 km/h a 2.5-gram penny carries far too little energy to do real damage; it would feel like being flicked. The 'penny from a skyscraper kills' story is a myth.",
+    "hint": "Does a falling flat coin speed up forever, or does air push back until its speed flattens out?",
+    "answer": "It barely stings. A light, flat penny hits terminal velocity — about 40 km/h (25 mph) — after falling roughly 15 m, then stops speeding up. At that speed, a 2.5-gram coin packs less punch than a flicked finger. The deadly skyscraper penny is a myth.",
     "category": "science",
     "difficulty": "medium",
     "tags": [
@@ -1450,7 +1550,8 @@
   },
   {
     "question": "A primary rainbow goes red-orange-yellow-green-blue-violet from outside to inside. Sometimes you can see a fainter second rainbow above it. What order are the colours in?",
-    "answer": "Reversed — violet on the outside, red on the inside. A rainbow is sunlight that has entered a raindrop, bounced off the back, and come out the front, split into colours by refraction. The primary bow uses one internal bounce. The secondary bow is light that bounced twice inside the drop before coming out. That extra bounce flips the geometry, so the colour order is reversed, and because some light escapes at each bounce, the secondary bow is dimmer.",
+    "hint": "Each bounce inside a raindrop flips the light — what does a second bounce do to the color order?",
+    "answer": "Violet on the outside, red on the inside. Primary rainbows come from sunlight bouncing once inside each raindrop. A fainter secondary bow comes from light that bounces twice. That extra bounce flips the color order and lets more light escape, making it dimmer.",
     "category": "science",
     "difficulty": "medium",
     "tags": [
@@ -1464,7 +1565,8 @@
   },
   {
     "question": "A swimming pool feels freezing the moment you jump in, but fine a few minutes later, even though the water temperature hasn't changed. Why?",
-    "answer": "Two things. First, water pulls heat out of your skin about 25 times faster than air does, so when you first get in you lose warmth very quickly and feel a sharp chill. Second, your skin doesn't sense absolute temperature — it senses how fast heat is leaving. After a minute a thin layer of water right against your skin warms up, the heat loss slows to a trickle, and your nerves stop reporting 'cold'. The pool is just as cool as before; you've simply stopped losing heat quickly.",
+    "hint": "Your skin senses how fast heat leaves your body, not true temperature — what changes after a minute?",
+    "answer": "Heat stops rushing out. Water pulls heat from skin about 25 times faster than air, causing that first shock. Soon a thin layer of water next to your skin warms up, heat loss slows, and your nerves stop shouting cold. The pool stays cool; you lose heat slower.",
     "category": "science",
     "difficulty": "medium",
     "tags": [
@@ -1478,7 +1580,8 @@
   },
   {
     "question": "If you light a candle on the International Space Station, what shape is the flame?",
-    "answer": "A small blue sphere. On Earth the familiar teardrop shape exists because hot air is less dense than cool air, so it rises — pulling fresh oxygen in from below and stretching the flame upward. In orbit everything is in free fall, so there is no 'up' for hot air to rise to. Convection stops. Oxygen can only reach the flame by slow diffusion from all sides, so the flame burns as a tiny ball, cooler and dimmer than on Earth, and blue because there is too little oxygen for the yellow soot glow we usually see.",
+    "hint": "Hot air rises only when gravity pulls cool air down — without that draft, how does a flame spread?",
+    "answer": "A small blue sphere. On Earth, rising hot air pulls fresh oxygen up from below and stretches flames into teardrops. In free fall, there is no up, so convection stops. Oxygen reaches the flame by slow diffusion from all sides, giving a tiny, dim, cooler blue ball.",
     "category": "science",
     "difficulty": "medium",
     "tags": [
@@ -1492,7 +1595,8 @@
   },
   {
     "question": "When you're riding in a car, why does the Moon seem to follow you while the trees and houses rush past?",
-    "answer": "Because the Moon is incredibly far away — about 384,000 km. Driving a few hundred metres barely changes the angle from you to the Moon, so it looks like it's staying put right beside you. Nearby trees and houses are so close that moving even a little sweeps them quickly across your view. With nothing close to the Moon to compare it against, your brain reads 'it isn't sliding past like everything else' as 'it must be following me'.",
+    "hint": "Hold a thumb near your face and step sideways while watching a distant tree — which seems to shift faster?",
+    "answer": "The Moon is about 384,000 km away. Driving a few hundred meters barely changes your angle to it, so it stays put in your window. Nearby trees sweep past fast as your angle shifts. With nothing near the Moon to compare against, your brain thinks it follows you.",
     "category": "science",
     "difficulty": "medium",
     "tags": [
@@ -1506,7 +1610,8 @@
   },
   {
     "question": "Why do stars twinkle, but planets usually shine with a steady light?",
-    "answer": "It's the air, not the stars. Starlight reaches us as a single pinpoint, and as it passes through churning layers of our atmosphere it gets bent this way and that, so the point of light flickers and shifts — that's twinkling. A planet is far closer, so instead of a single point it's really a tiny disk made of many points of light. Each point twinkles, but the flickers average out across the disk, so the planet looks steady. (This is also why telescopes in space see so much more sharply — no air to twinkle through.)",
+    "hint": "Compare a single pinpoint of light crossing shaky air with a tiny disk made of many points side by side.",
+    "answer": "Air makes stars twinkle. Starlight arrives as one pinpoint, so shifting air bends it into a flicker. Planets are closer and form tiny disks made of many points. Each point flickers, but the flickers average out across the disk into a steady glow.",
     "category": "science",
     "difficulty": "medium",
     "tags": [
@@ -1520,7 +1625,8 @@
   },
   {
     "question": "Why does ice float, when almost every other solid sinks in its own liquid?",
-    "answer": "Water is weird. Most substances pack tighter as they freeze, so the solid is denser than the liquid and sinks. But water molecules have a lopsided shape and form hydrogen bonds, and when water freezes those bonds lock the molecules into an open hexagonal cage with more empty space between them than in liquid water. So ice is about 9% less dense than liquid water (roughly 917 vs 1000 kg per cubic metre) and floats. This is the reason lakes freeze top-down rather than bottom-up — which is lucky for the fish underneath.",
+    "hint": "What happens to the empty space between water molecules when they lock into stiff ice crystals?",
+    "answer": "Ice traps extra space. Most liquids pack tighter as they freeze and sink. Water molecules are lopsided, so hydrogen bonds lock them into an open hexagonal cage when frozen. Ice is about 9% less dense than water (917 vs 1000 kg per cubic meter), so it floats and lakes freeze top-down.",
     "category": "science",
     "difficulty": "medium",
     "tags": [
@@ -1533,7 +1639,8 @@
   },
   {
     "question": "You have one raw egg and one hard-boiled egg, identical from the outside. Without cracking them, how can you tell which is which?",
-    "answer": "Spin them on a flat surface. The hard-boiled egg is solid all the way through — shell and insides spin together as one rigid body, so it spins fast and smoothly. The raw egg has a liquid yolk and white inside; when you spin the shell, the liquid lags behind due to its inertia, sloshes around, and shifts the centre of mass, so it wobbles and spins much more slowly. Bonus test: briefly stop each egg with a fingertip and let go. The boiled egg stays stopped. The raw egg starts moving again on its own — the liquid inside was still spinning even after you stopped the shell.",
+    "hint": "If you set both eggs spinning on a flat table, how would a liquid center behave next to a solid one?",
+    "answer": "Spin both on a flat table. The hard-boiled egg spins fast and steady as one solid piece. The raw egg wobbles slowly because its liquid yolk lags behind and sloshes. Stop each briefly with a fingertip and let go: the boiled egg stays still, while the raw egg restarts.",
     "category": "science",
     "difficulty": "medium",
     "tags": [
@@ -1546,7 +1653,8 @@
   },
   {
     "question": "A certain village in Japan lies in a very low valley, yet at noon every day the sun is over 3,000 miles closer to the villagers than when it rises or sets. In what part of Japan is the village?",
-    "answer": "Anywhere in Japan! When the sun sits on the horizon at sunrise or sunset, it is roughly one Earth radius (nearly 4,000 miles) farther away from any spot than when it is overhead at noon.",
+    "hint": "Picture Earth as a giant globe: at noon the sun is overhead, while at sunrise it sits out along the horizon.",
+    "answer": "Anywhere in Japan. At sunrise or sunset, the sun sits out on the horizon — roughly one Earth radius, nearly 4,000 miles, farther from any spot than when it sits overhead at noon. The low valley plays no part.",
     "category": "spatial",
     "difficulty": "easy",
     "rating": "kids",
@@ -1562,7 +1670,8 @@
   },
   {
     "question": "How many faces, edges, and corners (vertices) does a cube have?",
-    "answer": "6 faces, 12 edges, and 8 corners. A handy check is Euler's formula for any solid like this: corners minus edges plus faces equals 2 (8 - 12 + 6 = 2).",
+    "hint": "Count the flat sides first, then trace each line around the top, bottom, and four upright posts.",
+    "answer": "6 faces, 12 edges, and 8 corners. Euler's formula checks it for solids like this: corners minus edges plus faces equals 2 (8 - 12 + 6 = 2).",
     "category": "spatial",
     "difficulty": "easy",
     "tags": [
@@ -1576,7 +1685,8 @@
   },
   {
     "question": "On a standard die, opposite faces always add up to 7. A die sits on a table and you can see a 2, a 3, and a 6 on its three visible faces. What three numbers are on the hidden faces?",
-    "answer": "5, 4, and 1. Opposite faces sum to 7, so the face opposite 2 is 5, opposite 3 is 4, and opposite 6 is 1. The three hidden faces are exactly the partners of the three you can see.",
+    "hint": "Pair each number you can see with the partner it needs to make 7.",
+    "answer": "5, 4, and 1. Opposite faces on a standard die add up to 7. That puts 5 opposite 2, 4 opposite 3, and 1 opposite 6. Those three partners are the hidden faces.",
     "category": "spatial",
     "difficulty": "easy",
     "tags": [
@@ -1590,7 +1700,8 @@
   },
   {
     "question": "A cube of sugar is made of 27 little cubes (3 along each edge). A worm starts inside the very centre cube and eats its way through, moving to a cube sharing a face each time, eating every one of the 27 cubes exactly once. Can it finish, no matter where it ends?",
-    "answer": "No — it's impossible. Colour the 27 cubes like a 3-D checkerboard: 14 cubes of one colour, 13 of the other, and the centre cube is in the smaller group of 13. Every move switches colour, so eating all 27 cubes means a colour pattern that starts and ends on the larger (14) group — but the worm starts on the smaller (13) group. The counts don't allow it, so no such path exists.",
+    "hint": "Color the 27 cubes like a 3-D checkerboard — does the center sit in the bigger color group or the smaller?",
+    "answer": "No. Color the 27 cubes like a 3-D checkerboard: 14 of one color, 13 of the other. Every move flips colors, so a path through all 27 must start and end on the larger group of 14. The center cube belongs to the smaller group of 13.",
     "category": "spatial",
     "difficulty": "hard",
     "tags": [
@@ -1605,7 +1716,8 @@
   },
   {
     "question": "A rectangular room is 30 feet long, 12 feet wide, and 12 feet high. A spider sits on the middle of one end wall, 1 foot from the ceiling, and a fly rests on the opposite wall, 1 foot from the floor in the centre. Without dropping or using its web, what is the shortest distance the spider must crawl?",
-    "answer": "40 feet, not 42. Unfold the room flat like a cardboard box so the spider crosses five faces in a straight line (an end wall, ceiling, side wall, floor, and opposite wall)—the hypotenuse of a right triangle with legs 32 feet and 24 feet, giving sqrt(32^2 + 24^2) = 40 feet.",
+    "hint": "Unfold the room like a cardboard box — can a straight line across five faces beat one across three?",
+    "answer": "40 feet, not 42. Unfold the room flat like a box so the spider crosses five faces in a straight line: end wall, ceiling, side wall, floor, and opposite wall. That line is the hypotenuse of a right triangle with legs 32 ft and 24 ft: sqrt(32^2 + 24^2) = 40 feet.",
     "category": "spatial",
     "difficulty": "hard",
     "rating": "family",
@@ -1621,7 +1733,8 @@
   },
   {
     "question": "A standard soccer ball is stitched from black pentagons and white hexagons. There are 20 hexagons. How many pentagons must there be?",
-    "answer": "Exactly 12, and it has to be 12 — no choice. A soccer ball is a truncated icosahedron, a convex polyhedron, so it obeys Euler's formula V - E + F = 2. Count carefully: every pentagon edge is shared with a hexagon, and every vertex is the meeting of two hexagons and one pentagon. Working through the algebra, the hexagons cancel out and you're forced to have 12 pentagons regardless of how many hexagons you add. That's why every soccer ball, every fullerene molecule (C60), and every geodesic dome built this way has exactly 12 pentagonal panels.",
+    "hint": "Two hexagons and one pentagon meet at every corner — compare how many edges each shape has and shares.",
+    "answer": "12 pentagons. A soccer ball is a truncated icosahedron, so Euler's formula (V - E + F = 2) applies. Every pentagon edge meets a hexagon, and every corner joins two hexagons and one pentagon. The hexagons cancel out, forcing 12 pentagons — same for C60 molecules and geodesic domes.",
     "category": "spatial",
     "difficulty": "hard",
     "tags": [
@@ -1634,7 +1747,8 @@
   },
   {
     "question": "An ant at the bottom corner of a tin can wants to walk on the outside surface to the point diametrically opposite at the top. The can is 10 cm tall and 10 cm in circumference. What's the shortest path, and how long is it?",
-    "answer": "About 11.18 cm. Cut the can open along the vertical line through the starting corner and unroll it flat — the curved side becomes a 10-cm-tall, 10-cm-wide rectangle. The ant's target sits halfway across (5 cm) and at the top (10 cm). A straight line on the flat sheet is sqrt(5^2 + 10^2) = sqrt(125) ~ 11.18 cm. When you roll the rectangle back into a cylinder, that straight line becomes a graceful spiral on the surface — and it's still the shortest route, because a cylinder is intrinsically flat (zero Gaussian curvature) and shortest lines on flat surfaces are straight lines.",
+    "hint": "Cut the curved side down one straight line and unroll it flat — where does the ant's target sit?",
+    "answer": "About 11.18 cm. Unroll the can into a 10×10 cm flat rectangle. The ant's target sits halfway across (5 cm) and at the top (10 cm). A straight line measures sqrt(5^2 + 10^2) = sqrt(125), about 11.18 cm, and wraps into a spiral on the can.",
     "category": "spatial",
     "difficulty": "hard",
     "tags": [
@@ -1648,7 +1762,8 @@
   },
   {
     "question": "An ant stands on one corner of a hollow 1-metre cube and wants to walk along the surface to the corner diagonally opposite. What is the shortest path?",
-    "answer": "Unfold two adjacent faces of the cube flat onto a 2-by-1 rectangle and draw a straight line from one corner to the far corner — that line crosses the shared edge at its midpoint, and its length is sqrt(1^2 + 2^2) = sqrt(5), about 2.236 metres. The tempting answer of going along an edge then diagonally across one face gives 1 + sqrt(2) ~ 2.414 m, which is longer. The trick is that a straight line on the unfolded surface is still a straight line when you fold the cube back up.\nThe unfold-the-surface trick is the heart of Henry Dudeney's celebrated 1903 puzzle 'The Spider and the Fly', where the straight-looking path along the walls turns out not to be the shortest.",
+    "hint": "Unfold two touching faces flat into a rectangle and connect the two corners with one straight line.",
+    "answer": "About 2.236 meters (sqrt(5)). Unfold two adjacent faces into a 2×1 rectangle and draw a straight line across the shared edge's midpoint: sqrt(1^2 + 2^2) = sqrt(5). Walking an edge then a face diagonal takes 1 + sqrt(2), about 2.414 m — the heart of Dudeney's 1903 Spider and Fly puzzle.",
     "category": "spatial",
     "difficulty": "hard",
     "tags": [
@@ -1663,7 +1778,8 @@
   },
   {
     "question": "Draw nine dots in a 3-by-3 square grid. Can you connect all nine with just four straight lines, without lifting your pen and without retracing any line?",
-    "answer": "Yes — but only if you let the lines extend beyond the square of dots. Start at the top-left dot and draw across the top row, carrying the line past the top-right dot into empty space. Come back down diagonally through the middle-right and bottom-left dots, then straight up the left column, then diagonally down through the centre to the bottom-right. The trick everyone misses is that nothing said you must stay inside the grid — the lines have to poke 'outside the box', which is exactly where that phrase comes from.",
+    "hint": "Did the rules forbid your straight lines from stretching past the edges of the dot square?",
+    "answer": "Yes, by extending past the dots. Draw right across the top row past the top-right dot. Angle down through the middle-right and bottom-left dots, go up the left column, then slant down through the center to bottom-right. Nothing keeps you inside the grid.",
     "category": "spatial",
     "difficulty": "hard",
     "tags": [
@@ -1678,7 +1794,8 @@
   },
   {
     "question": "Take a chessboard (8 by 8 squares) and cut off two opposite corner squares, leaving 62 squares. You have 31 dominoes, each exactly the size of two squares. Can you cover all 62 squares with the 31 dominoes, with no overlaps and none hanging off?",
-    "answer": "No — it's impossible, and the reason is colour. On a chessboard the two opposite corners are always the same colour, say both white. Cutting them off leaves 30 white squares and 32 black ones. But every domino, however you place it, always covers exactly one white and one black square. So 31 dominoes must cover 31 white and 31 black — and you simply don't have 31 white squares. No arrangement can work.",
+    "hint": "What color are two opposite corners on a chessboard, and what two colors must every domino cover?",
+    "answer": "No. Opposite chessboard corners share the same color, say white. Removing both leaves 30 white squares and 32 black squares. Every domino covers one white and one black square, so 31 dominoes need 31 of each color — impossible with only 30 white squares.",
     "category": "spatial",
     "difficulty": "hard",
     "tags": [
@@ -1693,7 +1810,8 @@
   },
   {
     "question": "A block of wood is 8 inches long, 4 inches wide, and 3-3/4 inches deep. What is the greatest number of smaller blocks measuring 2-1/2 by 1-1/2 by 1-1/4 inches that can be cut from it?",
-    "answer": "24 blocks. Although the total volume equals 25.6 small blocks, at most 24 can be cut: trim 1/2 inch off the 8-inch length to leave 7-1/2 by 4 by 3-3/4 inches, slice the depth into three 1-1/4-inch slabs, and cut 8 blocks from each slab without further waste.",
+    "hint": "Before dividing total volume, check how many whole small blocks fit along each edge without leftovers.",
+    "answer": "24 blocks. Total volume equals 25.6 blocks, but whole pieces waste material. Trim 1/2 in off the 8-in length to get 7.5×4×3.75 in. Slice depth into three 1.25-in slabs and cut 8 blocks per slab (five 1.5-in wide along one 2.5-in strip, three 2.5-in long along the remaining 1.5 in).",
     "category": "spatial",
     "difficulty": "medium",
     "rating": "family",
@@ -1709,7 +1827,8 @@
   },
   {
     "question": "A hunter walks 1 km due south, then 1 km due east, then 1 km due north — and finds herself back where she started. What colour is the bear she sees there?",
-    "answer": "White. To return to the start after walking south, east, and north for equal distances, she must have started at the North Pole: walking south takes her down a meridian, walking east takes her along a circle of latitude (which loops back on itself), and walking north brings her back up the same meridian to the Pole. The only bears living at the North Pole are polar bears. (Pedant's note: there are also rings near the South Pole where this works geometrically, but no bears live there.)",
+    "hint": "On a globe, where can you walk south, east, and north for equal distances and end up where you began?",
+    "answer": "White. She must have started at the North Pole. Going south moves down a meridian, east loops along a circle of latitude, and north returns up to the Pole, where polar bears live. Rings near the South Pole work geometrically too, but have no bears.",
     "category": "spatial",
     "difficulty": "medium",
     "tags": [
@@ -1724,7 +1843,8 @@
   },
   {
     "question": "A rectangular garden is half a yard longer than it is wide. A gravel path 1 yard wide starts at one corner and spirals inward, lap touching lap, covering the entire garden. Walking the path's centerline from end to end measures 3,630 yards. What are the garden's dimensions?",
-    "answer": "60 yards by 60.5 yards. Every 1-yard stretch along the center of the 1-yard-wide path covers 1 square yard of area (including the corner squares, where the centerline runs 1/2 yard each way), so the total area is x(x + 0.5) = 3,630, giving width x = 60.",
+    "hint": "How many square yards does every 1-yard stretch along the middle of a 1-yard-wide path cover?",
+    "answer": "60 yards by 60.5 yards. Every 1-yard stretch along the center of a 1-yard-wide path covers 1 square yard, corner turns included. So total garden area is x(x + 0.5) = 3,630 square yards, which gives width x = 60 yards.",
     "category": "spatial",
     "difficulty": "medium",
     "rating": "family",
@@ -1740,7 +1860,8 @@
   },
   {
     "question": "A wooden cube is painted on all six faces, then cut into 64 small cubes (4 along each edge). How many of the small cubes have no paint at all?",
-    "answer": "8. The unpainted cubes are the ones completely buried inside, away from every face. Strip off the outer layer and you're left with an inner 2x2x2 block — 2 x 2 x 2 = 8 cubes with no paint on them.",
+    "hint": "If you peel off the painted outside layer from all six sides, what size block sits hidden inside?",
+    "answer": "8. The unpainted pieces sit completely buried inside, away from every face. Peel off the outer layer of the 4×4×4 cube and an inner 2×2×2 block remains: 2 × 2 × 2 = 8 cubes.",
     "category": "spatial",
     "difficulty": "medium",
     "tags": [
@@ -1755,7 +1876,8 @@
   },
   {
     "question": "A wooden cube is painted red on all six faces, then sliced into 27 small identical cubes (3 along each edge). How many of the small cubes have paint on exactly two faces?",
-    "answer": "12. Think about where each kind of small cube lives. The 8 corner cubes have 3 painted faces. The cube at the centre of each large face (6 of them) has 1 painted face. The single cube buried in the middle has 0 painted faces. The cubes with exactly 2 painted faces are the ones sitting in the middle of each edge of the big cube — one per edge, and a cube has 12 edges, so the answer is 12.",
+    "hint": "Where on the big cube do pieces with two painted sides sit — corners, face centers, or middle of each edge?",
+    "answer": "12. Corners (8) have 3 painted sides, face centers (6) have 1, and the core (1) has 0. Pieces with 2 painted sides sit in the middle of each edge. A cube has 12 edges, so 12 cubes.",
     "category": "spatial",
     "difficulty": "medium",
     "tags": [
@@ -1770,7 +1892,8 @@
   },
   {
     "question": "Take a strip of paper, give one end a single half-twist, and tape the ends together to make a Mobius strip. Now cut it lengthways down the middle, all the way around. What do you get?",
-    "answer": "Not two loops — one single longer loop with two full twists in it. Because a Mobius strip has only one side and one edge, your scissors never reach a 'second' piece to separate from. The cut just traces the one continuous edge and you end up with a single, thinner, longer band. If you cut that band down the middle again, then you get two separate loops — linked through each other.",
+    "hint": "Before cutting, trace one finger around the strip — how many separate edges and sides does it really have?",
+    "answer": "One longer loop with two full twists. A Mobius strip has one side and one edge, so your scissors never split off a second piece. The cut runs around one continuous band. Cut that new band down the middle again, and you get two linked loops.",
     "category": "spatial",
     "difficulty": "medium",
     "tags": [
@@ -1784,7 +1907,8 @@
   },
   {
     "question": "Three volumes of a set stand in order (Vol. 1, 2, 3) on a shelf. Each book's pages are 3 inches thick, and each cover is 1/8 inch thick. A bookworm bores straight from the first page of Vol. 1 to the last page of Vol. 3. How long is its tunnel?",
-    "answer": "3.5 inches, not 9.5. Standing upright left to right, Vol. 1's first page sits behind its right cover (next to Vol. 2) and Vol. 3's last page sits behind its left cover (also next to Vol. 2), so the worm only bores through four covers (0.5 in) and Vol. 2's pages (3 in).",
+    "hint": "Line up three real books left to right on a shelf — which side does Volume 1's first page face?",
+    "answer": "3.5 inches, not 9.5. On a shelf left to right, Vol. 1's first page sits inside its right cover (facing Vol. 2) and Vol. 3's last page sits inside its left cover (also facing Vol. 2). The worm bores through four covers (0.5 in) and Vol. 2's pages (3 in).",
     "category": "spatial",
     "difficulty": "medium",
     "rating": "kids",
@@ -1800,7 +1924,8 @@
   },
   {
     "question": "What is the angle between the hour hand and the minute hand of a clock at exactly 3:15?",
-    "answer": "7.5 degrees, not zero. At 3:15 the minute hand points straight at the 3 (the 15-minute mark). But the hour hand isn't sitting on the 3 any more — a quarter of an hour has passed, so it has crept a quarter of the way from the 3 toward the 4. The hour hand moves 30 degrees per hour, and a quarter of that is 7.5 degrees. So the hour hand is 7.5 degrees past the minute hand.",
+    "hint": "At 3:15 the minute hand points straight at the 3 — has the hour hand stayed put since 3:00?",
+    "answer": "7.5 degrees, not zero. The minute hand points straight at the 3, but a quarter hour has passed. The hour hand moves 30 degrees per hour, so it crept a quarter of that distance — 7.5 degrees — past the 3 toward the 4.",
     "category": "spatial",
     "difficulty": "medium",
     "tags": [
@@ -1815,7 +1940,8 @@
   },
   {
     "question": "You must pack 800 gold slabs (each 12.5 × 11 × 1 inches) into a box with a square base and no wasted space. At most 12 slabs may stand on edge. What are the box's inside dimensions?",
-    "answer": "100 × 100 × 11 inches. Lay 9 rows of 8 flat slabs (8 × 12.5 = 100 in long, 9 × 11 = 99 in wide) across 11 layers to pack 792 slabs, leaving a 100 × 1 × 11 in slot for the last 8 slabs standing on edge end to end.",
+    "hint": "Multiply the slab sides by small whole numbers until two different mixes make the same square edge.",
+    "answer": "100 × 100 × 11 inches. Pack 9 rows of 8 flat slabs (8 × 12.5 = 100 in, 9 × 11 = 99 in) across 11 layers for 792 slabs. That leaves a 100 × 1 × 11 in slot for the last 8 slabs standing on edge end to end.",
     "category": "spatial",
     "difficulty": "medium",
     "rating": "family",
@@ -1831,7 +1957,8 @@
   },
   {
     "question": "How do you pronounce T-O-O? 'Too.' How do you pronounce T-W-O? 'Too.' Now, how do you pronounce the second day of the week?",
-    "answer": "'Monday'—not 'Tuesday'! The rhyme with 'too' and 'two' baits you into saying 'Tuesday', when Sunday is the first day of the week and Monday is the second.",
+    "hint": "Ignore the rhyming bait — which day starts the week on most calendars, and which comes second?",
+    "answer": "Monday, not Tuesday. Rhyming 'too' and 'two' baits you into saying Tuesday. Sunday starts the week, so Monday is the second day.",
     "category": "wordplay",
     "difficulty": "easy",
     "rating": "kids",
@@ -1847,7 +1974,8 @@
   },
   {
     "question": "One mile square equals one square mile. Does it follow that two miles square equals two square miles?",
-    "answer": "No—'two miles square' describes a square 2 miles on each side, which has an area of 2 × 2 = 4 square miles, not two square miles.",
+    "hint": "Draw a square measuring 2 miles on every side — how many 1-by-1 mile squares fit inside it?",
+    "answer": "No. Two miles square means a square measuring 2 miles along each side. Its area is 2 × 2 = 4 square miles, not two.",
     "category": "wordplay",
     "difficulty": "easy",
     "rating": "kids",
@@ -1863,7 +1991,8 @@
   },
   {
     "question": "Rearrange all the letters of LISTEN to make another common English word.",
-    "answer": "SILENT. The two words use exactly the same six letters (and SILENT vs LISTEN is a famously apt pair — you listen best when silent). Words like this, built from the same letters, are called anagrams.",
+    "hint": "Name a word that describes the quietest way to do the original verb.",
+    "answer": "SILENT. Both words share the exact same six letters. Words built from the same letters are anagrams — and staying silent helps you listen.",
     "category": "wordplay",
     "difficulty": "easy",
     "tags": [
@@ -1877,7 +2006,8 @@
   },
   {
     "question": "There is one word that is spelled incorrectly in every single dictionary. What is it?",
-    "answer": "'Incorrectly.' It's a joke that turns on the wording: the only word that appears spelled as i-n-c-o-r-r-e-c-t-l-y is the word 'incorrectly' — so it is the word that is always written 'incorrectly'.",
+    "hint": "Skip the rare spelling words — what happens if you read the riddle's question completely literally?",
+    "answer": "Incorrectly. The puzzle turns on literal wording. In every dictionary, the word i-n-c-o-r-r-e-c-t-l-y is spelled 'incorrectly'.",
     "category": "wordplay",
     "difficulty": "easy",
     "tags": [
@@ -1891,7 +2021,8 @@
   },
   {
     "question": "What word contains all 26 letters of the alphabet?",
-    "answer": "The word 'alphabet' itself — it's the name for all 26 letters, even though it only uses nine of them. The puzzle counts on you picturing a single word that literally spells out A through Z, when the trick is that one word names the whole set.",
+    "hint": "Does \"contains\" mean spelled out one by one, or could one word name the whole group?",
+    "answer": "Alphabet. It names all 26 letters, even though the word itself uses only eight letters. The riddle baits you into hunting for a word that spells out A through Z.",
     "category": "wordplay",
     "difficulty": "easy",
     "tags": [
@@ -1905,7 +2036,8 @@
   },
   {
     "question": "Find a common English word that contains three pairs of double letters in a row (three doubled letters back to back).",
-    "answer": "BOOKKEEPER (and bookkeeping). It runs oo-kk-ee: 'bookkeeper'. It's the classic example of three consecutive double letters in an everyday word — the doubles come from joining 'book' and 'keeper'.",
+    "hint": "Think of a compound word where two halves meet on doubled letters, leaving three pairs back to back.",
+    "answer": "BOOKKEEPER (and bookkeeping). Its middle runs oo-kk-ee, formed by joining 'book' and 'keeper'. It is the classic everyday word with three double-letter pairs in a row.",
     "category": "wordplay",
     "difficulty": "hard",
     "tags": [
@@ -1919,7 +2051,8 @@
   },
   {
     "question": "I am an eight-letter word. Remove one letter and I am still a word. Remove another and I am still a word — keep going until only one letter is left, and every step is a real English word. What word am I?",
-    "answer": "STARTING. The chain: STARTING → STARING → STRING → STING → SING → SIN → IN → I. Each step drops exactly one letter and lands on a real word.",
+    "hint": "Work backward from one letter to two, then three — which short words grow one letter at a time?",
+    "answer": "STARTING. Drop one letter each step: STARTING → STARING → STRING → STING → SING → SIN → IN → I. Every step leaves a real English word.",
     "category": "wordplay",
     "difficulty": "hard",
     "tags": [
@@ -1933,7 +2066,8 @@
   },
   {
     "question": "On a QWERTY keyboard, the top letter row is Q-W-E-R-T-Y-U-I-O-P. Name a common 10-letter English word you can type using only that top row.",
-    "answer": "TYPEWRITER (also PROPRIETOR, PERPETUITY, or REPERTOIRE). Every letter of TYPEWRITER sits on the top row of the machine it names.",
+    "hint": "Think of an old clicking machine people used before computers to put letters on paper.",
+    "answer": "TYPEWRITER (also PROPRIETOR, PERPETUITY, or REPERTOIRE). All 10 letters of TYPEWRITER sit on the top row of the keyboard it named.",
     "category": "wordplay",
     "difficulty": "medium",
     "tags": [
@@ -1947,7 +2081,8 @@
   },
   {
     "question": "Place 24 pigs in four sties arranged in a circle so that, as you walk round and round from sty to sty, you always find the number of pigs in each sty nearer to 10 than the number in the previous sty.",
-    "answer": "Place 8, 10, 0, and 6 pigs in the four sties in order. 10 is nearer to 10 than 8 is; nothing is nearer to 10 than 10 is (a pun on 0, 'nothing'); 6 is nearer to 10 than 0 is; and 8 is nearer to 10 than 6 is.",
+    "hint": "Check if an everyday word for zero could turn this math rule into a pun.",
+    "answer": "8, 10, 0, and 6 pigs in order. Going around: 10 is nearer to 10 than 8 is; nothing (0) is nearer to 10 than 10 is; 6 is nearer to 10 than 0 is; and 8 is nearer to 10 than 6 is.",
     "category": "wordplay",
     "difficulty": "medium",
     "rating": "family",
@@ -1963,7 +2098,8 @@
   },
   {
     "question": "The nine letters of the word DORMITORY can be rearranged into a two-word phrase that perfectly describes a messy dormitory. What is it?",
-    "answer": "DIRTY ROOM. The letters D-O-R-M-I-T-O-R-Y rearrange exactly into 'dirty room' — an anagram whose meaning matches the original word. These are sometimes called 'aptagrams'.",
+    "hint": "Use the two O's and two R's — split the letters into a 5-letter adjective and a 4-letter place.",
+    "answer": "DIRTY ROOM. The letters of DORMITORY rearrange straight into 'dirty room'. An anagram whose meaning matches the original word is called an aptagram.",
     "category": "wordplay",
     "difficulty": "medium",
     "tags": [
@@ -1977,7 +2113,8 @@
   },
   {
     "question": "There's a five-letter word from which you can remove the last four letters and still pronounce it exactly the same. What is the word?",
-    "answer": "QUEUE. Knock off the last four letters (U-E-U-E) and you're left with just Q — which sounds identical to 'queue'. The four trailing letters are all silent, so they change the spelling but not the sound.",
+    "hint": "Say the alphabet aloud — which single letter already sounds like a five-letter English word?",
+    "answer": "QUEUE. Drop the last four letters (U-E-U-E) and you keep Q, which sounds identical. Those four trailing letters are silent, so removing them changes spelling, not sound.",
     "category": "wordplay",
     "difficulty": "medium",
     "rating": "family",
@@ -1988,7 +2125,8 @@
   },
   {
     "question": "What five-letter word becomes shorter when you add two letters to it?",
-    "answer": "SHORT. Add E and R and you get SHORTER — the word literally becomes 'shorter', even though it's gained letters. The trick is that 'shorter' means less in length, not fewer letters.",
+    "hint": "What two-letter ending turns an adjective into its \"more ___\" form, making it mean less length?",
+    "answer": "SHORT. Add E and R to get SHORTER. The word gains two letters, yet its meaning literally becomes shorter.",
     "category": "wordplay",
     "difficulty": "medium",
     "rating": "family",
@@ -1999,7 +2137,8 @@
   },
   {
     "question": "What five-letter word has only one left when you take two letters away?",
-    "answer": "STONE. Remove the S and the T and you're left with ONE. The puzzle hides the trick by talking about 'one' as a count when it's actually the word.",
+    "hint": "Stop counting — put two letters in front of the word \"one\" to make a five-letter word.",
+    "answer": "STONE. Take away S and T and ONE is left. The riddle sounds like subtraction, but it plays on the written word.",
     "category": "wordplay",
     "difficulty": "medium",
     "rating": "family",

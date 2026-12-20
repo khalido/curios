@@ -1,0 +1,24 @@
+{
+  "type": "on-this-day",
+  "model": "jev",
+  "text": "event",
+  "questions": [
+    {
+      "id": "family_gem",
+      "kind": "yes_no",
+      "question": "Would a curious adult and a 10-year-old find this historical event genuinely interesting, surprising, or inspiring (leaning science, space, inventions, exploration, nature, culture, or remarkable history) — rather than grim war/violence, disasters, or dry political bureaucracy?",
+      "fields": ["year", "event"],
+      "keep": 0.70,
+      "drop": 0.30
+    },
+    {
+      "id": "grounded",
+      "kind": "yes_no",
+      "question": "Does the source text directly state or support every factual claim in event?",
+      "fields": ["event", "source_text"],
+      "note": "Used on staging rows pairing rewritten `event` with Wikipedia `source_text` (text + extract); skipped automatically on committed snapshots without `source_text`.",
+      "keep": 0.75,
+      "drop": 0.40
+    }
+  ]
+}

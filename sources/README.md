@@ -21,6 +21,12 @@ pair, the scraper kept so the scrape is reproducible.
 
 `johannesne.csv` and `scifi-fantasy.csv` are re-fetched on every `uv run python src/build.py` (by `clock.py` itself, not a scraper). Pass `--no-fetch` to use the committed snapshots.
 
+## on-this-day/
+
+| File | Rows | Used by build? | Description |
+| --- | ---: | --- | --- |
+| [`wikipedia.jsonl`](on-this-day/wikipedia.jsonl) | 732 | ✅ | 2 curated milestones per calendar day across all 366 days (including `02-29`), fetched via `src/fetch_on_this_day.py` from Wikipedia's `feed/onthisday/events/{MM}/{DD}` API, grim-filtered + Jev-selected (`decisions/on-this-day.json`), distilled to ≤140 chars (`prompts/on-this-day.md`), and Jev-grounded against the Wikipedia source text. |
+
 ## tv/
 
 | File | Rows | Used by build? | Description |
@@ -39,7 +45,7 @@ The build picks up every `*.jsonl` in `tv/` automatically. A `movie/` and `book/
 
 One file per canonical `category`. The build globs every `*.jsonl` here regardless of filename, validates `category` against `PUZZLE_CATEGORIES`, enforces `source_url` and `max_length: 600`, and records receipt-fit counts (≤320 chars) in `dist/stats.json`.
 
-Sources: **51 public-domain Project Gutenberg puzzles** — Henry Dudeney (*Amusements in Mathematics* `#16713`, *The Canterbury Puzzles* `#27635`), Lewis Carroll (*A Tangled Tale* `#29042`), and *The Book of Riddles* (`#36571`) — plus **88 tightened classics** (`curios-opus-4.7` / `curios-opus-4.8`) backfilled with verified reference `source_url`s. Every entry carries `difficulty` (`easy`/`medium`/`hard`), `answer`, and `source_url`.
+Sources: **51 public-domain Project Gutenberg puzzles** — Henry Dudeney (*Amusements in Mathematics* `#16713`, *The Canterbury Puzzles* `#27635`), Lewis Carroll (*A Tangled Tale* `#29042`), and *The Book of Riddles* (`#36571`) — plus **88 tightened classics** (`curios-opus-4.7` / `curios-opus-4.8`) backfilled with verified reference `source_url`s. Every entry carries `difficulty` (`easy`/`medium`/`hard`), a Socratic `hint` (`prompts/puzzle-hint.md`), `answer`, and `source_url`.
 
 | File (category) | Rows | Description |
 | --- | ---: | --- |

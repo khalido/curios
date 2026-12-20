@@ -1,6 +1,6 @@
 # curios
 
-A curated library of content datasets for dashboards, kiosks, and daily briefs. Quote datasets, a puzzle pool, and short verified facts — plain JSON files, no accounts, no API. Grab a file from [`dist/`](dist/) and wire it in.
+A curated library of content datasets for dashboards, kiosks, and daily briefs. Quote datasets, an on-this-day calendar, a puzzle pool with Socratic hints, and short verified facts — plain JSON files, no accounts, no API. Grab a file from [`dist/`](dist/) and wire it in.
 
 Fetch a dataset directly without cloning:
 
@@ -15,11 +15,12 @@ Swap the filename for any built file in the table below.
 | Dataset | File | Shape | What it is |
 | --- | --- | --- | --- |
 | clock | [`dist/clock-quotes.json`](dist/clock-quotes.json) | `{ "HH:MM": [entry, ...] }` | Literary quotes that mention a time of day — for [literary clocks](https://www.instructables.com/Literary-Clock-Made-From-E-reader/). At 17:30 the screen shows a passage that says "half past five". |
+| on-this-day | [`dist/on-this-day.json`](dist/on-this-day.json) | `{ "MM-DD": [entry, ...] }` | 732 curated science, space, invention, exploration, and history milestones across all 366 calendar days (including `02-29`). |
 | tv | [`dist/tv-quotes.json`](dist/tv-quotes.json) | `[entry, ...]` | Quotes from TV shows, tagged with show, speaker, episode. |
 | comic | [`dist/comic-quotes.json`](dist/comic-quotes.json) | `[entry, ...]` | Quotes from comic strips, with speaker and strip date. |
 | movie | — | `[entry, ...]` | Movie quotes. Planned, no entries yet. |
 | book | — | `[entry, ...]` | General (non-time-keyed) book quotes. Planned, no entries yet. |
-| puzzle | [`dist/puzzles.json`](dist/puzzles.json) | `[entry, ...]` | 139 puzzles and riddles across six categories, each with a `difficulty`, `source_url`, and answer. |
+| puzzle | [`dist/puzzles.json`](dist/puzzles.json) | `[entry, ...]` | 139 puzzles and riddles across six categories, each with a `difficulty`, non-spoiler `hint`, `answer`, and `source_url`. |
 | fact | [`dist/facts.json`](dist/facts.json) | `[entry, ...]` | 152 short verified facts across ten topics, each under 140 characters with a primary `source_url`. |
 
 Discover everything programmatically from [`dist/index.json`](dist/index.json) — a machine-readable catalog of the built datasets (filename, fetch URL, shape, fields, counts, `schema_version`). Per-dataset build metrics (coverage, per-source breakdowns) live in [`dist/stats.json`](dist/stats.json); the full per-file schema with examples is in [`dist/README.md`](dist/README.md).
@@ -46,6 +47,24 @@ Discover everything programmatically from [`dist/index.json`](dist/index.json) �
 
 - `before` / `time_phrase` / `after` — the quote split around the time mention, in reading order; `before + time_phrase + after` reconstructs `quote`. Wrap `time_phrase` in `<mark>` for highlighted rendering. Both `before` and `after` are `null` when the phrase couldn't be located in the quote (rare) — null-check before concatenating.
 - The `quote` field can contain real `\n` newlines (from `<br>` upstream).
+
+## on-this-day
+
+**732 entries across all 366 of 366 calendar days (including `02-29`) — 2 curated milestones per day.**
+
+```json
+{
+  "year": 1969,
+  "event": "Apollo 11 landed on the Moon's Sea of Tranquility before Neil Armstrong and Buzz Aldrin walked on the surface.",
+  "category": "space",
+  "rating": "kids",
+  "lang": "en",
+  "source": "wikipedia-onthisday",
+  "source_url": "https://en.wikipedia.org/wiki/Apollo_program"
+}
+```
+
+`dist/on-this-day.json` is the calendar twin to `clock-quotes.json`, keyed `"MM-DD" → [entries]` sorted chronologically by `year` (signed integer; negative values are BCE, e.g. `-763` = `763 BCE`). Every entry comes from Wikipedia's `feed/onthisday` API, filtered away from grim war/crime events and rewritten to one concrete sentence under 140 characters (fits two lines on an 80 mm thermal receipt alongside `year`), with a canonical Wikipedia `source_url`. Eight categories: `space`, `science`, `inventions`, `exploration`, `nature`, `culture`, `history`, `australia`.
 
 ## tv
 
@@ -88,14 +107,16 @@ Discover everything programmatically from [`dist/index.json`](dist/index.json) �
 
 ```json
 {
-  "question": "You drive to your grandma's at 30 mph, then return along the same road at 60 mph. What is your average speed for the round trip?",
-  "answer": "40 mph, not 45. Average speed is total-distance over total-time…",
+  "question": "You drive to your grandma's at 30 mph, then return along the same road at 60 mph.\nWhat is your average speed for the round trip?",
+  "hint": "Try 60 miles each way—what is the total distance divided by the total time?",
+  "answer": "40 mph, not 45. At 60 miles each way, going takes 2 hours and returning takes 1. That is 120 miles in 3 hours, or 40 mph. Averaging speeds works only for equal times, not equal distances.",
   "category": "math",
   "difficulty": "medium",
   "tags": ["trap", "rates"],
   "rating": "family",
   "lang": "en",
   "source": "curios-opus-4.7",
+  "source_url": "https://en.wikipedia.org/wiki/Harmonic_mean",
   "attribution": "classic"
 }
 ```
@@ -105,7 +126,7 @@ Discover everything programmatically from [`dist/index.json`](dist/index.json) �
 - `category` — one of six canonical buckets: `logic`, `math`, `science`, `spatial`, `riddle`, `wordplay`. The finer label (`trap`, `mystery`, `knights-knaves`, `anagram`, …) is in the optional `tags` array.
 - `difficulty` — `easy` < `medium` < `hard`, separate from `rating`. A `kids` puzzle can be `hard`; a `family` one `easy`. So a kids' kiosk can show easy kids puzzles, a pub screen hard ones.
 
-`answer` is optional in the schema (show the question, reveal the answer separately) but present on every current entry, each with a short *why*. Every entry also carries a verified `source_url` (Project Gutenberg page or primary reference). `attribution` credits a known originator or `classic` for folk puzzles. Longer puzzles use real `\n` newlines to split the scene from the question; render them as line breaks. Consumers with tight layouts (like an 80 mm thermal receipt) can filter by `question.length <= 320` (137 of 139 fit). Per-category, per-difficulty, and length stats are in [`dist/index.json`](dist/index.json) and [`dist/stats.json`](dist/stats.json).
+Every entry ships both a one-sentence Socratic `hint` (a nudge without giving the answer away) and an `answer` with a short *why* — so a consumer can print `question` + `hint` on the morning sheet and reveal `answer` later, or offer a progressive hint in chat. Both are optional in the schema. Every entry also carries a verified `source_url` (Project Gutenberg page or primary reference). `attribution` credits a known originator or `classic` for folk puzzles. Longer puzzles use real `\n` newlines to split the scene from the question; render them as line breaks. Consumers with tight layouts (like an 80 mm thermal receipt) can filter by `question.length <= 320` (137 of 139 fit). Per-category, per-difficulty, and length stats are in [`dist/index.json`](dist/index.json) and [`dist/stats.json`](dist/stats.json).
 
 ## fact
 
@@ -187,6 +208,7 @@ The build is deterministic — a no-source-changed run produces a byte-identical
 Each dataset is built from snapshots committed under [`sources/`](sources/), so the build is reproducible offline.
 
 - clock — [JohannesNE/literature-clock](https://github.com/JohannesNE/literature-clock) (3,459 kept), [brianpipa/literaryclock-scifi-fantasy](https://github.com/brianpipa/literaryclock-scifi-fantasy) (1,217 kept), and 9 verified gap-fills in [`sources/clock/curios-gaps.jsonl`](sources/clock/curios-gaps.jsonl) (100% minute coverage).
+- on-this-day — Wikipedia's [On This Day REST feed](https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/07/20), filtered and curated to 2 family-friendly milestones per calendar day (732 total across 366 days).
 - tv — scraped one page at a time; the Bluey set is from [cubbyathome.com](https://www.cubbyathome.com/bluey-quotes-80049565).
 - comic — the Calvin and Hobbes set is from [TVTropes](https://tvtropes.org/pmwiki/pmwiki.php/Quotes/CalvinAndHobbes).
 - puzzle — 51 public-domain Project Gutenberg puzzles (Dudeney, Carroll, *The Book of Riddles*) + 88 sourced classics, all with verified `source_url`.

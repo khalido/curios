@@ -32,6 +32,40 @@
         "text": "quote"
       }
     },
+    "on-this-day": {
+      "file": "on-this-day.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/on-this-day.json",
+      "shape": "keyed",
+      "key": "MM-DD",
+      "description": "Curated historical, science, and invention milestones for every calendar day.",
+      "total_entries": 732,
+      "rating_breakdown": {
+        "kids": 647,
+        "family": 85
+      },
+      "category_breakdown": {
+        "space": 241,
+        "science": 50,
+        "inventions": 120,
+        "exploration": 105,
+        "nature": 17,
+        "culture": 91,
+        "history": 78,
+        "australia": 30
+      },
+      "fields": {
+        "required": [
+          "year",
+          "event",
+          "category",
+          "rating",
+          "lang",
+          "source",
+          "source_url"
+        ],
+        "text": "event"
+      }
+    },
     "tv": {
       "file": "tv-quotes.json",
       "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/tv-quotes.json",
@@ -75,7 +109,7 @@
       "file": "puzzles.json",
       "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/puzzles.json",
       "shape": "flat",
-      "description": "Puzzles and riddles, with optional answers.",
+      "description": "Puzzles and riddles, with Socratic hints and answers.",
       "total_entries": 139,
       "rating_breakdown": {
         "kids": 45,

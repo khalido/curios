@@ -17,7 +17,7 @@ discover what's available without scraping a README. Each entry gives the
 filename, a direct fetch `url`, the `shape` (`keyed` or `flat`), required
 fields, the entry count, and the rating breakdown. `schema_version` lets a
 consumer notice when a schema changes. Planned-but-unsourced types are omitted;
-`books.json` is listed under `companions`. Regenerated on every build.
+`books.json` and `authors.json` are listed under `companions`. Regenerated on every build.
 
 ```json
 {
@@ -85,8 +85,41 @@ Literary quotes that mention a time of day, for [literary clocks](https://www.in
 
 `before + time_phrase + after` reconstructs `quote` — wrap `time_phrase` in
 `<mark>` for highlighted rendering. `before`/`after` are `null` when the phrase
-couldn't be located (rare). The HH:MM keying is clock-specific; every other
-dataset is a flat array.
+couldn't be located (rare). Both `clock-quotes.json` (`HH:MM`) and
+`on-this-day.json` (`MM-DD`) are keyed objects; the remaining datasets are flat arrays.
+
+## on-this-day.json — built
+
+Historical, science, space, invention, and culture milestones for every calendar day. Keyed `"MM-DD" → [entries]` covering all **366 days** (including `02-29`), **732 entries** (2 per day), sorted chronologically by `year`. Every entry fits within 140 characters (max 134) and carries a canonical Wikipedia `source_url`.
+
+- `year` — signed integer calendar year (`1969`, or negative for BCE such as `-763` → `763 BCE`). Consumers format as `1969 — <event>` (or `${Math.abs(year)} BCE — <event>` when `year < 0`); `event` never repeats the year or starts with "On this day".
+- `category` — one of eight canonical buckets: `space`, `science`, `inventions`, `exploration`, `nature`, `culture`, `history`, `australia`.
+- `source_url` — canonical Wikipedia article URL from Wikipedia's `feed/onthisday` API.
+
+```json
+{
+  "07-20": [
+    {
+      "year": 1807,
+      "event": "Napoleon patented Nicéphore Niépce's Pyréolophore, an internal combustion engine that powered a boat upstream on the river Saône.",
+      "category": "inventions",
+      "rating": "kids",
+      "lang": "en",
+      "source": "wikipedia-onthisday",
+      "source_url": "https://en.wikipedia.org/wiki/Nic%C3%A9phore_Ni%C3%A9pce"
+    },
+    {
+      "year": 1969,
+      "event": "Apollo 11 landed on the Moon's Sea of Tranquility before Neil Armstrong and Buzz Aldrin walked on the surface.",
+      "category": "space",
+      "rating": "kids",
+      "lang": "en",
+      "source": "wikipedia-onthisday",
+      "source_url": "https://en.wikipedia.org/wiki/Apollo_program"
+    }
+  ]
+}
+```
 
 ## tv-quotes.json — built
 
@@ -182,6 +215,9 @@ Puzzles and riddles. Flat array. **139 entries**, all with verified `source_url`
 - `tags` — **optional** array with the finer label (`trap`, `mystery`,
   `knights-knaves`, `lateral`, `anagram`, `geometry`, `probability`, …). Absent
   when there's nothing to add beyond the category.
+- `hint` — **optional** in the schema, present on all 139 current entries: one
+  short Socratic nudge (≤ 125 chars) that helps the solver think without giving
+  the answer away.
 - `answer` — **optional** in the schema (a consumer can print the `question` and
   reveal the `answer` separately), but every entry in the current pool ships one
   with a brief explanation of *why*.
@@ -195,13 +231,15 @@ Puzzles and riddles. Flat array. **139 entries**, all with verified `source_url`
 [
   {
     "question": "A bat and a ball cost $1.10 together. The bat costs $1.00 more than the ball. How much does the ball cost?",
-    "answer": "5 cents. The tempting answer is 10 cents, but then the bat would be $1.10 ($1 more) and the two would total $1.20 — too much. If the ball is 5c, the bat is $1.05, gap exactly $1, total exactly $1.10.",
+    "hint": "If the ball were 10 cents, what would the bat cost — and what would both total?",
+    "answer": "5 cents. At 10 cents, the bat would cost $1.10 and the pair would hit $1.20. With a 5-cent ball and a $1.05 bat, the gap is $1.00 and the total is $1.10. That intuition trap opens Daniel Kahneman's Cognitive Reflection Test.",
     "category": "math",
     "difficulty": "medium",
     "tags": ["trap"],
     "rating": "family",
     "lang": "en",
     "source": "curios-opus-4.7",
+    "source_url": "https://en.wikipedia.org/wiki/Cognitive_reflection_test",
     "attribution": "Kahneman CRT"
   }
 ]

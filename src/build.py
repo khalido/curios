@@ -1,13 +1,14 @@
 """Build runner — produces every quote dataset in `dist/`.
 
 Each dataset has its own pipeline:
-  - clock  → dist/clock-quotes.json   (minute-keyed, src/clock.py)
-  - tv     → dist/tv-quotes.json      (flat, src/flat.py)
-  - movie  → dist/movie-quotes.json   (flat, src/flat.py)
-  - book   → dist/book-quotes.json    (flat, src/flat.py)
-  - comic  → dist/comic-quotes.json   (flat, src/flat.py)
-  - puzzle → dist/puzzles.json        (flat, src/flat.py)
-  - fact   → dist/facts.json          (flat, src/flat.py)
+  - clock       → dist/clock-quotes.json   (minute-keyed, src/clock.py)
+  - on-this-day → dist/on-this-day.json    (calendar-keyed, src/on_this_day.py)
+  - tv          → dist/tv-quotes.json      (flat, src/flat.py)
+  - movie       → dist/movie-quotes.json   (flat, src/flat.py)
+  - book        → dist/book-quotes.json    (flat, src/flat.py)
+  - comic       → dist/comic-quotes.json   (flat, src/flat.py)
+  - puzzle      → dist/puzzles.json        (flat, src/flat.py)
+  - fact        → dist/facts.json          (flat, src/flat.py)
 
 `dist/stats.json` aggregates coverage and counts for every type.
 
@@ -23,28 +24,35 @@ import sys
 
 import clock
 import flat
+import on_this_day
 from common import DIST_DIR, write_json
 
 FLAT_TYPES = list(flat.TYPES)  # tv, movie, book, comic, puzzle, fact
-ALL_TYPES = ["clock", *FLAT_TYPES]
+ALL_TYPES = ["clock", "on-this-day", *FLAT_TYPES]
 
 RAW_BASE = "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/"
 
 # Presentation metadata for the dist/index.json catalog — the human-readable
 # blurb and the file's shape. File names, required fields, and the primary text
 # field aren't repeated here; they come from each pipeline's own config
-# (clock.* constants, flat.TYPES) so there's one source of truth per dataset.
+# (clock.* constants, on_this_day.* constants, flat.TYPES) so there's one source
+# of truth per dataset.
 CATALOG = {
     "clock": {
         "shape": "keyed",  # { "HH:MM": [entry, ...] }
         "key": "HH:MM",
         "description": "Literary quotes that mention a time of day — for literary clocks.",
     },
+    "on-this-day": {
+        "shape": "keyed",  # { "MM-DD": [entry, ...] }
+        "key": "MM-DD",
+        "description": "Curated historical, science, and invention milestones for every calendar day.",
+    },
     "tv": {"shape": "flat", "description": "Quotes from TV shows, tagged with show, speaker, episode."},
     "movie": {"shape": "flat", "description": "Movie quotes."},
     "book": {"shape": "flat", "description": "General (non-time-keyed) book quotes."},
     "comic": {"shape": "flat", "description": "Quotes from comic strips, with speaker and strip date."},
-    "puzzle": {"shape": "flat", "description": "Puzzles and riddles, with optional answers."},
+    "puzzle": {"shape": "flat", "description": "Puzzles and riddles, with Socratic hints and answers."},
     "fact": {"shape": "flat", "description": "Short interesting facts."},
 }
 
@@ -64,6 +72,12 @@ def build_index(all_stats: dict) -> dict:
             continue
         if t == "clock":
             filename, required, text = clock.OUTPUT.name, clock.REQUIRED, clock.TEXT_FIELD
+        elif t == "on-this-day":
+            filename, required, text = (
+                on_this_day.OUTPUT.name,
+                on_this_day.REQUIRED,
+                on_this_day.TEXT_FIELD,
+            )
         else:
             cfg = flat.TYPES[t]
             filename, required, text = cfg["output"], cfg["required"], cfg["text"]
@@ -140,6 +154,8 @@ def main() -> None:
         for t in types:
             if t == "clock":
                 clock.verify()
+            elif t == "on-this-day":
+                on_this_day.verify()
             else:
                 flat.verify(t)
         return
@@ -149,6 +165,10 @@ def main() -> None:
     for t in types:
         if t == "clock":
             all_stats["clock"] = clock.build(fetch=fetch)
+        elif t == "on-this-day":
+            st = on_this_day.build()
+            if st is not None:
+                all_stats["on-this-day"] = st
         else:
             st = flat.build(t)
             if st is not None:
