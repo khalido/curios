@@ -9,6 +9,7 @@ Each dataset has its own pipeline:
   - comic       → dist/comic-quotes.json   (flat, src/flat.py)
   - puzzle      → dist/puzzles.json        (flat, src/flat.py)
   - fact        → dist/facts.json          (flat, src/flat.py)
+  - idea        → dist/ideas.json          (flat, src/flat.py)
 
 `dist/stats.json` aggregates coverage and counts for every type.
 
@@ -27,7 +28,7 @@ import flat
 import on_this_day
 from common import DIST_DIR, write_json
 
-FLAT_TYPES = list(flat.TYPES)  # tv, movie, book, comic, puzzle, fact
+FLAT_TYPES = list(flat.TYPES)  # tv, movie, book, comic, puzzle, fact, idea
 ALL_TYPES = ["clock", "on-this-day", *FLAT_TYPES]
 
 RAW_BASE = "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/"
@@ -54,6 +55,10 @@ CATALOG = {
     "comic": {"shape": "flat", "description": "Quotes from comic strips, with speaker and strip date."},
     "puzzle": {"shape": "flat", "description": "Puzzles and riddles, with Socratic hints and answers."},
     "fact": {"shape": "flat", "description": "Short interesting facts."},
+    "idea": {
+        "shape": "flat",
+        "description": "Foundational math and cross-domain polymath ideas, with Socratic prompts and curated explainers.",
+    },
 }
 
 

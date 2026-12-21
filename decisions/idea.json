@@ -1,0 +1,22 @@
+{
+  "type": "idea",
+  "model": "jev",
+  "questions": [
+    {
+      "id": "polymath_gem",
+      "kind": "yes_no",
+      "question": "Does this card explain a real foundational idea clearly in plain language and connect it across genuinely different real-world domains in a way a curious adult and a 10-year-old would both enjoy?",
+      "fields": ["name", "summary", "shows_up_in"],
+      "keep": 0.70,
+      "drop": 0.30
+    },
+    {
+      "id": "socratic_prompt",
+      "kind": "yes_no",
+      "question": "Is socratic_prompt a genuinely thought-provoking how/why/what-if question that sparks reasoning or a conversation, rather than a rote memorization quiz?",
+      "fields": ["name", "summary", "socratic_prompt"],
+      "keep": 0.70,
+      "drop": 0.30
+    }
+  ]
+}

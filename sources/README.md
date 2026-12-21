@@ -73,6 +73,17 @@ One file per canonical topic (`FACT_CATEGORIES` in `src/flat.py`). Every entry i
 | `australia.jsonl` | Australian wildlife, geology, and science (Australian Museum, CSIRO, Geoscience Australia, Parks Australia, BOM). |
 | `ai.jsonl` | Real things AI has done — verified proofs, lab discoveries, robotics, and science milestones. |
 
+## idea/
+
+One file per canonical domain (`IDEA_CATEGORIES` in `src/flat.py`). Every entry pairs a short `summary` (≤140 chars), three cross-domain `shows_up_in` bridges, a `socratic_prompt`, a 2-minute `try_it` experiment, and an HTTP-verified `source_url` to a curated human-made explainer (`ciechanow.ski`, `ncase.me`, `3blue1brown.com`, `mathigon.org`, `betterexplained.com`, `samwho.dev`, `encore.dev`, `redblobgames.com`, `seeing-theory.brown.edu`, `wikipedia.org`), vetted by Jev (`decisions/idea.json`).
+
+| File (category) | Rows | Description |
+| --- | ---: | --- |
+| [`math.jsonl`](idea/math.jsonl) | 29 | Core mathematical lenses — Pigeonhole, Bayes, Graph Theory, Logarithms, Fourier, Fractals, Game Theory, Primes, Topology, Chaos, Voronoi, etc. |
+| [`physics.jsonl`](idea/physics.jsonl) | 10 | Waves, GPS/relativity, gear ratios, lift, optics, square-cube law, Fermi estimation, seasons, inverse-square, bicycle steering. |
+| [`computing.jsonl`](idea/computing.jsonl) | 11 | Big-O, entropy, hashing, Bloom filters, A*, error-correcting codes, floating point, Turing machines, neural nets, reservoir sampling, public-key crypto. |
+| [`systems.jsonl`](idea/systems.jsonl) | 12 | Feedback loops, emergence, synchronization, queueing, load balancing, contagion, voting systems, survivorship bias, Goodhart's law, commons, comparative advantage, correlation vs causation. |
+
 ## urdu bucket → HH:MM mapping
 
 The Urdu source uses time-of-day buckets, not minute precision — classical

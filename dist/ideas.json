@@ -1,0 +1,1180 @@
+[
+  {
+    "name": "Big-O Growth",
+    "summary": "Track how fast work grows as input size climbs, separating algorithms that scale from ones that stall.",
+    "shows_up_in": [
+      "Finding a name in a million-entry phone book in 20 halving steps",
+      "Sorting 10,000 receipts quickly instead of comparing every pair",
+      "Checking every route between 50 cities outlasting the universe"
+    ],
+    "socratic_prompt": "If halving a sorted list of 1,000 names takes 10 guesses, how many guesses does 1,000,000 names take?",
+    "try_it": "Play guess-my-number from 1 to 100 by always picking the middle. You never need more than 7 guesses.",
+    "explainer_title": "Sam Who Writes — Big-O",
+    "explainer_type": "interactive",
+    "source_url": "https://samwho.dev/big-o",
+    "category": "computing",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "samwho",
+    "lang": "en"
+  },
+  {
+    "name": "Error-Correcting Codes",
+    "summary": "Add extra check bits to a message so the receiver spots and fixes corrupted bits on arrival.",
+    "shows_up_in": [
+      "QR codes scanning cleanly with a smudged or torn corner",
+      "Voyager probes sending sharp photos past billions of km of static",
+      "Server RAM fixing cosmic-ray bit flips without crashing"
+    ],
+    "socratic_prompt": "Sending every bit three times (000 or 111) fixes 1 flip. How could shared check bits guard more data with less waste?",
+    "try_it": "Cover one small corner of a QR code with your thumb and scan it. Built-in check bits restore the link.",
+    "explainer_title": "3Blue1Brown — Hamming Codes and Error Correction",
+    "explainer_type": "video",
+    "source_url": "https://www.3blue1brown.com/lessons/hamming-codes",
+    "category": "computing",
+    "difficulty": "hard",
+    "rating": "family",
+    "source": "3blue1brown",
+    "lang": "en"
+  },
+  {
+    "name": "Turing Machines & Computation",
+    "summary": "A paper tape reading and writing symbols can compute anything a supercomputer can, just more slowly.",
+    "shows_up_in": [
+      "General programming languages sharing the same theoretical reach",
+      "No bug-checker able to prove every program will stop or loop",
+      "Excel formulas or Minecraft redstone building working CPUs"
+    ],
+    "socratic_prompt": "Why can nobody build a checker that tests any program and always says whether it will loop forever?",
+    "try_it": "Write 3 rules on a card for moving a coin left or right on squares. Watch tiny rules run a program.",
+    "explainer_title": "Sam Who Writes — Turing Machines",
+    "explainer_type": "interactive",
+    "source_url": "https://samwho.dev/turing-machines",
+    "category": "computing",
+    "difficulty": "hard",
+    "rating": "family",
+    "source": "samwho",
+    "lang": "en"
+  },
+  {
+    "name": "Bloom Filters",
+    "summary": "Use a tiny bit grid to say 'definitely absent' or 'probably here', trading rare false alarms for small memory.",
+    "shows_up_in": [
+      "Browsers checking URLs against millions of bad sites offline",
+      "Databases skipping disk reads for keys that do not exist",
+      "Spellcheckers flagging typos inside tight memory budgets"
+    ],
+    "socratic_prompt": "Why can a Bloom filter be 100% sure an item is missing, yet never 100% sure it is present?",
+    "try_it": "Mark 3 squares on a 10-square grid per word. If a new word hits an unmarked square, it was never added.",
+    "explainer_title": "Sam Who Writes — Bloom Filters",
+    "explainer_type": "interactive",
+    "source_url": "https://samwho.dev/bloom-filters",
+    "category": "computing",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "samwho",
+    "lang": "en"
+  },
+  {
+    "name": "Floating-Point Binary",
+    "summary": "Computers store decimals in base-2 scientific notation, causing tiny rounding quirks like 0.1 + 0.2 ≠ 0.3.",
+    "shows_up_in": [
+      "Banking code storing cents as whole integers instead of floats",
+      "3D games jittering millions of meters from the map origin",
+      "Audio engines trading decimal precision for wide volume range"
+    ],
+    "socratic_prompt": "In base 10, 1/3 repeats forever as 0.333... Why does a clean decimal like 0.1 repeat forever inside a binary computer?",
+    "try_it": "Open a browser console and type 0.1 + 0.2. Watch 0.30000000000000004 pop out.",
+    "explainer_title": "Bartosz Ciechanowski — Exposing Floating Point",
+    "explainer_type": "interactive",
+    "source_url": "https://ciechanow.ski/exposing-floating-point/",
+    "category": "computing",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "ciechanowski",
+    "lang": "en"
+  },
+  {
+    "name": "Hashing & Digital Fingerprints",
+    "summary": "Turn any file or password into a short fixed-size fingerprint to look up items fast or spot tampering.",
+    "shows_up_in": [
+      "Databases finding one key among millions in a single jump",
+      "Websites checking passwords without storing the real text",
+      "Git verifying every commit has not lost a single bit"
+    ],
+    "socratic_prompt": "If a hash turns any file into a 32-byte fingerprint, why must two different files eventually share the same hash?",
+    "try_it": "Score letters A=1 to Z=26, sum a word, and keep the last digit. Try to find two words that collide.",
+    "explainer_title": "Sam Who Writes — Hashing",
+    "explainer_type": "interactive",
+    "source_url": "https://samwho.dev/hashing",
+    "category": "computing",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "samwho",
+    "lang": "en"
+  },
+  {
+    "name": "Information & Entropy",
+    "summary": "Count how many yes/no questions remove your uncertainty: rare surprises carry more bits than expected news.",
+    "shows_up_in": [
+      "Opening Wordle guesses that split remaining words in half",
+      "ZIP files shrinking repeated text while random noise barely shrinks",
+      "Morse code giving common E one dot and rare Q four signals"
+    ],
+    "socratic_prompt": "Why does hearing it rained in the Sahara carry more information than hearing it rained in a rainforest?",
+    "try_it": "Play 20 Questions. Notice which questions cut guesses in half versus ones that barely rule anything out.",
+    "explainer_title": "3Blue1Brown — Solving Wordle Using Information Theory",
+    "explainer_type": "video",
+    "source_url": "https://www.3blue1brown.com/lessons/entropy",
+    "category": "computing",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "3blue1brown",
+    "lang": "en"
+  },
+  {
+    "name": "Neural Networks",
+    "summary": "Stack simple weighted sums and tune millions of dials against mistakes until the layer recognizes patterns.",
+    "shows_up_in": [
+      "Phone dictation transcribing messy accents in real time",
+      "AlphaFold predicting how proteins fold into 3D shapes",
+      "Language models guessing the next word from context"
+    ],
+    "socratic_prompt": "Instead of writing strict rules for the letter A, why does showing a network thousands of messy A's work better?",
+    "try_it": "Try writing one exact rule that separates every cat from every dog. Watch how fast it breaks.",
+    "explainer_title": "3Blue1Brown — But What Is a Neural Network?",
+    "explainer_type": "video",
+    "source_url": "https://www.3blue1brown.com/lessons/neural-networks",
+    "category": "computing",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "3blue1brown",
+    "lang": "en"
+  },
+  {
+    "name": "Public-Key Cryptography",
+    "summary": "Share a public padlock anyone can snap shut while keeping one private key, letting strangers send secrets openly.",
+    "shows_up_in": [
+      "HTTPS locking passwords and messages on public Wi-Fi",
+      "Digital signatures proving a software update came from its author",
+      "Ledgers verifying transfers without a central bank vault"
+    ],
+    "socratic_prompt": "How can two strangers agree on a secret color by mailing paint cans past a spy who sees every can?",
+    "try_it": "Mix public yellow with your secret blue to send green. Easy to mix, hard to unmix back to blue.",
+    "explainer_title": "Mathigon — Codes and Ciphers",
+    "explainer_type": "interactive",
+    "source_url": "https://mathigon.org/course/codes/introduction",
+    "category": "computing",
+    "difficulty": "medium",
+    "rating": "kids",
+    "source": "mathigon",
+    "lang": "en"
+  },
+  {
+    "name": "Reservoir Sampling",
+    "summary": "Pick a fair random sample from a stream of unknown length in one pass, keeping only one item in memory.",
+    "shows_up_in": [
+      "Logging 1% of live web requests without knowing daily traffic",
+      "Picking a random line from a huge file without loading it all",
+      "Drawing a fair winner when guests keep arriving unpredictably"
+    ],
+    "socratic_prompt": "People walk in one by one and you don't know the total. How do you keep one name so everyone gets equal odds?",
+    "try_it": "Keep card 1. Swap for card 2 on a coin flip (1/2), then card 3 on a 1-in-3 roll. Each card has 1/3 odds.",
+    "explainer_title": "Sam Who Writes — Reservoir Sampling",
+    "explainer_type": "interactive",
+    "source_url": "https://samwho.dev/reservoir-sampling",
+    "category": "computing",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "samwho",
+    "lang": "en"
+  },
+  {
+    "name": "Shortest Paths & A* Search",
+    "summary": "Find the shortest route by adding distance already walked to a straight-line guess to the goal.",
+    "shows_up_in": [
+      "GPS apps routing around traffic and one-way streets",
+      "Game characters steering around walls toward a player",
+      "Warehouse robots plotting collision-free paths across floors"
+    ],
+    "socratic_prompt": "Why does checking paths aimed at the exit beat searching outward evenly in every direction?",
+    "try_it": "Draw a maze on graph paper. Count the squares you visit stepping toward the exit versus checking evenly.",
+    "explainer_title": "Red Blob Games — Introduction to the A* Algorithm",
+    "explainer_type": "interactive",
+    "source_url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+    "category": "computing",
+    "difficulty": "medium",
+    "rating": "kids",
+    "source": "redblobgames",
+    "lang": "en"
+  },
+  {
+    "name": "Expected Value",
+    "summary": "The long-run average of a bet or choice, found by weighting each payoff by its odds.",
+    "shows_up_in": [
+      "Insurers pricing car policies across millions of drivers",
+      "Board gamers judging whether a risky bonus tile pays off",
+      "Commuters weighing carrying an umbrella against getting soaked"
+    ],
+    "socratic_prompt": "Would you take $40 guaranteed or flip a coin for $100? Would your answer change if you played 1,000 times?",
+    "try_it": "Average a fair six-sided die: (1+2+3+4+5+6)/6 = 3.5, a number the die can never show.",
+    "explainer_title": "Seeing Theory — Basic Probability & Expectation",
+    "explainer_type": "interactive",
+    "source_url": "https://seeing-theory.brown.edu/basic-probability/index.html",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "seeing-theory",
+    "lang": "en"
+  },
+  {
+    "name": "Exponential Growth",
+    "summary": "Grow by a fixed percent each step: progress looks flat at first, then rockets past intuition.",
+    "shows_up_in": [
+      "Doubling lily pads looking half-empty the day before filling a pond",
+      "Compound interest snowballing savings or debt over decades",
+      "Early virus outbreaks spreading before habits change"
+    ],
+    "socratic_prompt": "If paper could fold in half 42 times, why would it reach the Moon even though the first 10 folds look tiny?",
+    "try_it": "Fold one sheet of paper in half as many times as you can. Watch the thickness double each fold.",
+    "explainer_title": "3Blue1Brown — Exponential Growth and Epidemics",
+    "explainer_type": "video",
+    "source_url": "https://www.3blue1brown.com/lessons/exponential-and-epidemics",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "3blue1brown",
+    "lang": "en"
+  },
+  {
+    "name": "Fibonacci & Natural Spirals",
+    "summary": "Add the last two numbers to get the next: a rule that packs seeds and leaves with little wasted space.",
+    "shows_up_in": [
+      "Pinecones and sunflowers showing twin spiral counts like 8 and 13",
+      "Plant leaves staggering so upper leaves shade lower ones least",
+      "Quick mile-to-km estimates (5 miles is ~8 km, 8 is ~13)"
+    ],
+    "socratic_prompt": "A sunflower adds seeds one by one at its center. What happens if it turns 1/4 circle each time instead of an awkward angle?",
+    "try_it": "Count clockwise and counterclockwise spirals on a pinecone or pineapple. They are usually neighboring Fibonacci numbers.",
+    "explainer_title": "Mathigon — The Fibonacci Numbers",
+    "explainer_type": "interactive",
+    "source_url": "https://mathigon.org/course/sequences/fibonacci",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "mathigon",
+    "lang": "en"
+  },
+  {
+    "name": "Four-Color Theorem",
+    "summary": "Four colors suffice to shade any flat map of connected regions so no two neighbors share a border color.",
+    "shows_up_in": [
+      "Exam schedulers preventing any student from having two tests at once",
+      "Cell networks assigning frequencies so nearby towers avoid clash",
+      "The first major theorem proved with heavy computer help (1976)"
+    ],
+    "socratic_prompt": "Can you draw five countries on a flat sheet so every country shares a full border with the other four?",
+    "try_it": "Draw four blobs that all touch each other. Try adding a fifth; at least one blob gets trapped away from the others.",
+    "explainer_title": "Mathigon — Map Colouring",
+    "explainer_type": "interactive",
+    "source_url": "https://mathigon.org/course/graph-theory/map-colouring",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "mathigon",
+    "lang": "en"
+  },
+  {
+    "name": "Fractals & Self-Similarity",
+    "summary": "Shapes whose zoomed-in pieces repeat the whole pattern, packing huge edges inside finite space.",
+    "shows_up_in": [
+      "Romanesco broccoli and fern leaves repeating tiny copies",
+      "Tree branches, river deltas, and lungs packing surface area",
+      "Coastlines growing longer as your measuring ruler shrinks"
+    ],
+    "socratic_prompt": "Why does measuring Australia's coast with a 1-meter stick give a bigger number than using a 100-km ruler?",
+    "try_it": "Draw a triangle, add a smaller triangle to each side's middle, and repeat twice. Watch the edge blow up.",
+    "explainer_title": "Mathigon — Fractals",
+    "explainer_type": "interactive",
+    "source_url": "https://mathigon.org/course/fractals/introduction",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "mathigon",
+    "lang": "en"
+  },
+  {
+    "name": "Game Theory",
+    "summary": "Analyze choices where your best move depends on what the other players do at the same time.",
+    "shows_up_in": [
+      "Penalty kicks where strikers and keepers randomize left or right",
+      "Auctions built so bidding your true price beats bluffing",
+      "Neighbours and animals keeping trust through repeated favours"
+    ],
+    "socratic_prompt": "Two ice-cream carts can park anywhere on a beach. Why do they almost always end up side by side in the middle?",
+    "try_it": "Play 10 coin rounds of Prisoner's Dilemma with a partner. Test if always cheating beats copying their last move.",
+    "explainer_title": "Nicky Case — The Evolution of Trust",
+    "explainer_type": "interactive",
+    "source_url": "https://ncase.me/trust/",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "ncase",
+    "lang": "en"
+  },
+  {
+    "name": "Graph Theory",
+    "summary": "Strip a messy map down to dots and lines to solve routing, network, and scheduling problems.",
+    "shows_up_in": [
+      "Subway maps dropping real distances to show only stops and links",
+      "Social networks counting handshakes between two strangers",
+      "Internet routers dodging broken undersea cables"
+    ],
+    "socratic_prompt": "Why can you trace some stick drawings in one stroke without lifting your pen, while others force a jump?",
+    "try_it": "Draw a house with an X inside and count lines at each corner. Odd corners must be your start or finish.",
+    "explainer_title": "Mathigon — The Bridges of Königsberg",
+    "explainer_type": "interactive",
+    "source_url": "https://mathigon.org/course/graph-theory/bridges",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "mathigon",
+    "lang": "en"
+  },
+  {
+    "name": "Modular Arithmetic",
+    "summary": "Clock math that wraps back to zero after a set limit, tracking remainders instead of total size.",
+    "shows_up_in": [
+      "12-hour clocks and 7-day weeks wrapping around endlessly",
+      "ISBN book codes and card numbers catching single-digit typos",
+      "Public-key encryption scrambling secrets with huge remainders"
+    ],
+    "socratic_prompt": "If today is Wednesday, how do you find the weekday 100 days from now without counting day by day?",
+    "try_it": "Divide 100 by 7 for remainder 2. Step forward two days from today to land on the exact weekday.",
+    "explainer_title": "BetterExplained — Fun with Modular Arithmetic",
+    "explainer_type": "article",
+    "source_url": "https://betterexplained.com/articles/fun-with-modular-arithmetic/",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "betterexplained",
+    "lang": "en"
+  },
+  {
+    "name": "Permutations & Combinations",
+    "summary": "Count arrangements accurately: separate cases where order matters (passwords) from ones where it doesn't (toppings).",
+    "shows_up_in": [
+      "Measuring how many guesses a passphrase forces on a hacker",
+      "Lottery odds exploding when picking 6 numbers from 45",
+      "Genetics counting how parent chromosomes shuffle into kids"
+    ],
+    "socratic_prompt": "Why does a 4-digit PIN have 10,000 choices, while picking 4 pizza toppings out of 10 gives far fewer?",
+    "try_it": "List every order to line up 3 toys (6 ways). Then list ways to pack 2 of the 3 (only 3).",
+    "explainer_title": "BetterExplained — Easy Permutations and Combinations",
+    "explainer_type": "article",
+    "source_url": "https://betterexplained.com/articles/easy-permutations-and-combinations/",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "betterexplained",
+    "lang": "en"
+  },
+  {
+    "name": "Pigeonhole Principle",
+    "summary": "Put 13 pigeons into 12 holes and one hole holds at least two. Simple counting guarantees a collision.",
+    "shows_up_in": [
+      "Two people in Sydney sharing the exact same scalp hair count",
+      "No ZIP compressor able to shrink every possible file",
+      "Hash tables always hitting collisions once full enough"
+    ],
+    "socratic_prompt": "In a dark drawer of black and white socks, how many must you grab for a matching pair? What if there are three colors?",
+    "try_it": "Ask 13 people their birth month. At least two are guaranteed to share the same month.",
+    "explainer_title": "Wikipedia — Pigeonhole Principle",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Pigeonhole_principle",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Prime Numbers",
+    "summary": "Whole numbers divisible only by 1 and themselves: the building blocks that multiply into every whole number.",
+    "shows_up_in": [
+      "Online banking encryption built from multiplying giant primes",
+      "Cicadas emerging every 13 or 17 years to dodge predators",
+      "Factor trees splitting any number into one unique prime recipe"
+    ],
+    "socratic_prompt": "Why do periodical cicadas stay underground 13 or 17 years instead of 12 or 16?",
+    "try_it": "Write 2 to 30. Circle 2 and cross out its multiples; repeat with the next open number to find primes.",
+    "explainer_title": "Mathigon — Prime Numbers",
+    "explainer_type": "interactive",
+    "source_url": "https://mathigon.org/course/divisibility/primes",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "mathigon",
+    "lang": "en"
+  },
+  {
+    "name": "Pythagorean Distance",
+    "summary": "Right triangles measure straight-line distance in any number of dimensions, from room corners to song similarity.",
+    "shows_up_in": [
+      "Carpenters squaring a wall corner with a 3-4-5 tape measure",
+      "Music and movie apps scoring how close two titles are",
+      "GPS computing straight-line distances across 3D space"
+    ],
+    "socratic_prompt": "A builder measures 3 m along one wall and 4 m along the other. Why does a 5 m diagonal guarantee a 90-degree corner?",
+    "try_it": "Mark 30 cm and 40 cm from a table corner. Measure between the marks: a square corner reads exactly 50 cm.",
+    "explainer_title": "BetterExplained — Measure Any Distance with the Pythagorean Theorem",
+    "explainer_type": "article",
+    "source_url": "https://betterexplained.com/articles/measure-any-distance-with-the-pythagorean-theorem/",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "betterexplained",
+    "lang": "en"
+  },
+  {
+    "name": "Voronoi Diagrams",
+    "summary": "A Voronoi map splits a plane around seed dots so every spot belongs to whichever seed sits closest.",
+    "shows_up_in": [
+      "City planners mapping which fire station is nearest each house",
+      "Giraffe spots, mud cracks, and soap bubbles packing tight",
+      "John Snow mapping 1854 London pumps to trace a cholera outbreak"
+    ],
+    "socratic_prompt": "Two ice-cream carts sit on a flat field. What shape is the line where walking to either cart takes the exact same time?",
+    "try_it": "Draw three dots not in a line. Sketch the halfway line between each pair; all three cross at one spot.",
+    "explainer_title": "Red Blob Games — Voronoi Maps Tutorial",
+    "explainer_type": "interactive",
+    "source_url": "https://www.redblobgames.com/x/2022-voronoi-maps-tutorial/",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "redblobgames",
+    "lang": "en"
+  },
+  {
+    "name": "Fourier Transform",
+    "summary": "Split any wiggly wave back into the simple pure frequencies that added up to build it.",
+    "shows_up_in": [
+      "Shazam naming a song in a loud cafe from its frequency peaks",
+      "JPEG and MP3 shrinking files by dropping tiny faint waves",
+      "Noise-cancelling headphones playing the opposite of engine hum"
+    ],
+    "socratic_prompt": "If three piano keys play at once, how can a computer pick out each note from one squiggly sound line?",
+    "try_it": "Hum a low note then a high note into a phone tuner app. Watch each pure frequency separate on screen.",
+    "explainer_title": "3Blue1Brown — But What Is the Fourier Transform?",
+    "explainer_type": "video",
+    "source_url": "https://www.3blue1brown.com/lessons/fourier-transforms",
+    "category": "math",
+    "difficulty": "hard",
+    "rating": "family",
+    "source": "3blue1brown",
+    "lang": "en"
+  },
+  {
+    "name": "Imaginary Numbers",
+    "summary": "Numbers built from the square root of -1, turning multiplication into smooth 90-degree turns on a grid.",
+    "shows_up_in": [
+      "Engineers tracking alternating-current waves in power grids",
+      "Quantum physics adding and cancelling probability waves",
+      "Mandelbrot fractals blooming out of one short formula"
+    ],
+    "socratic_prompt": "Multiplying by -1 flips a number 180 degrees. What number can you multiply 1 by twice to land on -1?",
+    "try_it": "Face north and turn 90 degrees left twice. You now face south, just like multiplying by i twice.",
+    "explainer_title": "BetterExplained — A Visual, Intuitive Guide to Imaginary Numbers",
+    "explainer_type": "article",
+    "source_url": "https://betterexplained.com/articles/a-visual-intuitive-guide-to-imaginary-numbers/",
+    "category": "math",
+    "difficulty": "hard",
+    "rating": "family",
+    "source": "betterexplained",
+    "lang": "en"
+  },
+  {
+    "name": "Symmetry & Group Theory",
+    "summary": "Symmetry counts every turn, flip, or shuffle that leaves a shape unchanged, linking puzzles to crystals and physics.",
+    "shows_up_in": [
+      "Rubik's Cube solvers chaining short reversible move loops",
+      "Snowflakes and salt crystals growing in strict repeating grids",
+      "Physics conservation laws tied to symmetries of space and time"
+    ],
+    "socratic_prompt": "How many different ways can you pick up a square coaster, turn or flip it, and set it back in the same outline?",
+    "try_it": "Number a paper square's corners 1 to 4. Count every rotation and flip that fits the outline: 4 turns and 4 flips.",
+    "explainer_title": "3Blue1Brown — Group Theory, Abstraction, and the 196,883-Dimensional Monster",
+    "explainer_type": "video",
+    "source_url": "https://www.3blue1brown.com/lessons/groups-and-monsters",
+    "category": "math",
+    "difficulty": "hard",
+    "rating": "family",
+    "source": "3blue1brown",
+    "lang": "en"
+  },
+  {
+    "name": "Bayes' Theorem",
+    "summary": "Update your belief when new evidence arrives, weighing how rare the event was before you saw the clue.",
+    "shows_up_in": [
+      "Spam filters scoring how likely an email is junk",
+      "Rare-disease tests throwing mostly false alarms when positive",
+      "Search crews narrowing where a missing ship sank"
+    ],
+    "socratic_prompt": "A test for a 1-in-1,000 disease is 99% accurate. You test positive. Why are you still probably healthy?",
+    "try_it": "Picture 1,000 people: 1 sick person tests positive, plus about 10 healthy people who test positive by mistake.",
+    "explainer_title": "3Blue1Brown — Bayes' Theorem, the Geometry of Changing Beliefs",
+    "explainer_type": "video",
+    "source_url": "https://www.3blue1brown.com/lessons/bayes-theorem",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "3blue1brown",
+    "lang": "en"
+  },
+  {
+    "name": "Benford's Law",
+    "summary": "In natural data spanning orders of magnitude, roughly 30% of numbers start with 1 and under 5% start with 9.",
+    "shows_up_in": [
+      "Auditors flagging faked tax returns and invented expense sheets",
+      "World river lengths, city populations, and street addresses",
+      "Data checks spotting hand-made numbers in reports and studies"
+    ],
+    "socratic_prompt": "A town grows 10% every year. Why does its population spend more years starting with 1 (1,000-1,999) than 9 (9,000-9,999)?",
+    "try_it": "List the first digit of 20 country populations or river lengths. Count how many start with 1 or 2 versus 8 or 9.",
+    "explainer_title": "Wikipedia — Benford's Law",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Benford%27s_law",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Bézier Curves",
+    "summary": "Bézier curves steer smooth lines with a few pull-handles, so fonts and car bodies stay crisp at any zoom.",
+    "shows_up_in": [
+      "Screen fonts staying sharp at 500% zoom instead of turning blocky",
+      "Animation curves easing characters smoothly into motion",
+      "Car and phone designers sculpting smooth panels and corners"
+    ],
+    "socratic_prompt": "Why can you zoom into a typed letter forever without jagged pixels, while a photo dissolves into blurry squares?",
+    "try_it": "Draw an L with 5 even dots on each leg. Connect top dot to first bottom dot and repeat; straight lines form a curve.",
+    "explainer_title": "Bartosz Ciechanowski — Drawing Bézier Curves",
+    "explainer_type": "interactive",
+    "source_url": "https://ciechanow.ski/drawing-bezier-curves/",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "ciechanowski",
+    "lang": "en"
+  },
+  {
+    "name": "Calculus: Slopes & Areas",
+    "summary": "Slice curves into tiny straight steps to link how fast something changes with how much it adds up to.",
+    "shows_up_in": [
+      "Car speedometers reading the slope of distance over time",
+      "Rockets tracking orbits as gravity and fuel weight change",
+      "Engineers finding the volume of curved bottles and domes"
+    ],
+    "socratic_prompt": "If a car's speed changes every second, how can you measure its exact speed at one frozen instant?",
+    "try_it": "Draw a hill on graph paper. Estimate its area with 4 wide rectangles, then 8 thin ones.",
+    "explainer_title": "3Blue1Brown — The Essence of Calculus",
+    "explainer_type": "video",
+    "source_url": "https://www.3blue1brown.com/lessons/essence-of-calculus",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "3blue1brown",
+    "lang": "en"
+  },
+  {
+    "name": "Central Limit Theorem",
+    "summary": "Sum enough independent random events and the total forms a bell curve, whatever shape you started with.",
+    "shows_up_in": [
+      "Two or three dice clustering tightly around the middle sum",
+      "Adult height shaped by hundreds of small gene and food nudges",
+      "Polls reading a whole country from a few thousand voters"
+    ],
+    "socratic_prompt": "One die hits 1 through 6 equally. Why do two dice hit 7 six times more often than 2?",
+    "try_it": "Roll two dice 30 times and tally each sum from 2 to 12. Watch the middle pile grow tallest.",
+    "explainer_title": "3Blue1Brown — But What Is the Central Limit Theorem?",
+    "explainer_type": "video",
+    "source_url": "https://www.3blue1brown.com/lessons/clt",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "3blue1brown",
+    "lang": "en"
+  },
+  {
+    "name": "Chaos & the Butterfly Effect",
+    "summary": "Strict rules with zero randomness where tiny starting errors double until long-range forecasts fail.",
+    "shows_up_in": [
+      "Weather forecasts staying sharp for 5 days, fuzzy after 14",
+      "Double pendulums swinging wildly differently from a tiny nudge",
+      "Three orbiting planets never locking into one neat loop"
+    ],
+    "socratic_prompt": "Weather obeys strict physics with no randomness. Why can't a supercomputer call rain for this day next year?",
+    "try_it": "Drop two leaves into a fast stream an inch apart. Watch how fast they split onto different paths.",
+    "explainer_title": "Mathigon — Chaos Theory",
+    "explainer_type": "interactive",
+    "source_url": "https://mathigon.org/course/chaos/introduction",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "kids",
+    "source": "mathigon",
+    "lang": "en"
+  },
+  {
+    "name": "Conditional Probability",
+    "summary": "New facts shrink the possible worlds, shifting the odds even when nothing physical changed.",
+    "shows_up_in": [
+      "Monty Hall door switching doubling your odds of winning the car",
+      "Card players updating odds as revealed cards leave the deck",
+      "Doctors narrowing a diagnosis as each symptom rules out causes"
+    ],
+    "socratic_prompt": "In Monty Hall, why does the host knowing the prize location change your odds, when a windy door opening doesn't?",
+    "try_it": "Play 20 rounds of Monty Hall with 3 cups and a coin: stay 10 times, switch 10 times, and compare wins.",
+    "explainer_title": "Mathigon — The Monty Hall Problem",
+    "explainer_type": "interactive",
+    "source_url": "https://mathigon.org/course/probability/monty-hall",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "mathigon",
+    "lang": "en"
+  },
+  {
+    "name": "Euler's Formula & Topology",
+    "summary": "Shape traits that survive stretching and squishing without tearing, like counting holes instead of angles.",
+    "shows_up_in": [
+      "A coffee mug and a donut counting as the same shape",
+      "Soccer balls needing exactly 12 pentagons no matter the hexagons",
+      "Circuit boards routing wires on flat layers without crossing"
+    ],
+    "socratic_prompt": "Inflate a rubber cube into a sphere and its corners vanish. What faces-edges-corners count still holds for every box or pyramid?",
+    "try_it": "Compute corners - edges + faces for a cube (8-12+6) and a pyramid (5-8+5). Both equal 2.",
+    "explainer_title": "3Blue1Brown — Euler's Formula with Introductory Graph Theory",
+    "explainer_type": "video",
+    "source_url": "https://www.3blue1brown.com/lessons/eulers-characteristic-formula",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "3blue1brown",
+    "lang": "en"
+  },
+  {
+    "name": "Higher Dimensions & the Tesseract",
+    "summary": "A 4D tesseract extends a cube the way a cube extends a square, so we study it through 3D shadows.",
+    "shows_up_in": [
+      "AI models placing every photo or song in 1,000+ dimensions",
+      "Spreadsheets where every new column adds one more axis",
+      "Relativity joining three space axes and time into 4D spacetime"
+    ],
+    "socratic_prompt": "A flat bug on a table only sees 2D slices of a falling apple. What would a 4D sphere look like passing through your room?",
+    "try_it": "Rotate a wire box or open frame under a lamp. Watch how one 3D shape casts many different flat 2D shadows.",
+    "explainer_title": "Bartosz Ciechanowski — Tesseract",
+    "explainer_type": "interactive",
+    "source_url": "https://ciechanow.ski/tesseract/",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "ciechanowski",
+    "lang": "en"
+  },
+  {
+    "name": "Infinity & Hilbert's Hotel",
+    "summary": "Infinite sets break everyday counting: a completely full infinite hotel can still fit one more guest, or infinitely many.",
+    "shows_up_in": [
+      "Even numbers matching whole numbers one-for-one without running out",
+      "Real numbers between 0 and 1 forming a strictly bigger infinity",
+      "Infinite sums like 1/2 + 1/4 + 1/8 converging cleanly to 1"
+    ],
+    "socratic_prompt": "Every room in an infinite hotel is full and a new guest arrives. How can the desk fit them in without kicking anyone out?",
+    "try_it": "Pair 1, 2, 3... with 2, 4, 6... on scrap paper. Every whole number gets a unique even partner with none left over.",
+    "explainer_title": "Wikipedia — Hilbert's Paradox of the Grand Hotel",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Logarithms",
+    "summary": "Count how many times you multiply by a base to reach a number, fitting huge ranges onto one dial.",
+    "shows_up_in": [
+      "Earthquake scales where each step shakes 10 times harder",
+      "Musical octaves where each jump doubles sound frequency",
+      "Decibels fitting a whisper and a jet engine on one meter"
+    ],
+    "socratic_prompt": "If a dollar doubles every year, why does $1 to $2 take the same time as $1 million to $2 million?",
+    "try_it": "Count digits in 10, 1,000, and 1,000,000. Subtract 1 from each count to get its base-10 log.",
+    "explainer_title": "BetterExplained — Demystifying the Natural Logarithm",
+    "explainer_type": "article",
+    "source_url": "https://betterexplained.com/articles/demystifying-the-natural-logarithm-ln/",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "betterexplained",
+    "lang": "en"
+  },
+  {
+    "name": "Trigonometry & Circular Waves",
+    "summary": "A point spinning around a circle casts a shadow that traces a wave, tying triangles to pendulums and sound.",
+    "shows_up_in": [
+      "Surveyors measuring peak heights from the ground with angles",
+      "Synthesizers and radio towers shaping pure sine waves",
+      "Game engines moving and aiming characters smoothly at any angle"
+    ],
+    "socratic_prompt": "As you ride a circular Ferris wheel, why does your height over time draw the same wave as a plucked guitar string?",
+    "try_it": "Spin a bike wheel with a reflector and watch it edge-on. It speeds past the middle and pauses at the top and bottom.",
+    "explainer_title": "BetterExplained — Intuitive Trigonometry",
+    "explainer_type": "article",
+    "source_url": "https://betterexplained.com/articles/intuitive-trigonometry/",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "betterexplained",
+    "lang": "en"
+  },
+  {
+    "name": "Vectors & Linear Transformations",
+    "summary": "Arrows with size and direction that let one grid of numbers rotate, stretch, and move whole worlds.",
+    "shows_up_in": [
+      "3D games spinning cameras and players 60 times a second",
+      "Airplanes adding engine speed and crosswind for a ground track",
+      "AI models placing words as points so related meanings sit close"
+    ],
+    "socratic_prompt": "Swim straight across a fast river and you land downstream. Where should you aim to arrive straight across?",
+    "try_it": "Walk 3 paces north and 4 east, then pace the diagonal home. It is 5 paces, not 7.",
+    "explainer_title": "3Blue1Brown — Vectors, What Even Are They?",
+    "explainer_type": "video",
+    "source_url": "https://www.3blue1brown.com/lessons/vectors",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "3blue1brown",
+    "lang": "en"
+  },
+  {
+    "name": "Fermi Estimation",
+    "summary": "Chain a few rough factor-of-ten guesses together to sanity-check huge numbers in your head fast.",
+    "shows_up_in": [
+      "Estimating piano tuners in a city from population alone",
+      "Spot-checking headlines or AI numbers that look wildly off",
+      "Engineers sizing server bills or battery weight before coding"
+    ],
+    "socratic_prompt": "Without looking anything up, how would you estimate how many haircuts happen in Australia each day?",
+    "try_it": "Guess your lifetime heartbeats: about 70 a minute × 60 × 24 × 365 × your age.",
+    "explainer_title": "Wikipedia — Fermi Problem",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Fermi_problem",
+    "category": "physics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Gear Ratios & Mechanical Advantage",
+    "summary": "Gears trade speed for force: a small gear turning a big gear lifts heavier loads if you spin it farther.",
+    "shows_up_in": [
+      "Bike gears letting you pedal up steep hills while seated",
+      "Mechanical watches stepping one fast tick down to hours",
+      "Car gearboxes shifting from strong starts to highway speed"
+    ],
+    "socratic_prompt": "Why does dropping your bike into an easier hill gear make your feet spin faster for every meter you roll?",
+    "try_it": "Count the teeth on your bike's front and rear gears. Divide front by rear to find wheel turns per pedal spin.",
+    "explainer_title": "Bartosz Ciechanowski — Gears",
+    "explainer_type": "interactive",
+    "source_url": "https://ciechanow.ski/gears/",
+    "category": "physics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "ciechanowski",
+    "lang": "en"
+  },
+  {
+    "name": "Light, Shadows & Inverse-Square Law",
+    "summary": "Move twice as far from a light and its energy spreads over four times the area, making it a quarter as bright.",
+    "shows_up_in": [
+      "Mars receiving less than half of Earth's sunlight per square meter",
+      "Camera flashes lighting close faces while leaving rooms dark",
+      "Gravity and radio signals fading fast with distance"
+    ],
+    "socratic_prompt": "When you double your distance from a campfire, why do you feel a quarter of the warmth instead of half?",
+    "try_it": "Shine a phone light 10 cm from a wall and trace the circle. Step back to 20 cm and compare its area.",
+    "explainer_title": "Bartosz Ciechanowski — Lights and Shadows",
+    "explainer_type": "interactive",
+    "source_url": "https://ciechanow.ski/lights-and-shadows/",
+    "category": "physics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "ciechanowski",
+    "lang": "en"
+  },
+  {
+    "name": "Optics, Lenses & Refraction",
+    "summary": "Light bends when it changes speed entering glass or water, letting curved lenses focus scattered rays into a sharp image.",
+    "shows_up_in": [
+      "Eyeglasses and phone cameras focusing crisp images on sensors",
+      "A straw looking snapped where it crosses a glass of water",
+      "Prisms splitting sunlight because blue bends more than red"
+    ],
+    "socratic_prompt": "Why does a magnifying glass make nearby print look huge, yet project a distant window upside down onto paper?",
+    "try_it": "Stand a pencil in a clear glass of water and view from the side. Notice the sharp kink right at the waterline.",
+    "explainer_title": "Bartosz Ciechanowski — Cameras and Lenses",
+    "explainer_type": "interactive",
+    "source_url": "https://ciechanow.ski/cameras-and-lenses/",
+    "category": "physics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "ciechanowski",
+    "lang": "en"
+  },
+  {
+    "name": "Orbital Tilt & Seasons",
+    "summary": "Earth's 23.5-degree tilt drives the seasons by shifting sun angle and day length, not distance from the Sun.",
+    "shows_up_in": [
+      "Australia hitting summer in December during Europe's winter",
+      "Earth passing closest to the Sun in early January",
+      "Poles getting months of nonstop daylight then nonstop night"
+    ],
+    "socratic_prompt": "If distance from the Sun caused seasons, how would summer and winter line up in Australia and Canada?",
+    "try_it": "Aim a flashlight straight down at paper, then tilt it 45 degrees. The same beam spreads wider and dimmer.",
+    "explainer_title": "Bartosz Ciechanowski — Earth and Sun",
+    "explainer_type": "interactive",
+    "source_url": "https://ciechanow.ski/earth-and-sun/",
+    "category": "physics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "ciechanowski",
+    "lang": "en"
+  },
+  {
+    "name": "Square-Cube Law",
+    "summary": "Double an object's size and its area grows 4× while its weight grows 8×, capping how big bodies can grow.",
+    "shows_up_in": [
+      "Ants lifting many times their weight while elephants need pillar legs",
+      "Mice losing heat fast and eating nonstop to stay warm",
+      "Giant movie monsters collapsing under their own bone strength"
+    ],
+    "socratic_prompt": "Why can an ant survive falling off a tall building unharmed, while a horse cannot?",
+    "try_it": "Stack blocks into a 1×1×1 cube and a 2×2×2 cube. The big cube has 4× the base area carrying 8× the weight.",
+    "explainer_title": "Wikipedia — Square-Cube Law",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Square%E2%80%93cube_law",
+    "category": "physics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Waves & Sound",
+    "summary": "Sound moves as pressure ripples squeezing and stretching air, while air molecules mostly jiggle in place.",
+    "shows_up_in": [
+      "Lightning flashes arriving long before the thunderclap reaches you",
+      "Noise-canceling headphones canceling roar with flipped waves",
+      "Guitar strings vibrating faster to produce higher pitches"
+    ],
+    "socratic_prompt": "When someone shouts across a football field, does the air from their mouth actually travel all the way to your ear?",
+    "try_it": "Stretch a slinky on the floor and flick one end forward. Watch the squeeze travel while each coil stays put.",
+    "explainer_title": "Bartosz Ciechanowski — Sound",
+    "explainer_type": "interactive",
+    "source_url": "https://ciechanow.ski/sound/",
+    "category": "physics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "ciechanowski",
+    "lang": "en"
+  },
+  {
+    "name": "Airfoils & Lift",
+    "summary": "A wing deflects flowing air downward; pushing that air down forces the wing upward.",
+    "shows_up_in": [
+      "Airliners lifting hundreds of tons off a runway",
+      "Sailboats tacking upwind using sails as vertical wings",
+      "Race car rear wings flipped to press tires onto the track"
+    ],
+    "socratic_prompt": "If a curved wing lifts by deflecting air downward, how can a stunt plane still fly upside down?",
+    "try_it": "Hold your flat hand in front of a desk fan and tilt the front edge slightly up. Feel the air push your hand up.",
+    "explainer_title": "Bartosz Ciechanowski — Airfoil",
+    "explainer_type": "interactive",
+    "source_url": "https://ciechanow.ski/airfoil/",
+    "category": "physics",
+    "difficulty": "medium",
+    "rating": "kids",
+    "source": "ciechanowski",
+    "lang": "en"
+  },
+  {
+    "name": "Balance & Steering a Bicycle",
+    "summary": "A rolling bike stays up mostly because its front fork steers into whichever side the bike starts to lean.",
+    "shows_up_in": [
+      "A parked bike falling over while a pushed riderless bike rolls straight",
+      "Countersteering left for a split second to start a right lean",
+      "Control systems using tiny nudges to balance unstable machines"
+    ],
+    "socratic_prompt": "When your bike starts tipping right, which way do you steer the bars to catch yourself, and why?",
+    "try_it": "Balance a broom upright on your palm. Watch your hand always dart under whichever way the top leans.",
+    "explainer_title": "Bartosz Ciechanowski — Bicycle",
+    "explainer_type": "interactive",
+    "source_url": "https://ciechanow.ski/bicycle/",
+    "category": "physics",
+    "difficulty": "medium",
+    "rating": "kids",
+    "source": "ciechanowski",
+    "lang": "en"
+  },
+  {
+    "name": "Trilateration & GPS",
+    "summary": "GPS locks onto your spot by timing radio pulses from four satellites, correcting their clocks for relativity.",
+    "shows_up_in": [
+      "Phone maps placing you within a few meters outdoors",
+      "Seismologists pinning an earthquake epicenter from three stations",
+      "Orbiting atomic clocks ticking faster where gravity is weaker"
+    ],
+    "socratic_prompt": "Relativity drifts GPS clocks by only 38 microseconds a day. Why would leaving that unfixed shift maps by kilometers?",
+    "try_it": "Draw two dots on paper and trace equal-radius circles around them. Two circles cross twice; a third locks one spot.",
+    "explainer_title": "Bartosz Ciechanowski — GPS",
+    "explainer_type": "interactive",
+    "source_url": "https://ciechanow.ski/gps/",
+    "category": "physics",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "ciechanowski",
+    "lang": "en"
+  },
+  {
+    "name": "Correlation vs Causation",
+    "summary": "Two numbers rising together do not prove one causes the other; a hidden third factor often moves both.",
+    "shows_up_in": [
+      "Ice-cream sales and sunburns climbing together in summer heat",
+      "Roosters crowing at dawn without making the Sun rise",
+      "Bigger shoes tracking reading skill in kids because both grow with age"
+    ],
+    "socratic_prompt": "More firefighters on scene goes with worse fire damage. Do firefighters cause damage, or what else links both?",
+    "try_it": "Invent one silly pair of numbers that rise together in summer and name the hidden cause driving both.",
+    "explainer_title": "Seeing Theory — Regression Analysis",
+    "explainer_type": "interactive",
+    "source_url": "https://seeing-theory.brown.edu/regression-analysis/index.html",
+    "category": "systems",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "seeing-theory",
+    "lang": "en"
+  },
+  {
+    "name": "Emergence",
+    "summary": "Simple local rules followed by many individuals produce big group patterns with nobody directing from the top.",
+    "shows_up_in": [
+      "Ants finding the shortest route to food using only scent trails",
+      "Starling flocks banking in unison by tracking seven neighbors",
+      "Neighborhoods splitting even when residents want only a few similar neighbors"
+    ],
+    "socratic_prompt": "With no leader bird, how do thousands of starlings twist in unison at high speed without crashing?",
+    "try_it": "Play Parable of the Polygons and watch mild preferences sort a mixed board into separate clusters.",
+    "explainer_title": "Nicky Case — Parable of the Polygons",
+    "explainer_type": "interactive",
+    "source_url": "https://ncase.me/polygons/",
+    "category": "systems",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "ncase",
+    "lang": "en"
+  },
+  {
+    "name": "Feedback Loops",
+    "summary": "When a system's output feeds back as input, it either holds steady like a thermostat or snowballs like a mic screech.",
+    "shows_up_in": [
+      "Home thermostats shutting off heat once a room hits target",
+      "A microphone near a speaker turning a hum into a shriek",
+      "Your body sweating or shivering to stay near 37°C"
+    ],
+    "socratic_prompt": "Why does a slow hot-water pipe make a shower swing between freezing cold and scalding hot?",
+    "try_it": "Draw a 3-box loop for battery use or tidying your room. Label each arrow plus or minus to see if it steadies.",
+    "explainer_title": "Nicky Case — LOOPY: A Tool for Thinking in Systems",
+    "explainer_type": "interactive",
+    "source_url": "https://ncase.me/loopy/",
+    "category": "systems",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "ncase",
+    "lang": "en"
+  },
+  {
+    "name": "Goodhart's Law",
+    "summary": "Once a number becomes a rewarded target, people optimize the number and it stops measuring what mattered.",
+    "shows_up_in": [
+      "Paying coders per line of code producing bloated software",
+      "Teaching test tricks instead of real understanding in school",
+      "Click-based feeds promoting outrage when clicks are the only goal"
+    ],
+    "socratic_prompt": "If a school paid $1 per book page turned, how would kids change their reading, and what would that count measure?",
+    "try_it": "Spot one score in a game or app that rewards players for doing something silly just to bump the number.",
+    "explainer_title": "Wikipedia — Goodhart's Law",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Goodhart%27s_law",
+    "category": "systems",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Network Contagion",
+    "summary": "How fast a rumor, virus, or habit spreads depends as much on bridge links between groups as on how catchy it is.",
+    "shows_up_in": [
+      "Airport hubs and super-spreaders speeding up disease outbreaks",
+      "Ideas jumping across circles through distant acquaintances",
+      "Protecting busy hub nodes first to slow a spread fastest"
+    ],
+    "socratic_prompt": "Why does someone who bridges five friend groups spread news faster than someone with twenty friends in one club?",
+    "try_it": "Pick the last meme or song you heard. Count how many people it jumped through to reach you from outside school.",
+    "explainer_title": "Nicky Case — The Wisdom and/or Madness of Crowds",
+    "explainer_type": "interactive",
+    "source_url": "https://ncase.me/crowds/",
+    "category": "systems",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "ncase",
+    "lang": "en"
+  },
+  {
+    "name": "Survivorship Bias",
+    "summary": "Studying only winners who survived hides the silent failures that never made it back.",
+    "shows_up_in": [
+      "WWII engineers armoring bombers where returning planes had no holes",
+      "Thinking old buildings were sturdier because weak ones collapsed",
+      "Reading dropout billionaire tales while ignoring thousands who failed"
+    ],
+    "socratic_prompt": "Returning bombers had bullet holes in their wings and none in their engines. Why did Abraham Wald armor the engines?",
+    "try_it": "Read a 'habits of top winners' list and ask how many people who failed followed those same habits.",
+    "explainer_title": "Wikipedia — Survivorship Bias",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Survivorship_bias",
+    "category": "systems",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Synchronization",
+    "summary": "Independent oscillators nudging each other slightly can lock into one shared rhythm with no conductor.",
+    "shows_up_in": [
+      "Riverbank fireflies blinking together across whole trees",
+      "Crowd footsteps matching stride and swaying a footbridge",
+      "Heart pacemaker cells firing together to pump smoothly"
+    ],
+    "socratic_prompt": "How can a tree full of fireflies blink at the exact same instant when none of them is in charge?",
+    "try_it": "Have three people clap at random speeds while listening closely. Time how fast everyone locks onto one beat.",
+    "explainer_title": "Nicky Case — Fireflies",
+    "explainer_type": "interactive",
+    "source_url": "https://ncase.me/fireflies/",
+    "category": "systems",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "ncase",
+    "lang": "en"
+  },
+  {
+    "name": "Voting Systems & Spoilers",
+    "summary": "Changing how you count votes can flip the winner even when nobody changes who they prefer.",
+    "shows_up_in": [
+      "Australia's ranked ballot reducing split-vote spoilers",
+      "Two similar candidates splitting votes so a third wins",
+      "Approval voting picking a group movie everyone can live with"
+    ],
+    "socratic_prompt": "If 30% pick pepperoni, 30% pick cheese, and 40% pick sushi, who wins one-vote-each, and does that match what most want?",
+    "try_it": "Vote on three dinner options with one pick each, then with ranked choices. Compare whether the winner flips.",
+    "explainer_title": "Nicky Case — To Build a Better Ballot",
+    "explainer_type": "interactive",
+    "source_url": "https://ncase.me/ballot/",
+    "category": "systems",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "ncase",
+    "lang": "en"
+  },
+  {
+    "name": "Comparative Advantage",
+    "summary": "Even if one person beats another at every task, both finish sooner when each takes the job they give up least to do.",
+    "shows_up_in": [
+      "A fast-typing surgeon still hiring an accountant to handle books",
+      "Countries trading goods based on lower opportunity cost",
+      "Teams splitting chores by relative edge rather than raw speed"
+    ],
+    "socratic_prompt": "You cook faster and wash dishes faster than your friend. Why does dinner still finish sooner when you split the jobs?",
+    "try_it": "Time two small chores with a partner. Compare doing both alone against each taking their bigger relative edge.",
+    "explainer_title": "Wikipedia — Comparative Advantage",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Comparative_advantage",
+    "category": "systems",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Load Balancing",
+    "summary": "Load balancing splits incoming work across workers so no single machine stalls while others sit idle.",
+    "shows_up_in": [
+      "Supermarket lanes spreading shoppers across open cashiers",
+      "Websites routing millions of visits across server fleets",
+      "Picking the shorter of two random queues to avoid long waits"
+    ],
+    "socratic_prompt": "Why does picking the shorter of two random store lines work almost as well as checking every lane?",
+    "try_it": "Next time you see multiple counters, pick two at random and join the shorter one. Compare against the nearest line.",
+    "explainer_title": "Sam Who Writes — Load Balancing",
+    "explainer_type": "interactive",
+    "source_url": "https://samwho.dev/load-balancing",
+    "category": "systems",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "samwho",
+    "lang": "en"
+  },
+  {
+    "name": "Queueing & Utilization Traps",
+    "summary": "Push a road, checkout, or server near 100% full and wait times spike steeply instead of climbing smoothly.",
+    "shows_up_in": [
+      "Highway jams forming from thin air after one driver brakes",
+      "Coffee shops and ERs backing up fast during a tiny rush",
+      "Cloud engineers keeping servers near 60-70% busy for traffic spikes"
+    ],
+    "socratic_prompt": "A barista makes 10 coffees an hour and 9.9 customers arrive per hour on average. Why does a long line still form?",
+    "try_it": "Compare one shared line for 3 checkouts against 3 separate lines. Notice how one slow shopper traps a whole lane.",
+    "explainer_title": "Sam Who Writes — Queueing",
+    "explainer_type": "interactive",
+    "source_url": "https://encore.dev/blog/queueing",
+    "category": "systems",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "samwho",
+    "lang": "en"
+  },
+  {
+    "name": "Tragedy of the Commons",
+    "summary": "When everyone shares a free resource and gains individually by taking more, self-interest drains it for all.",
+    "shows_up_in": [
+      "Overfishing international waters until fish stocks crash",
+      "Rush-hour drivers each picking a car and gridlocking the highway",
+      "Space junk crowding shared satellite orbits"
+    ],
+    "socratic_prompt": "Ten herders share one pasture. Each extra cow pays one owner while wearing grass for all. What happens without rules?",
+    "try_it": "Check how your home or school keeps one shared thing, like Wi-Fi or kitchen space, from getting worn out.",
+    "explainer_title": "Wikipedia — Tragedy of the Commons",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons",
+    "category": "systems",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "wikipedia",
+    "lang": "en"
+  }
+]

@@ -172,6 +172,44 @@
         ],
         "text": "fact"
       }
+    },
+    "idea": {
+      "file": "ideas.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/ideas.json",
+      "shape": "flat",
+      "description": "Foundational math and cross-domain polymath ideas, with Socratic prompts and curated explainers.",
+      "total_entries": 62,
+      "rating_breakdown": {
+        "kids": 35,
+        "family": 27
+      },
+      "category_breakdown": {
+        "math": 29,
+        "physics": 10,
+        "computing": 11,
+        "systems": 12
+      },
+      "difficulty_breakdown": {
+        "easy": 29,
+        "medium": 28,
+        "hard": 5
+      },
+      "fields": {
+        "required": [
+          "name",
+          "summary",
+          "shows_up_in",
+          "socratic_prompt",
+          "explainer_title",
+          "explainer_type",
+          "category",
+          "difficulty",
+          "rating",
+          "source",
+          "source_url"
+        ],
+        "text": "summary"
+      }
     }
   },
   "companions": {

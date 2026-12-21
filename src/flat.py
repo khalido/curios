@@ -1,6 +1,6 @@
 """Build pipeline for the flat content datasets — everything except the clock.
 
-tv / movie / book quotes, puzzles, and facts all share a shape: a flat list of
+tv / movie / book quotes, puzzles, facts, and ideas all share a shape: a flat list of
 entries, hand-curated or scraped into JSONL snapshots under `sources/<type>/`.
 This module reads every `*.jsonl` snapshot for a type, validates, dedups,
 sorts, and writes the type's `dist/` file as a flat array.
@@ -49,6 +49,11 @@ FACT_CATEGORIES = [
     "australia",
     "ai",
 ]
+
+# Canonical idea domains — math as the anchor, plus cross-pollinating fields.
+IDEA_CATEGORIES = ["math", "physics", "computing", "systems"]
+
+EXPLAINER_TYPES = {"interactive", "video", "article"}
 
 
 def _order_counts(counts: dict, order: list) -> dict:
@@ -120,6 +125,27 @@ TYPES = {
         "receipt_limit": 140,
         "sort": ("category", "fact"),
     },
+    "idea": {
+        "text": "summary",
+        "output": "ideas.json",
+        "required": [
+            "name",
+            "summary",
+            "shows_up_in",
+            "socratic_prompt",
+            "explainer_title",
+            "explainer_type",
+            "category",
+            "difficulty",
+            "rating",
+            "source",
+            "source_url",
+        ],
+        "categories": IDEA_CATEGORIES,
+        "max_length": 200,
+        "receipt_limit": 140,
+        "sort": ("category", "difficulty", "name"),
+    },
 }
 
 
@@ -168,6 +194,20 @@ def process(type_name: str):
                 not isinstance(url, str) or not url.startswith(("http://", "https://"))
             ):
                 sys.exit(f"FAIL: {snapshot.name}:{lineno} bad source_url {url!r}")
+            if "explainer_type" in raw and (
+                not isinstance(raw["explainer_type"], str)
+                or raw["explainer_type"] not in EXPLAINER_TYPES
+            ):
+                sys.exit(
+                    f"FAIL: {snapshot.name}:{lineno} bad explainer_type "
+                    f"{raw['explainer_type']!r}"
+                )
+            if "shows_up_in" in raw and (
+                not isinstance(raw["shows_up_in"], list)
+                or not raw["shows_up_in"]
+                or not all(isinstance(s, str) and s.strip() for s in raw["shows_up_in"])
+            ):
+                sys.exit(f"FAIL: {snapshot.name}:{lineno} bad shows_up_in")
 
             raw[text_field] = clean_text(raw[text_field])
             max_len = cfg.get("max_length")
@@ -280,6 +320,19 @@ def verify(type_name: str) -> None:
             not isinstance(url, str) or not url.startswith(("http://", "https://"))
         ):
             sys.exit(f"FAIL: {path.name}[{i}] bad source_url {url!r}")
+        if "explainer_type" in e and (
+            not isinstance(e["explainer_type"], str)
+            or e["explainer_type"] not in EXPLAINER_TYPES
+        ):
+            sys.exit(
+                f"FAIL: {path.name}[{i}] bad explainer_type {e['explainer_type']!r}"
+            )
+        if "shows_up_in" in e and (
+            not isinstance(e["shows_up_in"], list)
+            or not e["shows_up_in"]
+            or not all(isinstance(s, str) and s.strip() for s in e["shows_up_in"])
+        ):
+            sys.exit(f"FAIL: {path.name}[{i}] bad shows_up_in")
         max_len = cfg.get("max_length")
         text_field = cfg["text"]
         if max_len and len(e[text_field]) > max_len:

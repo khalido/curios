@@ -1,6 +1,6 @@
 # curios
 
-A curated library of content datasets for dashboards, kiosks, and daily briefs. Quote datasets, an on-this-day calendar, a puzzle pool with Socratic hints, and short verified facts — plain JSON files, no accounts, no API. Grab a file from [`dist/`](dist/) and wire it in.
+A curated library of content datasets for dashboards, kiosks, and daily briefs. Quote datasets, an on-this-day calendar, a puzzle pool with Socratic hints, short verified facts, and polymath idea cards — plain JSON files, no accounts, no API. Grab a file from [`dist/`](dist/) and wire it in.
 
 Fetch a dataset directly without cloning:
 
@@ -22,6 +22,7 @@ Swap the filename for any built file in the table below.
 | book | — | `[entry, ...]` | General (non-time-keyed) book quotes. Planned, no entries yet. |
 | puzzle | [`dist/puzzles.json`](dist/puzzles.json) | `[entry, ...]` | 139 puzzles and riddles across six categories, each with a `difficulty`, non-spoiler `hint`, `answer`, and `source_url`. |
 | fact | [`dist/facts.json`](dist/facts.json) | `[entry, ...]` | 152 short verified facts across ten topics, each under 140 characters with a primary `source_url`. |
+| idea | [`dist/ideas.json`](dist/ideas.json) | `[entry, ...]` | 62 foundational math and cross-domain polymath ideas (`math`, `physics`, `computing`, `systems`), each with cross-domain bridges, a Socratic prompt, a mini experiment, and a curated explainer URL. |
 
 Discover everything programmatically from [`dist/index.json`](dist/index.json) — a machine-readable catalog of the built datasets (filename, fetch URL, shape, fields, counts, `schema_version`). Per-dataset build metrics (coverage, per-source breakdowns) live in [`dist/stats.json`](dist/stats.json); the full per-file schema with examples is in [`dist/README.md`](dist/README.md).
 
@@ -143,6 +144,38 @@ Every entry ships both a one-sentence Socratic `hint` (a nudge without giving th
 
 `dist/facts.json` is a flat array of **152 verified one-sentence facts** across ten topics (`space`, `animals`, `ocean`, `body`, `science`, `inventions`, `history`, `words`, `australia`, `ai`). Every entry fits within 140 characters (two receipt lines) and links to a primary or encyclopedic `source_url` (NASA, NOAA, Britannica, Smithsonian, Australian Museum, CSIRO, NIH, Nobel Prize, DeepMind, Merriam-Webster).
 
+## idea
+
+```json
+{
+  "name": "Graph Theory",
+  "summary": "Strip a messy map down to dots and lines to solve routing, network, and scheduling problems.",
+  "shows_up_in": [
+    "Subway maps dropping real distances to show only stops and links",
+    "Social networks counting handshakes between two strangers",
+    "Internet routers dodging broken undersea cables"
+  ],
+  "socratic_prompt": "Why can you trace some stick drawings in one stroke without lifting your pen, while others force a jump?",
+  "try_it": "Draw a house with an X inside and count lines at each corner. Odd corners must be your start or finish.",
+  "explainer_title": "Mathigon — The Bridges of Königsberg",
+  "explainer_type": "interactive",
+  "source_url": "https://mathigon.org/course/graph-theory/bridges",
+  "category": "math",
+  "difficulty": "easy",
+  "rating": "kids",
+  "source": "mathigon",
+  "lang": "en"
+}
+```
+
+`dist/ideas.json` is a flat array of **62 foundational polymath ideas**, anchored in `math` (29) alongside `physics` (10), `computing` (11), and `systems` (12). Every entry carries:
+
+- `summary` — one concrete sentence under 140 characters (max 121; fits an 80 mm thermal receipt).
+- `shows_up_in` — three cross-domain bridges showing the same pattern in different worlds.
+- `socratic_prompt` — an open-ended "how / why / what-if" question for breakfast-table talk or a Socratic chat tutor.
+- `try_it` — optional 2-minute physical or scrap-paper experiment.
+- `source_url` + `explainer_title` + `explainer_type` (`interactive`, `video`, or `article`) — pointing to curated human-made explainers (Bartosz Ciechanowski, Nicky Case, 3Blue1Brown, Mathigon, BetterExplained, Sam Who Writes, Red Blob Games, Seeing Theory, Wikipedia), all HTTP-verified.
+
 ## shared fields
 
 Entries are **flat** — shared fields and type-specific fields sit side by side, with no nested `{ meta, payload }` envelope. That keeps parsing trivial on constrained consumers (a Pi Pico printing a daily brief). Each `dist/` file is type-homogeneous, so the content type is the filename — entries don't repeat it.
@@ -213,6 +246,7 @@ Each dataset is built from snapshots committed under [`sources/`](sources/), so 
 - comic — the Calvin and Hobbes set is from [TVTropes](https://tvtropes.org/pmwiki/pmwiki.php/Quotes/CalvinAndHobbes).
 - puzzle — 51 public-domain Project Gutenberg puzzles (Dudeney, Carroll, *The Book of Riddles*) + 88 sourced classics, all with verified `source_url`.
 - fact — 152 one-sentence facts across 10 topics, each with a verified primary/encyclopedic `source_url`.
+- idea — 62 foundational polymath ideas (`math`, `physics`, `computing`, `systems`) linking to verified human-made interactive, video, and article explainers.
 
 Full provenance and how to add a source: [`sources/README.md`](sources/README.md), [`docs/sources.md`](docs/sources.md), [`docs/build-notes.md`](docs/build-notes.md).
 

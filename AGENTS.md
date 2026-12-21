@@ -4,7 +4,7 @@
 
 A curated library of content datasets for dashboards, kiosks, and daily briefs. Each dataset is a plain JSON file in `dist/` — anyone can grab one and wire it in. No accounts, no API.
 
-Six datasets are built today: `clock`, `on-this-day`, `tv`, `comic`, `puzzle`, and `fact`. `movie` and `book` are wired into the pipeline but unsourced. The clock dataset is the original and most mature.
+Seven datasets are built today: `clock`, `on-this-day`, `tv`, `comic`, `puzzle`, `fact`, and `idea`. `movie` and `book` are wired into the pipeline but unsourced. The clock dataset is the original and most mature.
 
 ## the datasets
 
@@ -18,6 +18,7 @@ Six datasets are built today: `clock`, `on-this-day`, `tv`, `comic`, `puzzle`, a
 | book | `dist/book-quotes.json` | `[entry]` flat array | no sources yet |
 | puzzle | `dist/puzzles.json` | `[entry]` flat array | 139 entries (51 Gutenberg + 88 classics; 6 categories, all with Socratic `hint`, `answer`, `source_url`) |
 | fact | `dist/facts.json` | `[entry]` flat array | 152 entries across 10 topics, all ≤140 chars with verified `source_url` |
+| idea | `dist/ideas.json` | `[entry]` flat array | 62 foundational polymath ideas (`math`, `physics`, `computing`, `systems`), all ≤140-char `summary` + `shows_up_in`, `socratic_prompt`, `try_it`, and verified explainer `source_url` |
 
 `book` is general, non-time-keyed book quotes — distinct from `clock`, which is literary quotes that happen to mention a time. `dist/books.json` is separate again: Open Library *metadata* enriching the clock dataset, not a quote set.
 
@@ -31,7 +32,7 @@ src/
   build.py        runner — builds every dataset, or one via --only
   clock.py        the clock pipeline (minute-keyed, its own shape)
   on_this_day.py  the on-this-day pipeline (calendar-keyed MM-DD → [entries])
-  flat.py         the flat-array pipeline (tv, comic, movie, book, puzzle, fact)
+  flat.py         the flat-array pipeline (tv, comic, movie, book, puzzle, fact, idea)
   common.py       shared helpers — clean_text, ratings, write_json, paths
   enrich_books.py Open Library + Wikipedia enrichment for the clock dataset (`dist/books.json`)
   enrich_authors.py Open Library + Wikipedia enrichment for clock authors (`dist/authors.json`)
@@ -51,9 +52,10 @@ sources/
                   science.jsonl, spatial.jsonl, riddle.jsonl, wordplay.jsonl
   fact/           one file per canonical topic (space, animals, ocean, body,
                   science, inventions, history, words, australia, ai)
+  idea/           one file per domain (math, physics, computing, systems)
                   (movie/ and book/ get created when first sourced)
 decisions/        Jev question configs (`<type>.json`) and stored probability logs (`<type>-judgments.jsonl`)
-prompts/          checked-in generation prompts (`book-popover.md`, `author-popover.md`, `on-this-day.md`, `puzzle-hint.md`)
+prompts/          checked-in generation prompts (`book-popover.md`, `author-popover.md`, `on-this-day.md`, `puzzle-hint.md`, `idea.md`)
 dist/             all outputs, plus a README.md documenting each file's schema
 docs/             internal design notes, not user-facing
 ```
@@ -95,7 +97,7 @@ Every entry, every dataset, carries `rating`, `lang`, `source`. Quote datasets (
 
 **on-this-day** — calendar-keyed (`MM-DD → [entries]`, all 366 days including `02-29`). Required: `year` (int), `event` (`max_length: 200`, `receipt_limit: 140`), `category` (`space, science, inventions, exploration, nature, culture, history, australia`), `rating`, `lang`, `source`, `source_url`. Entries within each day are sorted chronologically by `year`.
 
-**puzzle / fact** — flat, same machinery. puzzle requires `question, category, difficulty, rating, source, source_url` (`hint`, `answer`, and `tags` optional — all 139 current entries ship both a Socratic `hint` and an `answer`; `max_length: 600`, `receipt_limit: 320`). `category` is one of six canonical buckets (`logic, math, science, spatial, riddle, wordplay`); the finer label goes in `tags`. `difficulty` is `easy`/`medium`/`hard` (`DIFFICULTY_ORDER` in `common.py`) — orthogonal to `rating`. fact requires `fact, category, rating, source, source_url` (`category` validated against `FACT_CATEGORIES`; `max_length: 200`, `receipt_limit: 140`).
+**puzzle / fact / idea** — flat, same machinery. puzzle requires `question, category, difficulty, rating, source, source_url` (`hint`, `answer`, and `tags` optional — all 139 current entries ship both a Socratic `hint` and an `answer`; `max_length: 600`, `receipt_limit: 320`). `category` is one of six canonical buckets (`logic, math, science, spatial, riddle, wordplay`); the finer label goes in `tags`. `difficulty` is `easy`/`medium`/`hard` (`DIFFICULTY_ORDER` in `common.py`) — orthogonal to `rating`. fact requires `fact, category, rating, source, source_url` (`category` validated against `FACT_CATEGORIES`; `max_length: 200`, `receipt_limit: 140`). idea requires `name, summary, shows_up_in, socratic_prompt, explainer_title, explainer_type, category, difficulty, rating, source, source_url` (`try_it` optional; `category` validated against `IDEA_CATEGORIES`; `explainer_type` in `interactive|video|article`; `max_length: 200`, `receipt_limit: 140`).
 
 Entries are flat — no `{meta, payload}` envelope. The shared fields and type-specific fields sit at the same level, which keeps parsing trivial on constrained consumers (Pi Pico etc.); the envelope's only real win — a uniform `type` discriminator — is moot when each `dist/` file is type-homogeneous. Per-type config (required fields, primary text field, output filename, sort key) is the `TYPES` dict in `flat.py`. The full per-file schema with examples is [`dist/README.md`](dist/README.md) — keep that in sync when a schema changes.
 

@@ -27,9 +27,9 @@ RATING_ORDER = ["kids", "family", "mature"]
 # not a danger signal: general use keeps it; a strict consumer may drop it.
 RATINGS = set(RATING_ORDER) | {"unrated"}
 
-# Difficulty — how hard a puzzle is to solve, orthogonal to `rating` (which is
-# about audience, not challenge). A `kids` puzzle can be `hard`; a `family` one
-# can be `easy`. Ordered easy < medium < hard. Only the puzzle type uses it.
+# Difficulty — how hard a puzzle or idea is, orthogonal to `rating` (which is
+# about audience, not challenge). A `kids` entry can be `hard`; a `family` one
+# can be `easy`. Ordered easy < medium < hard. Used by puzzle and idea.
 DIFFICULTY_ORDER = ["easy", "medium", "hard"]
 DIFFICULTIES = set(DIFFICULTY_ORDER)
 

@@ -262,6 +262,41 @@ Short interesting facts. Flat array. Every entry carries a canonical `category` 
 ]
 ```
 
+## ideas.json — built
+
+Foundational polymath ideas — anchored in `math` (29) plus `physics` (10), `computing` (11), and `systems` (12). Flat array, **62 entries**, all with `summary` ≤ 140 chars (max 121) and HTTP-verified human-made explainer links.
+
+- `category` — canonical domain (`math`, `physics`, `computing`, `systems`).
+- `difficulty` — `easy` < `medium` < `hard`, orthogonal to `rating`.
+- `shows_up_in` — non-empty array of concrete cross-domain bridges.
+- `socratic_prompt` — open-ended "how / why / what-if" question for breakfast-table discussion or Socratic chat tutoring.
+- `try_it` — optional 2-minute physical or scrap-paper experiment.
+- `explainer_title` / `explainer_type` (`interactive`, `video`, `article`) / `source_url` — curated explainer link.
+
+```json
+[
+  {
+    "name": "Graph Theory",
+    "summary": "Strip a messy map down to dots and lines to solve routing, network, and scheduling problems.",
+    "shows_up_in": [
+      "Subway maps dropping real distances to show only stops and links",
+      "Social networks counting handshakes between two strangers",
+      "Internet routers dodging broken undersea cables"
+    ],
+    "socratic_prompt": "Why can you trace some stick drawings in one stroke without lifting your pen, while others force a jump?",
+    "try_it": "Draw a house with an X inside and count lines at each corner. Odd corners must be your start or finish.",
+    "explainer_title": "Mathigon — The Bridges of Königsberg",
+    "explainer_type": "interactive",
+    "source_url": "https://mathigon.org/course/graph-theory/bridges",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "mathigon",
+    "lang": "en"
+  }
+]
+```
+
 ## books.json — built
 
 Not a quote dataset — Open Library + Wikipedia **metadata** enriching the books

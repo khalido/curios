@@ -224,5 +224,42 @@
       "receipt_limit": 140,
       "within_receipt_limit": 152
     }
+  },
+  "idea": {
+    "total_entries": 62,
+    "by_source": {
+      "samwho": 7,
+      "3blue1brown": 11,
+      "redblobgames": 2,
+      "ciechanowski": 11,
+      "mathigon": 8,
+      "wikipedia": 9,
+      "betterexplained": 6,
+      "ncase": 6,
+      "seeing-theory": 2
+    },
+    "rating_breakdown": {
+      "kids": 35,
+      "family": 27
+    },
+    "build_drops": {},
+    "category_breakdown": {
+      "math": 29,
+      "physics": 10,
+      "computing": 11,
+      "systems": 12
+    },
+    "difficulty_breakdown": {
+      "easy": 29,
+      "medium": 28,
+      "hard": 5
+    },
+    "text_length": {
+      "min": 83,
+      "median": 103,
+      "max": 121,
+      "receipt_limit": 140,
+      "within_receipt_limit": 62
+    }
   }
 }
