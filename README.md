@@ -1,6 +1,6 @@
 # curios
 
-A curated library of content datasets for dashboards, kiosks, and daily briefs. Quote datasets, an on-this-day calendar, a puzzle pool with Socratic hints, short verified facts, and polymath idea cards — plain JSON files, no accounts, no API. Grab a file from [`dist/`](dist/) and wire it in.
+A curated library of content datasets for dashboards, kiosks, and daily briefs. Quote datasets (literary clock, books, TV, comics), an on-this-day calendar, a puzzle + Fermi pool with Socratic hints, short verified facts, and polymath idea cards — plain JSON files, no accounts, no API. Grab a file from [`dist/`](dist/) and wire it in, or browse everything in the static viewer (`web/index.html`, published via GitHub Pages).
 
 Fetch a dataset directly without cloning:
 
@@ -19,10 +19,10 @@ Swap the filename for any built file in the table below.
 | tv | [`dist/tv-quotes.json`](dist/tv-quotes.json) | `[entry, ...]` | Quotes from TV shows, tagged with show, speaker, episode. |
 | comic | [`dist/comic-quotes.json`](dist/comic-quotes.json) | `[entry, ...]` | Quotes from comic strips, with speaker and strip date. |
 | movie | — | `[entry, ...]` | Movie quotes. Planned, no entries yet. |
-| book | — | `[entry, ...]` | General (non-time-keyed) book quotes. Planned, no entries yet. |
-| puzzle | [`dist/puzzles.json`](dist/puzzles.json) | `[entry, ...]` | 139 puzzles and riddles across six categories, each with a `difficulty`, non-spoiler `hint`, `answer`, and `source_url`. |
+| book | [`dist/book-quotes.json`](dist/book-quotes.json) | `[entry, ...]` | 101 verbatim public-domain book quotes (49 pre-1928 P.G. Wodehouse + 52 classics), tagged with `difficulty` for "guess the book". |
+| puzzle | [`dist/puzzles.json`](dist/puzzles.json) | `[entry, ...]` | 164 puzzles, riddles, and 25 Fermi estimations across six categories, each with a `difficulty`, non-spoiler `hint`, `answer`, and `source_url`. |
 | fact | [`dist/facts.json`](dist/facts.json) | `[entry, ...]` | 152 short verified facts across ten topics, each under 140 characters with a primary `source_url`. |
-| idea | [`dist/ideas.json`](dist/ideas.json) | `[entry, ...]` | 62 foundational math and cross-domain polymath ideas (`math`, `physics`, `computing`, `systems`), each with cross-domain bridges, a Socratic prompt, a mini experiment, and a curated explainer URL. |
+| idea | [`dist/ideas.json`](dist/ideas.json) | `[entry, ...]` | 90 foundational math and cross-domain polymath ideas (`math`, `physics`, `computing`, `systems`, `biology`, `economics`), each with cross-domain bridges, a Socratic prompt, a mini experiment, and a curated explainer URL. |
 
 Discover everything programmatically from [`dist/index.json`](dist/index.json) — a machine-readable catalog of the built datasets (filename, fetch URL, shape, fields, counts, `schema_version`). Per-dataset build metrics (coverage, per-source breakdowns) live in [`dist/stats.json`](dist/stats.json); the full per-file schema with examples is in [`dist/README.md`](dist/README.md).
 
@@ -104,6 +104,25 @@ Discover everything programmatically from [`dist/index.json`](dist/index.json) �
 
 `dist/comic-quotes.json` is a flat array. Most entries are multi-speaker exchanges — the speaker labels sit inline in `quote` (newline-separated) and `speaker` is `null`; single-speaker quotes set `speaker`. `date` is the strip's publication date, `null` when unknown.
 
+## book
+
+```json
+{
+  "quote": "Psmith rarely jumped. He entered the cab with something of the stateliness of an old Roman Emperor boarding his chariot.",
+  "author": "P.G. Wodehouse",
+  "title": "Psmith in the City",
+  "year": 1910,
+  "difficulty": "easy",
+  "tags": ["wodehouse", "psmith", "humor"],
+  "rating": "kids",
+  "source": "gutenberg",
+  "source_url": "https://www.gutenberg.org/ebooks/6753",
+  "lang": "en"
+}
+```
+
+`dist/book-quotes.json` is a flat array of **101 verbatim public-domain quotes** (49 from six pre-1928 P.G. Wodehouse Jeeves, Psmith, and Blandings books + 52 from seven classics: *Alice's Adventures in Wonderland*, *The Wind in the Willows*, *Treasure Island*, *The Adventures of Sherlock Holmes*, *Pride and Prejudice*, *The Importance of Being Earnest*, and *Around the World in Eighty Days*). Works straight as a daily quote line or as a "guess the book" game using `difficulty` (`easy`/`medium`/`hard`).
+
 ## puzzle
 
 ```json
@@ -122,7 +141,7 @@ Discover everything programmatically from [`dist/index.json`](dist/index.json) �
 }
 ```
 
-`dist/puzzles.json` is a flat array of **139 sourced puzzles** (public-domain Project Gutenberg collections by Henry Dudeney, Lewis Carroll, and *The Book of Riddles*, plus classic math/logic/science puzzles with reference links). Two fields to filter on, and they're independent:
+`dist/puzzles.json` is a flat array of **164 sourced puzzles** (51 public-domain Project Gutenberg puzzles by Henry Dudeney, Lewis Carroll, and *The Book of Riddles*, 88 classic math/logic/science puzzles, and **25 Fermi estimation questions** tagged `"fermi"`). Two fields to filter on, and they're independent:
 
 - `category` — one of six canonical buckets: `logic`, `math`, `science`, `spatial`, `riddle`, `wordplay`. The finer label (`trap`, `mystery`, `knights-knaves`, `anagram`, …) is in the optional `tags` array.
 - `difficulty` — `easy` < `medium` < `hard`, separate from `rating`. A `kids` puzzle can be `hard`; a `family` one `easy`. So a kids' kiosk can show easy kids puzzles, a pub screen hard ones.
@@ -168,9 +187,9 @@ Every entry ships both a one-sentence Socratic `hint` (a nudge without giving th
 }
 ```
 
-`dist/ideas.json` is a flat array of **62 foundational polymath ideas**, anchored in `math` (29) alongside `physics` (10), `computing` (11), and `systems` (12). Every entry carries:
+`dist/ideas.json` is a flat array of **90 foundational polymath ideas**, anchored in `math` (32) alongside `computing` (14), `systems` (14), `physics` (10), `biology` (10), and `economics` (10). Every entry carries:
 
-- `summary` — one concrete sentence under 140 characters (max 121; fits an 80 mm thermal receipt).
+- `summary` — one concrete sentence under 140 characters (max 134; fits an 80 mm thermal receipt).
 - `shows_up_in` — three cross-domain bridges showing the same pattern in different worlds.
 - `socratic_prompt` — an open-ended "how / why / what-if" question for breakfast-table talk or a Socratic chat tutor.
 - `try_it` — optional 2-minute physical or scrap-paper experiment.
@@ -240,13 +259,18 @@ The build is deterministic — a no-source-changed run produces a byte-identical
 
 Each dataset is built from snapshots committed under [`sources/`](sources/), so the build is reproducible offline.
 
-- clock — [JohannesNE/literature-clock](https://github.com/JohannesNE/literature-clock) (3,459 kept), [brianpipa/literaryclock-scifi-fantasy](https://github.com/brianpipa/literaryclock-scifi-fantasy) (1,217 kept), and 9 verified gap-fills in [`sources/clock/curios-gaps.jsonl`](sources/clock/curios-gaps.jsonl) (100% minute coverage).
+- clock — [JohannesNE/literature-clock](https://github.com/JohannesNE/literature-clock) (3,459 kept), [brianpipa/literaryclock-scifi-fantasy](https://github.com/brianpipa/literaryclock-scifi-fantasy) (1,217 kept), 9 verified gap-fills in [`sources/clock/curios-gaps.jsonl`](sources/clock/curios-gaps.jsonl) (100% minute coverage), and high-bar Jev audience ratings in [`sources/clock/ratings.json`](sources/clock/ratings.json) (`family: 3,685`, `kids: 991`, `mature: 9`, 0 `unrated`).
 - on-this-day — Wikipedia's [On This Day REST feed](https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/07/20), filtered and curated to 2 family-friendly milestones per calendar day (732 total across 366 days).
+- book — 101 verbatim quotes from 13 public-domain Project Gutenberg books (6 pre-1928 P.G. Wodehouse + 7 classics), tracked in [`sources/book/sources.json`](sources/book/sources.json).
 - tv — scraped one page at a time; the Bluey set is from [cubbyathome.com](https://www.cubbyathome.com/bluey-quotes-80049565).
 - comic — the Calvin and Hobbes set is from [TVTropes](https://tvtropes.org/pmwiki/pmwiki.php/Quotes/CalvinAndHobbes).
-- puzzle — 51 public-domain Project Gutenberg puzzles (Dudeney, Carroll, *The Book of Riddles*) + 88 sourced classics, all with verified `source_url`.
+- puzzle — 51 public-domain Project Gutenberg puzzles (Dudeney, Carroll, *The Book of Riddles*) + 88 sourced classics + 25 Fermi estimation puzzles, all with verified `source_url`.
 - fact — 152 one-sentence facts across 10 topics, each with a verified primary/encyclopedic `source_url`.
-- idea — 62 foundational polymath ideas (`math`, `physics`, `computing`, `systems`) linking to verified human-made interactive, video, and article explainers.
+- idea — 90 foundational polymath ideas (`math`, `physics`, `computing`, `systems`, `biology`, `economics`) linking to verified human-made interactive, video, and article explainers.
+
+## static preview (github pages)
+
+[`web/index.html`](web/index.html) is a zero-build static browser for every dataset in `dist/` (live literary clock with book/author popovers, On This Day, Puzzles with progressive hints, Ideas, Guess the Book, Facts, and Catalog). Preview locally with `uv run python -m http.server` and open `http://localhost:8000/web/`. `.github/workflows/pages.yml` deploys `web/` + `dist/*.json` automatically to GitHub Pages on push to `main`.
 
 Full provenance and how to add a source: [`sources/README.md`](sources/README.md), [`docs/sources.md`](docs/sources.md), [`docs/build-notes.md`](docs/build-notes.md).
 

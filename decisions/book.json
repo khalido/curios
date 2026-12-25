@@ -1,0 +1,14 @@
+{
+  "type": "book",
+  "model": "jev",
+  "questions": [
+    {
+      "id": "book_gem",
+      "kind": "yes_no",
+      "question": "Is this verbatim book quote genuinely witty, vivid, or memorable AND completely self-contained (makes sense on its own without needing the previous paragraph) for a family daily quote or guess-the-book game?",
+      "fields": ["quote", "title", "author"],
+      "keep": 0.70,
+      "drop": 0.30
+    }
+  ]
+}

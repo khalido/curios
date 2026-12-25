@@ -1,5 +1,195 @@
 [
   {
+    "name": "Circadian Rhythms",
+    "summary": "Nearly every living cell carries a built-in ~24-hour chemical clock synced daily by morning light.",
+    "shows_up_in": [
+      "Jet lag hitting when your body clock disagrees with local sunrise",
+      "Flowers opening and closing on schedule even inside a dark room",
+      "Evening blue screen light tricking your brain into delaying sleep"
+    ],
+    "socratic_prompt": "If someone lived in a windowless cave with no clock for a month, why would their sleep schedule still stay close to 24 hours?",
+    "try_it": "Notice what time you naturally feel alert versus sleepy across three days without alarms — that wave is your circadian rhythm.",
+    "explainer_title": "Wikipedia — Circadian Rhythm",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Circadian_rhythm",
+    "category": "biology",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Convergent Evolution",
+    "summary": "Unrelated species facing the same physics problem independently evolve nearly identical solutions.",
+    "shows_up_in": [
+      "Dolphins, sharks, and ancient ichthyosaurs all sharing torpedo shapes",
+      "Bats, birds, and pterosaurs inventing powered wings three separate times",
+      "Camera eyes evolving independently in both octopuses and humans"
+    ],
+    "socratic_prompt": "Why does a dolphin look far more like a shark than like a hippo, even though dolphins are much closer relatives to hippos?",
+    "try_it": "Compare an octopus eye and a human eye: both use a lens and retina, yet their last common ancestor had no camera eye.",
+    "explainer_title": "Wikipedia — Convergent Evolution",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Convergent_evolution",
+    "category": "biology",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "DNA as Digital Code",
+    "summary": "Cells store assembly instructions in a four-letter molecular alphabet (A, T, C, G) copied with error-checking.",
+    "shows_up_in": [
+      "All living things from bananas to humans sharing the same genetic code",
+      "CRISPR editing genes like search-and-replace in a text file",
+      "Ancestry tests comparing tiny shared spelling changes across generations"
+    ],
+    "socratic_prompt": "How can four chemical letters encode both an oak tree and an octopus using the same basic reading machinery?",
+    "try_it": "Count how many 3-letter words you can build from four letters (4×4×4 = 64) — enough to specify all 20 amino acids.",
+    "explainer_title": "Wikipedia — Genetic Code",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Genetic_code",
+    "category": "biology",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Homeostasis",
+    "summary": "Living bodies run dozens of feedback loops to hold temperature, sugar, and water inside a tight safe band.",
+    "shows_up_in": [
+      "Sweating to cool down and shivering to warm back up around 37°C",
+      "Insulin nudging blood sugar down after a sweet meal",
+      "Cruise control holding a car steady uphill and downhill"
+    ],
+    "socratic_prompt": "Why does your body make you shiver when you are cold instead of just saving that energy?",
+    "try_it": "Check your pulse sitting still, run in place for 30 seconds, then time how fast your body pulls it back down.",
+    "explainer_title": "Wikipedia — Homeostasis",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Homeostasis",
+    "category": "biology",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Keystone Species",
+    "summary": "Some species hold an entire ecosystem together far out of proportion to their numbers — remove them and the web flips.",
+    "shows_up_in": [
+      "Sea otters eating sea urchins so underwater kelp forests survive",
+      "Wolves returning to Yellowstone and changing riverbanks through deer habits",
+      "Beavers building dams that create wetlands for dozens of other animals"
+    ],
+    "socratic_prompt": "How could removing sea otters from a coastline wipe out an entire underwater kelp forest even though otters never eat kelp?",
+    "try_it": "Trace a 4-step food chain (otter → urchin → kelp → fish) and cross out the top link to see which middle link explodes.",
+    "explainer_title": "Wikipedia — Keystone Species",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Keystone_species",
+    "category": "biology",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Natural Selection",
+    "summary": "Random variation plus uneven survival slowly tunes living things to their environment with no designer steering.",
+    "shows_up_in": [
+      "Antibiotic-resistant bacteria surviving unfinished medicine courses",
+      "Camouflaged moths shifting color as soot darkened tree bark",
+      "Evolutionary algorithms evolving antenna shapes for spacecraft"
+    ],
+    "socratic_prompt": "Why does stopping an antibiotic course early leave tougher bacteria behind instead of just fewer of the same bacteria?",
+    "try_it": "Scatter 20 green and 20 red paper bits on grass and give a friend 5 seconds to grab 10. See which color survives.",
+    "explainer_title": "Wikipedia — Natural Selection",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Natural_selection",
+    "category": "biology",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Neuroplasticity",
+    "summary": "Brains physically rewire and strengthen pathways you repeat — learning changes hardware, not just software.",
+    "shows_up_in": [
+      "London taxi drivers growing larger spatial-memory regions studying streets",
+      "Piano practice turning clunky finger moves into effortless muscle memory",
+      "Sleep replaying and cementing paths you practiced during the day"
+    ],
+    "socratic_prompt": "Why does practicing a hard song for 15 minutes a day over a week beat cramming for two hours in one sitting?",
+    "try_it": "Write your name with your non-dominant hand five times in a row and notice how much smoother try five feels than try one.",
+    "explainer_title": "Nicky Case — Neurotic Neurons",
+    "explainer_type": "interactive",
+    "source_url": "https://ncase.me/neurons/",
+    "category": "biology",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "ncase",
+    "lang": "en"
+  },
+  {
+    "name": "Photosynthesis & Energy Capture",
+    "summary": "Plants use sunlight to stitch air (CO2) and water into solid sugar and wood — building mass mostly out of thin air.",
+    "shows_up_in": [
+      "A giant oak tree gaining almost all its dry weight from carbon dioxide gas",
+      "Fossil fuels storing ancient compressed sunlight from prehistoric swamps",
+      "Solar panels mimicking nature by harvesting photons into electricity"
+    ],
+    "socratic_prompt": "When a tiny acorn grows into a 10-ton oak tree, where does almost all of that solid wood actually come from — the soil or the air?",
+    "try_it": "Put a fresh leaf underwater in bright sun for 20 minutes and watch tiny oxygen bubbles collect along its surface.",
+    "explainer_title": "Wikipedia — Photosynthesis",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Photosynthesis",
+    "category": "biology",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Symbiosis & Microbiomes",
+    "summary": "Organisms that look like lone individuals are often partnerships trading food, shelter, and defense.",
+    "shows_up_in": [
+      "Gut bacteria helping humans digest fiber and make vitamins",
+      "Clownfish sheltering in sea anemones while chasing away predators",
+      "Fungi trading soil minerals for tree sugars across whole forests"
+    ],
+    "socratic_prompt": "Why would a tree spend up to a third of the sugar it makes feeding underground fungi around its roots?",
+    "try_it": "Look closely at lichen on a fence or bark — it is not one plant, but a fungus and an alga living as roommates.",
+    "explainer_title": "Wikipedia — Symbiosis",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Symbiosis",
+    "category": "biology",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Epidemic Thresholds (R0)",
+    "summary": "An outbreak grows if each sick person infects more than one other person, and dies out as soon as that average drops below 1.",
+    "shows_up_in": [
+      "Herd immunity blocking chains of transmission before everyone catches it",
+      "Contact tracing breaking spread by isolating links early",
+      "Viral videos going big when each viewer shares with more than one friend"
+    ],
+    "socratic_prompt": "Why does dropping average spread from 1.2 people per case to 0.8 change an outbreak from exploding to fading away?",
+    "try_it": "Start with 100 and multiply by 1.2 five times (~249), then multiply 100 by 0.8 five times (~33) to see the threshold flip.",
+    "explainer_title": "Nicky Case — What Happens Next? COVID-19 Futures, Explained with Playable Simulations",
+    "explainer_type": "interactive",
+    "source_url": "https://ncase.me/covid-19/",
+    "category": "biology",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "ncase",
+    "lang": "en"
+  },
+  {
     "name": "Big-O Growth",
     "summary": "Track how fast work grows as input size climbs, separating algorithms that scale from ones that stall.",
     "shows_up_in": [
@@ -16,6 +206,63 @@
     "difficulty": "easy",
     "rating": "kids",
     "source": "samwho",
+    "lang": "en"
+  },
+  {
+    "name": "Compression & Redundancy",
+    "summary": "Shrink files by replacing predictable repeats with short codes — truly random noise has zero pattern and cannot shrink.",
+    "shows_up_in": [
+      "ZIP files squeezing text documents to a fraction of their size",
+      "MP3 and JPEG tossing faint sounds and colors human senses miss",
+      "Morse code giving common letter E one dot and rare Q four signals"
+    ],
+    "socratic_prompt": "Why can a computer shrink a 1-megabyte text file easily, yet fail to shrink a 1-megabyte file of random coin flips?",
+    "try_it": "Compress 'AAAAABBBCC' as '5A3B2C' — then try shortening 'AKQZWXPLMR' using the same rule.",
+    "explainer_title": "Wikipedia — Data Compression",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Data_compression",
+    "category": "computing",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Conway's Game of Life",
+    "summary": "Four tiny neighbor rules on a black-and-white grid produce gliders, oscillators, and full working computers with no central control.",
+    "shows_up_in": [
+      "Simple cellular rules modeling crystal growth and shell patterns",
+      "Proof that complex behavior does not require complex instructions",
+      "People building working clocks and calculators inside a grid game"
+    ],
+    "socratic_prompt": "How can a grid game with just four rules about neighbors build moving spaceships and working calculators?",
+    "try_it": "Draw three live squares in a row on graph paper and apply Conway's rule (2–3 neighbors survive, 3 births a cell) to watch it blink.",
+    "explainer_title": "Wikipedia — Conway's Game of Life",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life",
+    "category": "computing",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Evals & Hill-Climbing",
+    "summary": "Test a fuzzy system against fixed scored examples so every prompt, model, or rule tweak proves it helped without breaking old wins.",
+    "shows_up_in": [
+      "AI teams checking new models against real workflow tasks before shipping",
+      "Software unit tests catching regressions when code changes",
+      "Athletes timing split laps so training changes show real speed gains"
+    ],
+    "socratic_prompt": "If an AI assistant feels smarter after a prompt edit, how can you tell it actually got better instead of just getting luckier on one example?",
+    "try_it": "Write 5 tricky test questions for a tool you use, score it before and after one tweak, and see what broke.",
+    "explainer_title": "Wikipedia — Benchmark (Computing)",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Benchmark_(computing)",
+    "category": "computing",
+    "difficulty": "easy",
+    "rating": "family",
+    "source": "wikipedia",
     "lang": "en"
   },
   {
@@ -209,6 +456,196 @@
     "lang": "en"
   },
   {
+    "name": "Compounding & the Rule of 72",
+    "summary": "Divide 72 by an annual growth rate to estimate how many years it takes for money, traffic, or debt to double.",
+    "shows_up_in": [
+      "Investments at 8% doubling roughly every 9 years without extra deposits",
+      "Credit-card debt at 24% doubling every 3 years if unpaid",
+      "Small 1% daily improvements compounding across a whole year"
+    ],
+    "socratic_prompt": "Why does starting to save at age 15 instead of 25 make a bigger difference than doubling how much you save later?",
+    "try_it": "Divide 72 by 6 (12 years) and by 12 (6 years) to see how fast two growth rates double your starting amount.",
+    "explainer_title": "BetterExplained — Visual Guide to Simple, Compound and Continuous Interest",
+    "explainer_type": "article",
+    "source_url": "https://betterexplained.com/articles/a-visual-guide-to-simple-compound-and-continuous-interest-rates/",
+    "category": "economics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "betterexplained",
+    "lang": "en"
+  },
+  {
+    "name": "Incentives & Perverse Effects",
+    "summary": "People respond to what a system actually rewards, not what the rule-maker hoped — bad rewards backfire fast.",
+    "shows_up_in": [
+      "Paying per bug fixed leading workers to accidentally create easy bugs",
+      "Strict return deadlines pushing shoppers to keep things they dislike",
+      "Clear team bonuses encouraging sharing instead of hoarding credit"
+    ],
+    "socratic_prompt": "If a fire department got paid per fire it put out instead of a flat salary, what risky behavior might creep in?",
+    "try_it": "Look at any household or school rule and ask what someone trying to win the reward with the least effort would do.",
+    "explainer_title": "Wikipedia — Perverse Incentive",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Perverse_incentive",
+    "category": "economics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Network Effects",
+    "summary": "Some tools grow more useful to every existing user each time one new person joins, turning early leads into moats.",
+    "shows_up_in": [
+      "A telephone being useless if you own the only one on Earth",
+      "Messaging apps and languages getting harder to leave as friends join",
+      "Two-sided marketplaces like ride apps drawing drivers where riders wait"
+    ],
+    "socratic_prompt": "Why does a new chat app with better features still struggle to beat an older app that all your friends already use?",
+    "try_it": "Count the pairs of people who can call each other with 2 phones (1 pair), 4 phones (6 pairs), and 10 phones (45 pairs).",
+    "explainer_title": "Wikipedia — Network Effect",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Network_effect",
+    "category": "economics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Opportunity Cost",
+    "summary": "The real cost of any choice is the best alternative you gave up by picking it — not just the cash on the price tag.",
+    "shows_up_in": [
+      "Spending Saturday gaming instead of finishing a build you wanted done",
+      "A 'free' concert ticket that still costs three hours of your evening",
+      "Keeping cash idle under a mattress instead of earning interest"
+    ],
+    "socratic_prompt": "If a store gives away free burgers but the line takes two hours, why is the burger not actually free?",
+    "try_it": "Before your next weekend plan, name the second-best thing you could do with that exact same hour.",
+    "explainer_title": "Wikipedia — Opportunity Cost",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Opportunity_cost",
+    "category": "economics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Specialization & Division of Labor",
+    "summary": "Splitting a complex job into focused steps multiplies output, because switching tasks wastes time and practice compounds.",
+    "shows_up_in": [
+      "Adam Smith's pin factory making thousands of pins instead of twenty",
+      "Kitchens splitting prep, grill, and plating during dinner rush",
+      "Microchips dedicating separate circuits to graphics, memory, and audio"
+    ],
+    "socratic_prompt": "Why can three kids making 20 sandwiches assembly-line style finish faster than each kid making 7 sandwiches from start to finish?",
+    "try_it": "Time folding and stuffing 10 envelopes one-by-one versus batching all folds first, then all stuffs.",
+    "explainer_title": "Wikipedia — Division of Labour",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Division_of_labour",
+    "category": "economics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Sunk Cost Fallacy",
+    "summary": "Past time or money is already gone — sticking with a bad plan just because you already paid for it only loses more.",
+    "shows_up_in": [
+      "Finishing a boring movie only because you already bought the ticket",
+      "Pouring more cash into a broken project instead of stopping early",
+      "Keeping clothes you never wear because they were expensive"
+    ],
+    "socratic_prompt": "You paid $20 for a movie ticket and hate the first half hour. Does walking out lose $20, or does staying lose $20 plus 90 minutes?",
+    "try_it": "Ask 'If I were starting fresh today with zero spent, would I pick this?' before pushing ahead on a stalled task.",
+    "explainer_title": "Wikipedia — Sunk Cost",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Sunk_cost",
+    "category": "economics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Supply, Demand & Prices as Signals",
+    "summary": "Prices compress millions of scattered facts about scarcity and need into one number that coordinates buyers and makers.",
+    "shows_up_in": [
+      "Flight prices climbing during school holidays when seats run scarce",
+      "Strawberries getting cheap in peak summer harvest",
+      "Farmers planting more of a crop when last year's price jumped"
+    ],
+    "socratic_prompt": "How does a supermarket keep thousands of items in stock every day without one central boss deciding how much everyone wants?",
+    "try_it": "Check the price of strawberries or mangoes in summer versus winter and trace what changed on the supply side.",
+    "explainer_title": "Wikipedia — Supply and Demand",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Supply_and_demand",
+    "category": "economics",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Externalities",
+    "summary": "Side effects of a trade that land on bystanders who never agreed to it — either harm (smoke) or free perks (beekeepers).",
+    "shows_up_in": [
+      "Factory smoke polluting nearby air without showing up on the receipt",
+      "Neighbors planting flowers that also feed your garden's bees",
+      "One noisy speaker on a train costing quiet for fifty other riders"
+    ],
+    "socratic_prompt": "When a driver buys cheap fuel, why doesn't the price at the pump automatically cover the traffic delay added to other commuters?",
+    "try_it": "Name one positive spillover (like street trees) and one negative spillover (like litter) on your walk to school.",
+    "explainer_title": "Wikipedia — Externality",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Externality",
+    "category": "economics",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Information Asymmetry",
+    "summary": "Markets jam when one side knows hidden facts the other cannot see — forcing warranties, reviews, and inspections.",
+    "shows_up_in": [
+      "Used car buyers discounting every car because only sellers know the lemons",
+      "Restaurant hygiene scores and verified buyer reviews building trust",
+      "Job interviews trying to guess work skill from a one-hour chat"
+    ],
+    "socratic_prompt": "If buyers cannot tell a great used bike from a broken one, why do sellers of great bikes often pull out of the market?",
+    "try_it": "Look at an online product listing and spot three signals (reviews, returns, warranties) built to reduce buyer guesswork.",
+    "explainer_title": "Wikipedia — Information Asymmetry",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Information_asymmetry",
+    "category": "economics",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
+    "name": "Marginal Thinking",
+    "summary": "Smart decisions look at the next single unit of cost and benefit — not the average of everything that came before.",
+    "shows_up_in": [
+      "Airlines selling an empty seat cheaply right before takeoff",
+      "The first slice of pizza tasting amazing while the fifth barely adds joy",
+      "Deciding whether one extra hour of study beats one extra hour of sleep"
+    ],
+    "socratic_prompt": "A plane costs $40,000 to fly with 200 seats ($200 average). Why can the airline still profit selling the last empty seat for $60?",
+    "try_it": "Rate how much you enjoy sip 1, sip 5, and sip 20 of a cold drink — notice the extra value per unit shrinking.",
+    "explainer_title": "Wikipedia — Marginal Utility",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Marginal_utility",
+    "category": "economics",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
     "name": "Expected Value",
     "summary": "The long-run average of a bet or choice, found by weighting each payoff by its odds.",
     "shows_up_in": [
@@ -361,6 +798,25 @@
     "lang": "en"
   },
   {
+    "name": "Pascal's Triangle",
+    "summary": "A simple triangle where each number adds the two above it, secretly hiding coin-flip odds, powers of 2, and Fibonacci numbers.",
+    "shows_up_in": [
+      "Counting how many paths lead down a city street grid",
+      "Finding the exact odds of getting 3 heads in 5 coin flips",
+      "Coloring only odd entries to reveal the Sierpinski fractal triangle"
+    ],
+    "socratic_prompt": "Why does adding two numbers above each cell automatically count every shortest route down a grid of streets?",
+    "try_it": "Write the first 6 rows of Pascal's Triangle, add each row across, and watch 1, 2, 4, 8, 16, 32 appear.",
+    "explainer_title": "Mathigon — Pascal's Triangle",
+    "explainer_type": "interactive",
+    "source_url": "https://mathigon.org/course/sequences/pascals-triangle",
+    "category": "math",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "mathigon",
+    "lang": "en"
+  },
+  {
     "name": "Permutations & Combinations",
     "summary": "Count arrangements accurately: separate cases where order matters (passwords) from ones where it doesn't (toppings).",
     "shows_up_in": [
@@ -510,6 +966,25 @@
     "difficulty": "hard",
     "rating": "family",
     "source": "3blue1brown",
+    "lang": "en"
+  },
+  {
+    "name": "Base Rate Fallacy",
+    "summary": "Ignoring how common something is overall leads you to misread vivid clues and overestimate rare events.",
+    "shows_up_in": [
+      "Assuming a shy person who loves books must be a librarian over a salesperson",
+      "Misreading rare-disease test alarms when healthy people vastly outnumber sick ones",
+      "Judging danger from dramatic news clips instead of real odds per trip"
+    ],
+    "socratic_prompt": "If there are 100 salespeople for every 1 librarian, why is a quiet book-lover you meet on a train still more likely to work in sales?",
+    "try_it": "Before guessing a probability from a vivid clue, ask first: how many of each group exist in the whole crowd?",
+    "explainer_title": "Wikipedia — Base Rate Fallacy",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Base_rate_fallacy",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "wikipedia",
     "lang": "en"
   },
   {
@@ -719,6 +1194,25 @@
     "difficulty": "medium",
     "rating": "family",
     "source": "betterexplained",
+    "lang": "en"
+  },
+  {
+    "name": "Power Laws & the 80/20 Rule",
+    "summary": "In many natural and social systems, a tiny slice of top items accounts for most of the total rather than clustering around an average.",
+    "shows_up_in": [
+      "Earthquake energy where one giant quake beats thousands of small tremors",
+      "English text where the top 100 words make up half of every page",
+      "Cities where a few mega-metros hold far more people than typical towns"
+    ],
+    "socratic_prompt": "Why does talking about the 'average' earthquake size or 'average' city population mislead you more than average human height?",
+    "try_it": "Count the words on one book page and notice how often 'the', 'and', and 'of' appear compared to rare words.",
+    "explainer_title": "Wikipedia — Power Law",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Power_law",
+    "category": "math",
+    "difficulty": "medium",
+    "rating": "family",
+    "source": "wikipedia",
     "lang": "en"
   },
   {
@@ -1026,6 +1520,25 @@
     "lang": "en"
   },
   {
+    "name": "Map vs Territory",
+    "summary": "Every model, chart, or summary leaves out details to stay useful — mistaking the simplified map for real life causes blind spots.",
+    "shows_up_in": [
+      "Subway maps bending real streets so riders can read transfers fast",
+      "Financial spreadsheets missing morale, weather, or sudden supply shocks",
+      "AI models sounding sure even when the world changed after training"
+    ],
+    "socratic_prompt": "Why would a 1:1 scale map that included every single tree and pebble be completely useless for navigating a city?",
+    "try_it": "Compare a train-line diagram with a satellite map of the same city and list three real facts the diagram deliberately hides.",
+    "explainer_title": "Wikipedia — Map–Territory Relation",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Map%E2%80%93territory_relation",
+    "category": "systems",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
+    "lang": "en"
+  },
+  {
     "name": "Network Contagion",
     "summary": "How fast a rumor, virus, or habit spreads depends as much on bridge links between groups as on how catchy it is.",
     "shows_up_in": [
@@ -1042,6 +1555,25 @@
     "difficulty": "easy",
     "rating": "kids",
     "source": "ncase",
+    "lang": "en"
+  },
+  {
+    "name": "Occam's Razor",
+    "summary": "When two explanations fit the exact same facts, test the simpler one with fewer extra guesses first.",
+    "shows_up_in": [
+      "Doctors checking common infections before hunting for rare syndromes",
+      "Debugging code by testing a typo before suspecting a broken CPU",
+      "Astronomers replacing tangled epicycles with simple elliptical orbits"
+    ],
+    "socratic_prompt": "If your bike tire goes flat overnight, why do you check for a puncture before testing whether someone swapped your wheel?",
+    "try_it": "Next time something breaks at home, list the simplest two explanations and test those before inventing a complicated story.",
+    "explainer_title": "Wikipedia — Occam's Razor",
+    "explainer_type": "article",
+    "source_url": "https://en.wikipedia.org/wiki/Occam%27s_razor",
+    "category": "systems",
+    "difficulty": "easy",
+    "rating": "kids",
+    "source": "wikipedia",
     "lang": "en"
   },
   {

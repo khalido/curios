@@ -1,0 +1,17 @@
+{
+  "books": [
+    {"gutenberg_id": 8164, "title": "My Man Jeeves", "author": "P.G. Wodehouse", "year": 1919, "snapshot": "wodehouse.jsonl", "status": "ingested", "license": "public domain (pre-1928)"},
+    {"gutenberg_id": 59254, "title": "The Inimitable Jeeves", "author": "P.G. Wodehouse", "year": 1923, "snapshot": "wodehouse.jsonl", "status": "ingested", "license": "public domain (pre-1928)"},
+    {"gutenberg_id": 65974, "title": "Carry On, Jeeves", "author": "P.G. Wodehouse", "year": 1925, "snapshot": "wodehouse.jsonl", "status": "ingested", "license": "public domain (pre-1928)"},
+    {"gutenberg_id": 60067, "title": "Leave It to Psmith", "author": "P.G. Wodehouse", "year": 1923, "snapshot": "wodehouse.jsonl", "status": "ingested", "license": "public domain (pre-1928)"},
+    {"gutenberg_id": 2042, "title": "Something New", "author": "P.G. Wodehouse", "year": 1915, "snapshot": "wodehouse.jsonl", "status": "ingested", "license": "public domain (pre-1928)"},
+    {"gutenberg_id": 6753, "title": "Psmith in the City", "author": "P.G. Wodehouse", "year": 1910, "snapshot": "wodehouse.jsonl", "status": "ingested", "license": "public domain (pre-1928)"},
+    {"gutenberg_id": 11, "title": "Alice's Adventures in Wonderland", "author": "Lewis Carroll", "year": 1865, "snapshot": "classics.jsonl", "status": "ingested", "license": "public domain"},
+    {"gutenberg_id": 289, "title": "The Wind in the Willows", "author": "Kenneth Grahame", "year": 1908, "snapshot": "classics.jsonl", "status": "ingested", "license": "public domain"},
+    {"gutenberg_id": 120, "title": "Treasure Island", "author": "Robert Louis Stevenson", "year": 1883, "snapshot": "classics.jsonl", "status": "ingested", "license": "public domain"},
+    {"gutenberg_id": 1661, "title": "The Adventures of Sherlock Holmes", "author": "Arthur Conan Doyle", "year": 1892, "snapshot": "classics.jsonl", "status": "ingested", "license": "public domain"},
+    {"gutenberg_id": 1342, "title": "Pride and Prejudice", "author": "Jane Austen", "year": 1813, "snapshot": "classics.jsonl", "status": "ingested", "license": "public domain"},
+    {"gutenberg_id": 844, "title": "The Importance of Being Earnest", "author": "Oscar Wilde", "year": 1895, "snapshot": "classics.jsonl", "status": "ingested", "license": "public domain"},
+    {"gutenberg_id": 103, "title": "Around the World in Eighty Days", "author": "Jules Verne", "year": 1873, "snapshot": "classics.jsonl", "status": "ingested", "license": "public domain"}
+  ]
+}

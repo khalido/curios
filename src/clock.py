@@ -18,6 +18,7 @@ from collections import defaultdict
 
 from common import (
     DIST_DIR,
+    RATINGS,
     SOURCES_DIR,
     clean_text,
     normalize_for_key,
@@ -25,6 +26,7 @@ from common import (
 )
 
 CLOCK_DIR = SOURCES_DIR / "clock"
+RATINGS_FILE = CLOCK_DIR / "ratings.json"
 OUTPUT = DIST_DIR / "clock-quotes.json"
 
 # Every clock entry carries these keys; `quote` is the primary text field.
@@ -219,6 +221,13 @@ def process():
             kept_by_source[name] = 0
     split_failures = 0
 
+    ratings_map: dict[str, str] = {}
+    if RATINGS_FILE.exists():
+        ratings_map = json.loads(RATINGS_FILE.read_text(encoding="utf-8"))
+        for rk, rv in ratings_map.items():
+            if rv not in RATINGS:
+                sys.exit(f"FAIL: {RATINGS_FILE.name} bad rating {rv!r} for {rk!r}")
+
     for source_name in SOURCES:
         for cells in load_source(source_name):
             drops = drops_by_source[source_name]
@@ -260,6 +269,9 @@ def process():
                 continue
             seen.add(key)
 
+            if rating == "unrated":
+                rating = ratings_map.get(f"{time}|{key[1]}", "unrated")
+
             before, after = split_around_phrase(quote, time_phrase)
             if before is None:
                 split_failures += 1
@@ -294,7 +306,7 @@ def process():
                 drops["invalid_time"] += 1
                 continue
             rating = raw.get("rating", "family")
-            if rating not in ("kids", "family", "unrated"):
+            if rating not in RATINGS:
                 sys.exit(f"FAIL: {path.name}:{lineno} bad rating {rating!r}")
             url = raw.get("source_url")
             if url is not None and (
@@ -310,6 +322,9 @@ def process():
                 drops["duplicates"] += 1
                 continue
             seen.add(key)
+
+            if rating == "unrated":
+                rating = ratings_map.get(f"{time}|{key[1]}", "unrated")
             before, after = split_around_phrase(quote, time_phrase)
             if before is None:
                 split_failures += 1
@@ -438,7 +453,7 @@ def verify() -> None:
                 sys.exit(f"FAIL: {time} entry missing keys {missing}")
             if e["source"] not in valid_sources:
                 sys.exit(f"FAIL: {time} entry has unknown source {e['source']!r}")
-            if e["rating"] not in ("kids", "family", "unrated"):
+            if e["rating"] not in RATINGS:
                 sys.exit(f"FAIL: {time} entry has bad rating {e['rating']!r}")
             # before is None iff after is None — both indicate the time
             # phrase couldn't be located. Consumers must null-check.

@@ -1,8 +1,6 @@
 # Book quotes / "guess the book" — design note
 
-> **Status: ideation, parked.** Captured 2026-06-29 from a design chat. Nothing
-> built yet. See also [`themed-quotes.md`](themed-quotes.md) for the older
-> "why not merge into clock" reasoning that still applies to the `book` type.
+> **Status: v1 shipped (25 Dec 2026).** `dist/book-quotes.json` now ships 101 verbatim public-domain quotes across 13 Gutenberg books (`sources/book/wodehouse.jsonl`, `sources/book/classics.jsonl`, `sources/book/sources.json`, `src/fetch_gutenberg.py`). Original design notes preserved below.
 
 ## idea
 

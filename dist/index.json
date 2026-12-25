@@ -13,9 +13,9 @@
       "description": "Literary quotes that mention a time of day — for literary clocks.",
       "total_entries": 4685,
       "rating_breakdown": {
-        "family": 1332,
-        "unrated": 3352,
-        "kids": 1
+        "family": 3685,
+        "kids": 991,
+        "mature": 9
       },
       "fields": {
         "required": [
@@ -86,6 +86,32 @@
         "text": "quote"
       }
     },
+    "book": {
+      "file": "book-quotes.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/book-quotes.json",
+      "shape": "flat",
+      "description": "General (non-time-keyed) book quotes.",
+      "total_entries": 101,
+      "rating_breakdown": {
+        "kids": 56,
+        "family": 45
+      },
+      "difficulty_breakdown": {
+        "easy": 40,
+        "medium": 28,
+        "hard": 33
+      },
+      "fields": {
+        "required": [
+          "quote",
+          "author",
+          "title",
+          "rating",
+          "source"
+        ],
+        "text": "quote"
+      }
+    },
     "comic": {
       "file": "comic-quotes.json",
       "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/comic-quotes.json",
@@ -110,23 +136,23 @@
       "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/puzzles.json",
       "shape": "flat",
       "description": "Puzzles and riddles, with Socratic hints and answers.",
-      "total_entries": 139,
+      "total_entries": 164,
       "rating_breakdown": {
-        "kids": 45,
-        "family": 94
+        "kids": 65,
+        "family": 99
       },
       "category_breakdown": {
         "logic": 28,
-        "math": 43,
-        "science": 14,
+        "math": 60,
+        "science": 22,
         "spatial": 19,
         "riddle": 22,
         "wordplay": 13
       },
       "difficulty_breakdown": {
-        "easy": 36,
-        "medium": 73,
-        "hard": 30
+        "easy": 49,
+        "medium": 83,
+        "hard": 32
       },
       "fields": {
         "required": [
@@ -178,20 +204,22 @@
       "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/ideas.json",
       "shape": "flat",
       "description": "Foundational math and cross-domain polymath ideas, with Socratic prompts and curated explainers.",
-      "total_entries": 62,
+      "total_entries": 90,
       "rating_breakdown": {
-        "kids": 35,
-        "family": 27
+        "kids": 56,
+        "family": 34
       },
       "category_breakdown": {
-        "math": 29,
+        "math": 32,
         "physics": 10,
-        "computing": 11,
-        "systems": 12
+        "computing": 14,
+        "systems": 14,
+        "biology": 10,
+        "economics": 10
       },
       "difficulty_breakdown": {
-        "easy": 29,
-        "medium": 28,
+        "easy": 51,
+        "medium": 34,
         "hard": 5
       },
       "fields": {

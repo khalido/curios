@@ -15,6 +15,7 @@ pair, the scraper kept so the scrape is reproducible.
 | [`johannesne.csv`](clock/johannesne.csv) | ~3,600 | ✅ | Pipe-separated CSV: `time \| time_phrase \| quote \| title \| author \| nsfw`. From [JohannesNE/literature-clock](https://github.com/JohannesNE/literature-clock) — the canonical, actively-maintained literary-clock dataset. |
 | [`scifi-fantasy.csv`](clock/scifi-fantasy.csv) | ~1,400 | ✅ | Same shape as JohannesNE, RFC 4180 quoted. From [brianpipa/literaryclock-scifi-fantasy](https://github.com/brianpipa/literaryclock-scifi-fantasy) — a focused sci-fi/fantasy curation. ~87% not in JohannesNE. |
 | [`curios-gaps.jsonl`](clock/curios-gaps.jsonl) | 9 | ✅ | Verified literary, poetry, memoir, and diary quotes filling the final 9 empty minutes to bring clock coverage to 1,440/1,440 (100%). |
+| [`ratings.json`](clock/ratings.json) | 3,352 | ✅ | High-bar Jev audience ratings (`kids: 990`, `family: 2,353`, `mature: 9`) applied by `src/clock.py` to upstream `unrated` CSV rows without modifying the upstream CSVs. |
 | [`books_overrides.json`](clock/books_overrides.json) | 6 | ✅ (enrich) | Manual `title → Open Library work ID` overrides for top unmatched books (Murakami, Archer, P.D. James, etc.) read by `src/enrich_books.py`. |
 | [`urdu.jsonl`](clock/urdu.jsonl) | 34 | ❌ parked | Hand-curated Urdu shers, verified against [Rekhta.org](https://www.rekhta.org/). Bucketed by time-of-day. Not yet wired into the build — see the mapping below. |
 | [`guardian-2011.csv`](clock/guardian-2011.csv) | 935 | ❌ historical | The original Guardian 2011 crowd-sourced list. Long since absorbed by JohannesNE; preserved in case the Guardian takes the [page](https://www.theguardian.com/books/table/2011/apr/21/literary-clock) down. Produced by `src/fetch_guardian.py`. |
@@ -41,6 +42,14 @@ The build picks up every `*.jsonl` in `tv/` automatically. A `movie/` and `book/
 | --- | ---: | --- | --- |
 | [`calvin-hobbes.jsonl`](comic/calvin-hobbes.jsonl) | 122 | ✅ | Calvin and Hobbes quotes scraped from [TVTropes](https://tvtropes.org/pmwiki/pmwiki.php/Quotes/CalvinAndHobbes). All `rating: "family"`. Produced by `src/fetch_calvin_hobbes.py` (TVTropes is bot-blocked, so it fetches via the Wayback Machine). |
 
+## book/
+
+| File | Rows | Used by build? | Description |
+| --- | ---: | --- | --- |
+| [`sources.json`](book/sources.json) | 13 books | ✅ (fetch) | Registry of public-domain Project Gutenberg books fetched by `src/fetch_gutenberg.py`. |
+| [`wodehouse.jsonl`](book/wodehouse.jsonl) | 49 | ✅ | Verbatim quotes from 6 pre-1928 P.G. Wodehouse Jeeves, Psmith, and Blandings books, verified against Gutenberg plain text and vetted by Jev (`decisions/book.json`). |
+| [`classics.jsonl`](book/classics.jsonl) | 52 | ✅ | Verbatim quotes from 7 public-domain classics (*Alice*, *Wind in the Willows*, *Treasure Island*, *Sherlock Holmes*, *Pride and Prejudice*, *Importance of Being Earnest*, *Around the World in Eighty Days*). |
+
 ## puzzle/
 
 One file per canonical `category`. The build globs every `*.jsonl` here regardless of filename, validates `category` against `PUZZLE_CATEGORIES`, enforces `source_url` and `max_length: 600`, and records receipt-fit counts (≤320 chars) in `dist/stats.json`.
@@ -55,6 +64,7 @@ Sources: **51 public-domain Project Gutenberg puzzles** — Henry Dudeney (*Amus
 | [`spatial.jsonl`](puzzle/spatial.jsonl) | 19 | Visualisation, geometry, packing, and unfolding (*The Spider and the Fly*, painted cubes, Möbius strip, nine dots, bookworm). |
 | [`riddle.jsonl`](puzzle/riddle.jsonl) | 22 | 10 verbatim 19th-century verse riddles from Gutenberg's *The Book of Riddles* plus 12 classic folk riddles. |
 | [`wordplay.jsonl`](puzzle/wordplay.jsonl) | 13 | Anagrams, keyboard/letter tricks, Dudeney's *Paradox Party* wordplay, and Carroll's *The Pigs*. |
+| [`fermi.jsonl`](puzzle/fermi.jsonl) | 25 | Order-of-magnitude Fermi estimation questions (`category: math/science`, tagged `"fermi"`), each with a Socratic decomposition `hint` and chain-of-numbers `answer`. |
 
 ## fact/
 
@@ -79,10 +89,12 @@ One file per canonical domain (`IDEA_CATEGORIES` in `src/flat.py`). Every entry 
 
 | File (category) | Rows | Description |
 | --- | ---: | --- |
-| [`math.jsonl`](idea/math.jsonl) | 29 | Core mathematical lenses — Pigeonhole, Bayes, Graph Theory, Logarithms, Fourier, Fractals, Game Theory, Primes, Topology, Chaos, Voronoi, etc. |
+| [`math.jsonl`](idea/math.jsonl) | 32 | Core mathematical lenses — Pigeonhole, Bayes, Graph Theory, Logarithms, Fourier, Fractals, Game Theory, Primes, Topology, Chaos, Voronoi, Pascal's Triangle, Power Laws, Base Rates, etc. |
 | [`physics.jsonl`](idea/physics.jsonl) | 10 | Waves, GPS/relativity, gear ratios, lift, optics, square-cube law, Fermi estimation, seasons, inverse-square, bicycle steering. |
-| [`computing.jsonl`](idea/computing.jsonl) | 11 | Big-O, entropy, hashing, Bloom filters, A*, error-correcting codes, floating point, Turing machines, neural nets, reservoir sampling, public-key crypto. |
-| [`systems.jsonl`](idea/systems.jsonl) | 12 | Feedback loops, emergence, synchronization, queueing, load balancing, contagion, voting systems, survivorship bias, Goodhart's law, commons, comparative advantage, correlation vs causation. |
+| [`computing.jsonl`](idea/computing.jsonl) | 14 | Big-O, entropy, hashing, Bloom filters, A*, error-correcting codes, floating point, Turing machines, neural nets, reservoir sampling, public-key crypto, evals & hill-climbing, compression, Game of Life. |
+| [`systems.jsonl`](idea/systems.jsonl) | 14 | Feedback loops, emergence, synchronization, queueing, load balancing, contagion, voting systems, survivorship bias, Goodhart's law, commons, comparative advantage, correlation vs causation, map vs territory, Occam's razor. |
+| [`biology.jsonl`](idea/biology.jsonl) | 10 | Natural selection, DNA as digital code, homeostasis, symbiosis, keystone species, convergent evolution, photosynthesis, neuroplasticity, circadian rhythms, epidemic thresholds (R0). |
+| [`economics.jsonl`](idea/economics.jsonl) | 10 | Opportunity cost, compounding & Rule of 72, supply & demand, sunk cost fallacy, marginal thinking, network effects, externalities, information asymmetry, perverse incentives, division of labor. |
 
 ## urdu bucket → HH:MM mapping
 

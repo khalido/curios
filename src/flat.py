@@ -51,7 +51,7 @@ FACT_CATEGORIES = [
 ]
 
 # Canonical idea domains — math as the anchor, plus cross-pollinating fields.
-IDEA_CATEGORIES = ["math", "physics", "computing", "systems"]
+IDEA_CATEGORIES = ["math", "physics", "computing", "systems", "biology", "economics"]
 
 EXPLAINER_TYPES = {"interactive", "video", "article"}
 

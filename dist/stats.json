@@ -35,9 +35,9 @@
       ]
     },
     "rating_breakdown": {
-      "family": 1332,
-      "unrated": 3352,
-      "kids": 1
+      "family": 3685,
+      "kids": 991,
+      "mature": 9
     },
     "by_source": {
       "johannesne": 3459,
@@ -114,6 +114,27 @@
       "max": 233
     }
   },
+  "book": {
+    "total_entries": 101,
+    "by_source": {
+      "gutenberg": 101
+    },
+    "rating_breakdown": {
+      "kids": 56,
+      "family": 45
+    },
+    "build_drops": {},
+    "difficulty_breakdown": {
+      "easy": 40,
+      "medium": 28,
+      "hard": 33
+    },
+    "text_length": {
+      "min": 58,
+      "median": 144,
+      "max": 258
+    }
+  },
   "comic": {
     "total_entries": 122,
     "by_source": {
@@ -130,8 +151,9 @@
     }
   },
   "puzzle": {
-    "total_entries": 139,
+    "total_entries": 164,
     "by_source": {
+      "curios-fermi": 25,
       "curios-opus-4.7": 51,
       "curios-opus-4.8": 37,
       "gutenberg-dudeney-amusements": 24,
@@ -140,29 +162,29 @@
       "gutenberg-book-of-riddles": 10
     },
     "rating_breakdown": {
-      "kids": 45,
-      "family": 94
+      "kids": 65,
+      "family": 99
     },
     "build_drops": {},
     "category_breakdown": {
       "logic": 28,
-      "math": 43,
-      "science": 14,
+      "math": 60,
+      "science": 22,
       "spatial": 19,
       "riddle": 22,
       "wordplay": 13
     },
     "difficulty_breakdown": {
-      "easy": 36,
-      "medium": 73,
-      "hard": 30
+      "easy": 49,
+      "medium": 83,
+      "hard": 32
     },
     "text_length": {
       "min": 20,
-      "median": 167,
+      "median": 142,
       "max": 334,
       "receipt_limit": 320,
-      "within_receipt_limit": 137
+      "within_receipt_limit": 162
     }
   },
   "fact": {
@@ -226,40 +248,42 @@
     }
   },
   "idea": {
-    "total_entries": 62,
+    "total_entries": 90,
     "by_source": {
+      "wikipedia": 33,
+      "ncase": 8,
       "samwho": 7,
       "3blue1brown": 11,
       "redblobgames": 2,
       "ciechanowski": 11,
-      "mathigon": 8,
-      "wikipedia": 9,
-      "betterexplained": 6,
-      "ncase": 6,
+      "mathigon": 9,
+      "betterexplained": 7,
       "seeing-theory": 2
     },
     "rating_breakdown": {
-      "kids": 35,
-      "family": 27
+      "kids": 56,
+      "family": 34
     },
     "build_drops": {},
     "category_breakdown": {
-      "math": 29,
+      "math": 32,
       "physics": 10,
-      "computing": 11,
-      "systems": 12
+      "computing": 14,
+      "systems": 14,
+      "biology": 10,
+      "economics": 10
     },
     "difficulty_breakdown": {
-      "easy": 29,
-      "medium": 28,
+      "easy": 51,
+      "medium": 34,
       "hard": 5
     },
     "text_length": {
       "min": 83,
-      "median": 103,
-      "max": 121,
+      "median": 106,
+      "max": 134,
       "receipt_limit": 140,
-      "within_receipt_limit": 62
+      "within_receipt_limit": 90
     }
   }
 }

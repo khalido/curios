@@ -1,0 +1,38 @@
+name: Verify Datasets
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Monthly link-rot check on the 1st at 03:00 UTC
+    - cron: "0 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify committed outputs and byte-determinism
+        run: |
+          python src/build.py --no-fetch
+          python src/build.py --no-fetch --verify
+          git diff --exit-code -- dist/
+
+  links:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Check all dist source_url links
+        run: |
+          uv sync
+          uv run python src/check_urls.py

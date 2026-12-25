@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>curios — datasets for clocks, briefs, and curious minds</title>
+  <style>
+    :root {
+      --bg: #faf8f3;
+      --paper: #ffffff;
+      --ink: #1a1917;
+      --muted: #656057;
+      --line: #e4dfd4;
+      --accent: #b84a27;
+      --accent-soft: #f9ece7;
+      --mark: #fff0b8;
+      --pill: #f1ede4;
+      --radius: 10px;
+      --serif: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      --mono: ui-monospace, "SF Mono", Menlo, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 20px 18px 64px; }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .brand h1 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
+    .brand span { color: var(--muted); font-size: 13px; }
+    .controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .seg {
+      display: inline-flex;
+      background: var(--pill);
+      border-radius: 999px;
+      padding: 2px;
+      border: 1px solid var(--line);
+    }
+    .seg button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .seg button.active { background: var(--paper); color: var(--ink); font-weight: 600; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+
+    nav.tabs {
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+      margin: 14px 0 20px;
+    }
+    nav.tabs button {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 7px 13px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    nav.tabs button:hover { background: var(--pill); color: var(--ink); }
+    nav.tabs button.active { background: var(--ink); color: #fff; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .btn {
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+      font: inherit;
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--pill); }
+    .btn.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .btn.primary:hover { opacity: 0.9; }
+    .btn-row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+
+    .clock-time {
+      font-family: var(--mono);
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .quote-text {
+      font-family: var(--serif);
+      font-size: 19px;
+      line-height: 1.55;
+      margin: 12px 0;
+      white-space: pre-line;
+    }
+    .quote-text mark {
+      background: var(--mark);
+      color: var(--ink);
+      padding: 1px 4px;
+      border-radius: 3px;
+    }
+    .meta-line { font-size: 13px; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .meta-link {
+      background: none;
+      border: 0;
+      padding: 0;
+      font: inherit;
+      color: var(--ink);
+      font-weight: 600;
+      border-bottom: 1px dashed var(--muted);
+      cursor: pointer;
+    }
+    .meta-link:hover { color: var(--accent); border-color: var(--accent); }
+
+    .popover {
+      margin-top: 12px;
+      padding: 14px 16px;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .popover img {
+      width: 64px;
+      height: 88px;
+      object-fit: cover;
+      border-radius: 5px;
+      border: 1px solid var(--line);
+      flex-shrink: 0;
+      background: var(--pill);
+    }
+    .popover h4 { margin: 0 0 4px; font-size: 14px; }
+    .popover p { margin: 4px 0; font-size: 13px; color: var(--ink); }
+    .popover .tidbit { color: var(--muted); font-style: italic; }
+
+    .pill {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--pill);
+      color: var(--muted);
+    }
+    .pill.accent { background: var(--accent-soft); color: var(--accent); }
+    .otd-row { padding: 8px 0; border-top: 1px solid var(--line); }
+    .otd-row:first-of-type { border-top: 0; padding-top: 2px; }
+    .otd-year { font-family: var(--mono); font-weight: 700; margin-right: 6px; }
+
+    .filters { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; align-items: center; }
+    .filters button {
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--muted);
+      font: inherit;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .filters button.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+    .reveal-box {
+      margin-top: 10px;
+      padding: 10px 13px;
+      background: var(--bg);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 6px 6px 0;
+      font-size: 14px;
+    }
+    .reveal-box.hint { border-left-color: #6b7b8c; }
+    .idea-title { margin: 4px 0 6px; font-size: 18px; letter-spacing: -0.01em; }
+    .idea-list { margin: 8px 0 10px; padding-left: 18px; font-size: 13.5px; color: var(--muted); }
+    .idea-list li { margin-bottom: 3px; }
+    .socratic {
+      padding: 10px 12px;
+      background: var(--accent-soft);
+      border-radius: 7px;
+      font-size: 13.5px;
+      margin: 10px 0;
+    }
+    .socratic strong { color: var(--accent); font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 2px; }
+    .try-it { font-size: 13px; color: var(--muted); margin: 8px 0; }
+
+    table.catalog { width: 100%; border-collapse: collapse; font-size: 13px; }
+    table.catalog th, table.catalog td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+    table.catalog th { font-family: var(--mono); font-size: 11px; text-transform: uppercase; color: var(--muted); }
+    .empty { color: var(--muted); font-style: italic; padding: 12px 0; }
+    input[type="date"] {
+      font: inherit;
+      font-size: 12px;
+      padding: 4px 8px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: var(--paper);
+      color: var(--ink);
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <h1>curios</h1>
+      <span id="header-meta">Loading datasets…</span>
+    </div>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Audience filter">
+        <button data-rating="all" class="active">All</button>
+        <button data-rating="family">Family</button>
+        <button data-rating="kids">Kids</button>
+      </div>
+      <a class="btn" id="index-link" href="#">index.json</a>
+      <a class="btn" href="https://github.com/khalido/curios" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button data-tab="today" class="active">Today</button>
+    <button data-tab="puzzles">Puzzles</button>
+    <button data-tab="ideas">Ideas</button>
+    <button data-tab="quotes">Guess the Book &amp; Quotes</button>
+    <button data-tab="facts">Facts &amp; Catalog</button>
+  </nav>
+
+  <main id="app"><div class="card">Loading…</div></main>
+</div>
+
+<script>
+const DATA_BASE = location.pathname.includes('/web/') ? '../dist/' : './dist/';
+document.getElementById('index-link').href = DATA_BASE + 'index.json';
+
+const cache = {};
+async function load(file) {
+  if (!cache[file]) {
+    const res = await fetch(DATA_BASE + file);
+    if (!res.ok) throw new Error(`Failed to load ${file}: ${res.status}`);
+    cache[file] = await res.json();
+  }
+  return cache[file];
+}
+
+const state = {
+  tab: 'today',
+  rating: 'all', // all | family | kids
+  clockTime: null,
+  clockIdx: 0,
+  clockPopover: null, // 'book' | 'author' | null
+  otdDate: null,
+  todayIdeaIdx: null,
+  todayFactIdx: null,
+  puzzleCat: 'all',
+  puzzleDiff: 'all',
+  puzzleIdx: 0,
+  puzzleShowHint: false,
+  puzzleShowAnswer: false,
+  ideaCat: 'all',
+  ideaDiff: 'all',
+  quoteSource: 'book', // book | tv | comic
+  bookAuthorFilter: 'all',
+  bookDiff: 'all',
+  bookIdx: 0,
+  bookRevealed: false,
+  factCat: 'all',
+  factIdx: 0,
+};
+
+function allowRating(r) {
+  if (state.rating === 'kids') return r === 'kids';
+  if (state.rating === 'family') return r === 'kids' || r === 'family';
+  return true;
+}
+
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+
+function safeUrl(u) {
+  return typeof u === 'string' && /^https?:\/\//i.test(u) ? u : '';
+}
+
+let renderSeq = 0;
+
+function formatYear(y) {
+  return y < 0 ? `${Math.abs(y)} BCE` : String(y);
+}
+
+function nowHHMM() {
+  const d = new Date();
+  return `${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+}
+
+function todayMMDD() {
+  const d = new Date();
+  return `${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+
+function stepHHMM(hhmm, delta) {
+  const [h, m] = hhmm.split(':').map(Number);
+  const tot = (h * 60 + m + delta + 1440) % 1440;
+  return `${String(Math.floor(tot / 60)).padStart(2,'0')}:${String(tot % 60).padStart(2,'0')}`;
+}
+
+function dayOfYearSeed() {
+  const d = new Date();
+  return d.getFullYear() * 400 + d.getMonth() * 32 + d.getDate();
+}
+
+async function init() {
+  try {
+    const idx = await load('index.json');
+    const ds = idx.datasets;
+    const total = Object.values(ds).reduce((a, b) => a + (b.total_entries || 0), 0);
+    document.getElementById('header-meta').textContent =
+      `${Object.keys(ds).length} datasets · ${total.toLocaleString()} entries · plain JSON`;
+    state.clockTime = nowHHMM();
+    state.otdDate = todayMMDD();
+    render();
+  } catch (err) {
+    document.getElementById('header-meta').textContent = 'Could not load index.json';
+    document.getElementById('app').innerHTML =
+      `<div class="card"><p>Could not load datasets: <code>${esc(err.message)}</code>. Serve over HTTP (e.g. <code>uv run python -m http.server</code>) instead of <code>file://</code>.</p></div>`;
+  }
+}
+
+async function render() {
+  const seq = ++renderSeq;
+  const app = document.getElementById('app');
+  try {
+    if (state.tab === 'today') await renderToday(app, seq);
+    else if (state.tab === 'puzzles') await renderPuzzles(app, seq);
+    else if (state.tab === 'ideas') await renderIdeas(app, seq);
+    else if (state.tab === 'quotes') await renderQuotes(app, seq);
+    else if (state.tab === 'facts') await renderFacts(app, seq);
+  } catch (err) {
+    if (seq === renderSeq) {
+      app.innerHTML = `<div class="card"><p>Could not load dataset: <code>${esc(err.message)}</code></p></div>`;
+    }
+  }
+}
+
+async function renderToday(app, seq) {
+  const [clock, otd, ideas, facts, books, authors] = await Promise.all([
+    load('clock-quotes.json'),
+    load('on-this-day.json'),
+    load('ideas.json'),
+    load('facts.json'),
+    state.clockPopover === 'book' ? load('books.json') : Promise.resolve(null),
+    state.clockPopover === 'author' ? load('authors.json') : Promise.resolve(null),
+  ]);
+  if (seq !== renderSeq) return;
+
+  const rawQuotes = clock[state.clockTime] || [];
+  const quotes = rawQuotes.filter(q => allowRating(q.rating));
+  const safeFallback = state.rating === 'kids' ? rawQuotes.filter(q => q.rating !== 'mature') : [];
+  const pool = quotes.length ? quotes : safeFallback;
+  const usedFallback = !quotes.length && pool.length > 0;
+  const q = pool.length ? pool[state.clockIdx % pool.length] : null;
+
+  const quoteHtml = q
+    ? (q.before !== null && q.after !== null
+        ? `${esc(q.before)}<mark>${esc(q.time_phrase)}</mark>${esc(q.after)}`
+        : esc(q.quote))
+    : `No ${state.rating === 'all' ? '' : state.rating + '-rated '}quote for this minute.`;
+
+  let popoverHtml = '';
+  if (q && state.clockPopover === 'book' && books) {
+    const b = books[q.title];
+    if (b) {
+      const cover = safeUrl(b.cover_url ? b.cover_url.replace('-L.jpg', '-M.jpg') : '');
+      const wiki = safeUrl(b.wikipedia_url);
+      const ol = safeUrl(b.openlibrary_url);
+      popoverHtml = `<div class="popover">
+        ${cover ? `<img src="${esc(cover)}" alt="" loading="lazy">` : ''}
+        <div>
+          <h4>${esc(q.title)}${b.first_publish_year ? ` (${b.first_publish_year})` : ''}</h4>
+          ${b.blurb ? `<p>${esc(b.blurb)}</p>` : (b.description ? `<p>${esc(b.description.slice(0,220))}</p>` : '<p class="empty">No blurb yet.</p>')}
+          ${b.tidbit ? `<p class="tidbit">${esc(b.tidbit)}</p>` : ''}
+          <div class="meta-line">
+            ${wiki ? `<a href="${esc(wiki)}" target="_blank" rel="noopener">Wikipedia</a>` : ''}
+            ${ol ? `<a href="${esc(ol)}" target="_blank" rel="noopener">Open Library</a>` : ''}
+          </div>
+        </div>
+      </div>`;
+    } else {
+      popoverHtml = `<div class="popover"><div>No metadata in <code>books.json</code> for "${esc(q.title)}".</div></div>`;
+    }
+  } else if (q && state.clockPopover === 'author' && authors) {
+    const a = authors[q.author];
+    if (a) {
+      const photo = safeUrl(a.photo_url);
+      const wiki = safeUrl(a.wikipedia_url);
+      const ol = safeUrl(a.openlibrary_url);
+      popoverHtml = `<div class="popover">
+        ${photo ? `<img src="${esc(photo)}" alt="" loading="lazy">` : ''}
+        <div>
+          <h4>${esc(a.name)}${a.years ? ` (${esc(a.years)})` : ''}</h4>
+          ${a.blurb ? `<p>${esc(a.blurb)}</p>` : '<p class="empty">No author blurb yet.</p>'}
+          ${a.tidbit ? `<p class="tidbit">${esc(a.tidbit)}</p>` : ''}
+          <div class="meta-line">
+            <span>${a.quote_count} clock quote${a.quote_count === 1 ? '' : 's'}</span>
+            ${wiki ? `<a href="${esc(wiki)}" target="_blank" rel="noopener">Wikipedia</a>` : ''}
+            ${ol ? `<a href="${esc(ol)}" target="_blank" rel="noopener">Open Library</a>` : ''}
+          </div>
+        </div>
+      </div>`;
+    } else {
+      popoverHtml = `<div class="popover"><div>No metadata in <code>authors.json</code> for "${esc(q.author)}".</div></div>`;
+    }
+  }
+
+  const otdRaw = otd[state.otdDate] || [];
+  const otdItems = otdRaw.filter(e => allowRating(e.rating));
+  const otdDisplay = otdItems.length ? otdItems : (state.rating === 'kids' ? otdRaw.filter(e => e.rating !== 'mature') : []);
+
+  const filtIdeas = ideas.filter(i => allowRating(i.rating));
+  if (state.todayIdeaIdx === null) state.todayIdeaIdx = dayOfYearSeed() % Math.max(1, filtIdeas.length);
+  const idea = filtIdeas.length ? filtIdeas[state.todayIdeaIdx % filtIdeas.length] : null;
+
+  const filtFacts = facts.filter(f => allowRating(f.rating));
+  if (state.todayFactIdx === null) state.todayFactIdx = dayOfYearSeed() % Math.max(1, filtFacts.length);
+  const fact = filtFacts.length ? filtFacts[state.todayFactIdx % filtFacts.length] : null;
+
+  app.innerHTML = `
+    <section class="card">
+      <div class="card-head">
+        <div class="btn-row">
+          <span class="clock-time">${esc(state.clockTime)}</span>
+          <span class="eyebrow">Literary clock · ${pool.length} quote${pool.length===1?'':'s'}</span>
+          ${usedFallback ? '<span class="pill">family fallback</span>' : ''}
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="clk-prev">−1m</button>
+          <button class="btn" id="clk-now">Now</button>
+          <button class="btn" id="clk-next">+1m</button>
+          ${pool.length > 1 ? `<button class="btn" id="clk-alt">Another (${(state.clockIdx % pool.length)+1}/${pool.length})</button>` : ''}
+        </div>
+      </div>
+      <div class="quote-text">${quoteHtml}</div>
+      ${q ? `<div class="meta-line">
+        <button class="meta-link" id="pop-book">${esc(q.title)}</button>
+        <span>by</span>
+        <button class="meta-link" id="pop-author">${esc(q.author)}</button>
+        <span class="pill">${esc(q.rating)}</span>
+        <span style="font-size:12px">(tap title or author for popover)</span>
+      </div>` : ''}
+      ${popoverHtml}
+    </section>
+
+    <div class="grid-2">
+      <section class="card">
+        <div class="card-head">
+          <span class="eyebrow">On This Day · ${esc(state.otdDate)}</span>
+          <input type="date" id="otd-pick" value="2024-${esc(state.otdDate)}" />
+        </div>
+        ${otdDisplay.map(e => `
+          <div class="otd-row">
+            <div><span class="otd-year">${esc(formatYear(e.year))}</span> ${esc(e.event)}</div>
+            <div class="meta-line" style="margin-top:4px">
+              <span class="pill">${esc(e.category)}</span>
+              <span class="pill">${esc(e.rating)}</span>
+              <a href="${esc(e.source_url)}" target="_blank" rel="noopener">Wikipedia ↗</a>
+            </div>
+          </div>
+        `).join('')}
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <span class="eyebrow">Fact of the Day</span>
+          <button class="btn" id="next-fact">Another</button>
+        </div>
+        ${fact ? `
+          <p style="font-size:16px; margin:4px 0 12px">${esc(fact.fact)}</p>
+          <div class="meta-line">
+            <span class="pill">${esc(fact.category)}</span>
+            <span class="pill">${esc(fact.rating)}</span>
+            <a href="${esc(fact.source_url)}" target="_blank" rel="noopener">${esc(fact.source)} ↗</a>
+          </div>
+        ` : '<p class="empty">No matching facts.</p>'}
+      </section>
+    </div>
+
+    ${idea ? `<section class="card">
+      <div class="card-head">
+        <span class="eyebrow">Idea of the Day · ${esc(idea.category)} · ${esc(idea.difficulty)}</span>
+        <button class="btn" id="next-idea">Another</button>
+      </div>
+      <h3 class="idea-title">${esc(idea.name)}</h3>
+      <p style="margin:0 0 8px">${esc(idea.summary)}</p>
+      <ul class="idea-list">${idea.shows_up_in.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
+      <div class="socratic"><strong>Socratic prompt</strong>${esc(idea.socratic_prompt)}</div>
+      ${idea.try_it ? `<p class="try-it"><strong>Try it:</strong> ${esc(idea.try_it)}</p>` : ''}
+      <div class="meta-line">
+        <span class="pill accent">${esc(idea.explainer_type)}</span>
+        <a href="${esc(idea.source_url)}" target="_blank" rel="noopener">${esc(idea.explainer_title)} ↗</a>
+      </div>
+    </section>` : ''}
+  `;
+
+  document.getElementById('clk-prev').onclick = () => { state.clockTime = stepHHMM(state.clockTime, -1); state.clockIdx = 0; state.clockPopover = null; render(); };
+  document.getElementById('clk-next').onclick = () => { state.clockTime = stepHHMM(state.clockTime, 1); state.clockIdx = 0; state.clockPopover = null; render(); };
+  document.getElementById('clk-now').onclick = () => { state.clockTime = nowHHMM(); state.clockIdx = 0; state.clockPopover = null; render(); };
+  const alt = document.getElementById('clk-alt');
+  if (alt) alt.onclick = () => { state.clockIdx++; state.clockPopover = null; render(); };
+  const pb = document.getElementById('pop-book');
+  if (pb) pb.onclick = () => { state.clockPopover = state.clockPopover === 'book' ? null : 'book'; render(); };
+  const pa = document.getElementById('pop-author');
+  if (pa) pa.onclick = () => { state.clockPopover = state.clockPopover === 'author' ? null : 'author'; render(); };
+  document.getElementById('otd-pick').onchange = e => {
+    const parts = e.target.value.split('-');
+    if (parts.length === 3) { state.otdDate = `${parts[1]}-${parts[2]}`; render(); }
+  };
+  document.getElementById('next-fact').onclick = () => { state.todayFactIdx++; render(); };
+  const ni = document.getElementById('next-idea');
+  if (ni) ni.onclick = () => { state.todayIdeaIdx++; render(); };
+}
+
+async function renderPuzzles(app, seq) {
+  const puzzles = await load('puzzles.json');
+  if (seq !== renderSeq) return;
+  const cats = ['all', 'logic', 'math', 'science', 'spatial', 'riddle', 'wordplay', 'fermi'];
+  const diffs = ['all', 'easy', 'medium', 'hard'];
+  const filtered = puzzles.filter(p => {
+    if (!allowRating(p.rating)) return false;
+    if (state.puzzleCat === 'fermi') { if (!(p.tags || []).includes('fermi')) return false; }
+    else if (state.puzzleCat !== 'all' && p.category !== state.puzzleCat) return false;
+    if (state.puzzleDiff !== 'all' && p.difficulty !== state.puzzleDiff) return false;
+    return true;
+  });
+  const p = filtered[state.puzzleIdx % Math.max(1, filtered.length)];
+
+  app.innerHTML = `
+    <div class="filters">
+      ${cats.map(c => `<button data-pcat="${c}" class="${state.puzzleCat===c?'active':''}">${c}</button>`).join('')}
+      <span style="margin-left:8px" class="eyebrow">Difficulty:</span>
+      ${diffs.map(d => `<button data-pdiff="${d}" class="${state.puzzleDiff===d?'active':''}">${d}</button>`).join('')}
+    </div>
+    ${p ? `<section class="card">
+      <div class="card-head">
+        <div class="btn-row">
+          <span class="pill">${esc(p.category)}</span>
+          <span class="pill">${esc(p.difficulty)}</span>
+          <span class="pill">${esc(p.rating)}</span>
+          ${(p.tags||[]).includes('fermi') ? '<span class="pill accent">fermi</span>' : ''}
+          <span class="eyebrow">${(state.puzzleIdx % filtered.length)+1} / ${filtered.length}</span>
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="p-prev">Prev</button>
+          <button class="btn" id="p-rand">Shuffle</button>
+          <button class="btn" id="p-next">Next</button>
+        </div>
+      </div>
+      <div class="quote-text" style="font-size:18px">${esc(p.question)}</div>
+      <div class="btn-row" style="margin-top:14px">
+        ${p.hint ? `<button class="btn" id="p-hint">${state.puzzleShowHint ? 'Hide Hint' : 'Show Socratic Hint'}</button>` : ''}
+        ${p.answer ? `<button class="btn primary" id="p-ans">${state.puzzleShowAnswer ? 'Hide Answer' : 'Reveal Answer'}</button>` : ''}
+        <a class="btn" href="${esc(p.source_url)}" target="_blank" rel="noopener">Source ↗</a>
+      </div>
+      ${state.puzzleShowHint && p.hint ? `<div class="reveal-box hint"><strong>Hint:</strong> ${esc(p.hint)}</div>` : ''}
+      ${state.puzzleShowAnswer && p.answer ? `<div class="reveal-box"><strong>Answer:</strong> ${esc(p.answer)}</div>` : ''}
+      ${p.attribution ? `<div class="meta-line" style="margin-top:12px">Attribution: ${esc(p.attribution)}</div>` : ''}
+    </section>` : '<div class="card empty">No puzzles match those filters.</div>'}
+  `;
+
+  app.querySelectorAll('[data-pcat]').forEach(b => b.onclick = () => { state.puzzleCat = b.dataset.pcat; state.puzzleIdx = 0; state.puzzleShowHint = false; state.puzzleShowAnswer = false; render(); });
+  app.querySelectorAll('[data-pdiff]').forEach(b => b.onclick = () => { state.puzzleDiff = b.dataset.pdiff; state.puzzleIdx = 0; state.puzzleShowHint = false; state.puzzleShowAnswer = false; render(); });
+  if (p) {
+    document.getElementById('p-prev').onclick = () => { state.puzzleIdx = (state.puzzleIdx - 1 + filtered.length) % filtered.length; state.puzzleShowHint = false; state.puzzleShowAnswer = false; render(); };
+    document.getElementById('p-next').onclick = () => { state.puzzleIdx = (state.puzzleIdx + 1) % filtered.length; state.puzzleShowHint = false; state.puzzleShowAnswer = false; render(); };
+    document.getElementById('p-rand').onclick = () => { state.puzzleIdx = Math.floor(Math.random() * filtered.length); state.puzzleShowHint = false; state.puzzleShowAnswer = false; render(); };
+    const hb = document.getElementById('p-hint');
+    if (hb) hb.onclick = () => { state.puzzleShowHint = !state.puzzleShowHint; render(); };
+    const ab = document.getElementById('p-ans');
+    if (ab) ab.onclick = () => { state.puzzleShowAnswer = !state.puzzleShowAnswer; render(); };
+  }
+}
+
+async function renderIdeas(app, seq) {
+  const ideas = await load('ideas.json');
+  if (seq !== renderSeq) return;
+  const cats = ['all', 'math', 'physics', 'computing', 'systems', 'biology', 'economics'];
+  const diffs = ['all', 'easy', 'medium', 'hard'];
+  const filtered = ideas.filter(i =>
+    allowRating(i.rating) &&
+    (state.ideaCat === 'all' || i.category === state.ideaCat) &&
+    (state.ideaDiff === 'all' || i.difficulty === state.ideaDiff)
+  );
+
+  app.innerHTML = `
+    <div class="filters">
+      ${cats.map(c => `<button data-icat="${c}" class="${state.ideaCat===c?'active':''}">${c}</button>`).join('')}
+      <span style="margin-left:8px" class="eyebrow">Difficulty:</span>
+      ${diffs.map(d => `<button data-idiff="${d}" class="${state.ideaDiff===d?'active':''}">${d}</button>`).join('')}
+      <span class="eyebrow" style="margin-left:auto">${filtered.length} ideas</span>
+    </div>
+    ${filtered.length ? `<div class="grid-2">
+      ${filtered.map(i => `
+        <article class="card" style="margin-bottom:0; display:flex; flex-direction:column; justify-content:space-between">
+          <div>
+            <div class="card-head" style="margin-bottom:6px">
+              <div class="btn-row">
+                <span class="pill">${esc(i.category)}</span>
+                <span class="pill">${esc(i.difficulty)}</span>
+              </div>
+              <span class="pill accent">${esc(i.explainer_type)}</span>
+            </div>
+            <h3 class="idea-title">${esc(i.name)}</h3>
+            <p style="margin:0 0 6px; font-size:14px">${esc(i.summary)}</p>
+            <ul class="idea-list">${i.shows_up_in.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
+            <div class="socratic"><strong>Ask</strong>${esc(i.socratic_prompt)}</div>
+            ${i.try_it ? `<p class="try-it"><strong>Try it:</strong> ${esc(i.try_it)}</p>` : ''}
+          </div>
+          <div class="meta-line" style="margin-top:8px">
+            <a href="${esc(safeUrl(i.source_url))}" target="_blank" rel="noopener">${esc(i.explainer_title)} ↗</a>
+          </div>
+        </article>
+      `).join('')}
+    </div>` : '<div class="card empty">No ideas match those filters.</div>'}
+  `;
+  app.querySelectorAll('[data-icat]').forEach(b => b.onclick = () => { state.ideaCat = b.dataset.icat; render(); });
+  app.querySelectorAll('[data-idiff]').forEach(b => b.onclick = () => { state.ideaDiff = b.dataset.idiff; render(); });
+}
+
+async function renderQuotes(app, seq) {
+  const [booksQ, tvQ, comicQ] = await Promise.all([
+    load('book-quotes.json'),
+    load('tv-quotes.json'),
+    load('comic-quotes.json'),
+  ]);
+  if (seq !== renderSeq) return;
+
+  const booksAllowed = booksQ.filter(q => allowRating(q.rating));
+  const tvAllowed = tvQ.filter(q => allowRating(q.rating));
+  const comicAllowed = comicQ.filter(q => allowRating(q.rating));
+
+  let pool = [];
+  if (state.quoteSource === 'book') {
+    pool = booksAllowed.filter(q =>
+      (state.bookAuthorFilter === 'all' || (state.bookAuthorFilter === 'wodehouse' ? q.author === 'P.G. Wodehouse' : q.author !== 'P.G. Wodehouse')) &&
+      (state.bookDiff === 'all' || q.difficulty === state.bookDiff)
+    );
+  } else if (state.quoteSource === 'tv') {
+    pool = tvAllowed;
+  } else {
+    pool = comicAllowed;
+  }
+  const item = pool.length ? pool[state.bookIdx % pool.length] : null;
+
+  app.innerHTML = `
+    <div class="filters">
+      <button data-qsrc="book" class="${state.quoteSource==='book'?'active':''}">Guess the Book (${booksAllowed.length})</button>
+      <button data-qsrc="tv" class="${state.quoteSource==='tv'?'active':''}">TV · Bluey (${tvAllowed.length})</button>
+      <button data-qsrc="comic" class="${state.quoteSource==='comic'?'active':''}">Comic · Calvin &amp; Hobbes (${comicAllowed.length})</button>
+    </div>
+    ${state.quoteSource === 'book' ? `<div class="filters">
+      <button data-bauth="all" class="${state.bookAuthorFilter==='all'?'active':''}">All books</button>
+      <button data-bauth="wodehouse" class="${state.bookAuthorFilter==='wodehouse'?'active':''}">P.G. Wodehouse</button>
+      <button data-bauth="classics" class="${state.bookAuthorFilter==='classics'?'active':''}">Classics</button>
+      <span style="margin-left:8px" class="eyebrow">Difficulty:</span>
+      ${['all','easy','medium','hard'].map(d => `<button data-bdiff="${d}" class="${state.bookDiff===d?'active':''}">${d}</button>`).join('')}
+    </div>` : ''}
+    ${item ? `<section class="card">
+      <div class="card-head">
+        <div class="btn-row">
+          <span class="eyebrow">${(state.bookIdx % pool.length)+1} / ${pool.length}</span>
+          ${item.difficulty ? `<span class="pill">${esc(item.difficulty)}</span>` : ''}
+          <span class="pill">${esc(item.rating)}</span>
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="q-prev">Prev</button>
+          <button class="btn" id="q-rand">Shuffle</button>
+          <button class="btn" id="q-next">Next</button>
+        </div>
+      </div>
+      <div class="quote-text">${esc(item.quote)}</div>
+      ${state.quoteSource === 'book' ? `
+        <div class="btn-row" style="margin-top:12px">
+          <button class="btn primary" id="b-rev">${state.bookRevealed ? 'Hide Book' : 'Reveal Book'}</button>
+        </div>
+        ${state.bookRevealed ? `<div class="reveal-box">
+          <strong>${esc(item.title)}</strong> by ${esc(item.author)}${item.year ? ` (${item.year})` : ''}
+          ${item.source_url ? ` · <a href="${esc(item.source_url)}" target="_blank" rel="noopener">Project Gutenberg ↗</a>` : ''}
+        </div>` : ''}
+      ` : state.quoteSource === 'tv' ? `
+        <div class="meta-line">
+          <strong>${esc(item.speaker)}</strong> · ${esc(item.show)}${item.episode_title ? ` — ${esc(item.episode_title)}` : ''}
+        </div>
+      ` : `
+        <div class="meta-line">
+          <strong>${esc(item.comic)}</strong>${item.speaker ? ` (${esc(item.speaker)})` : ''}${item.date ? ` · ${esc(item.date)}` : ''}
+        </div>
+      `}
+    </section>` : '<div class="card empty">No matching quotes.</div>'}
+  `;
+
+  app.querySelectorAll('[data-qsrc]').forEach(b => b.onclick = () => { state.quoteSource = b.dataset.qsrc; state.bookIdx = 0; state.bookRevealed = false; render(); });
+  app.querySelectorAll('[data-bauth]').forEach(b => b.onclick = () => { state.bookAuthorFilter = b.dataset.bauth; state.bookIdx = 0; state.bookRevealed = false; render(); });
+  app.querySelectorAll('[data-bdiff]').forEach(b => b.onclick = () => { state.bookDiff = b.dataset.bdiff; state.bookIdx = 0; state.bookRevealed = false; render(); });
+  if (item) {
+    document.getElementById('q-prev').onclick = () => { state.bookIdx = (state.bookIdx - 1 + pool.length) % pool.length; state.bookRevealed = false; render(); };
+    document.getElementById('q-next').onclick = () => { state.bookIdx = (state.bookIdx + 1) % pool.length; state.bookRevealed = false; render(); };
+    document.getElementById('q-rand').onclick = () => { state.bookIdx = Math.floor(Math.random() * pool.length); state.bookRevealed = false; render(); };
+    const rev = document.getElementById('b-rev');
+    if (rev) rev.onclick = () => { state.bookRevealed = !state.bookRevealed; render(); };
+  }
+}
+
+async function renderFacts(app, seq) {
+  const [facts, index] = await Promise.all([load('facts.json'), load('index.json')]);
+  if (seq !== renderSeq) return;
+  const cats = ['all', 'space', 'animals', 'ocean', 'body', 'science', 'inventions', 'history', 'words', 'australia', 'ai'];
+  const filtered = facts.filter(f => allowRating(f.rating) && (state.factCat === 'all' || f.category === state.factCat));
+  const f = filtered[state.factIdx % Math.max(1, filtered.length)];
+
+  app.innerHTML = `
+    <div class="filters">
+      ${cats.map(c => `<button data-fcat="${c}" class="${state.factCat===c?'active':''}">${c}</button>`).join('')}
+    </div>
+    ${f ? `<section class="card">
+      <div class="card-head">
+        <div class="btn-row">
+          <span class="pill">${esc(f.category)}</span>
+          <span class="pill">${esc(f.rating)}</span>
+          <span class="eyebrow">${(state.factIdx % filtered.length)+1} / ${filtered.length}</span>
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="f-prev">Prev</button>
+          <button class="btn" id="f-rand">Shuffle</button>
+          <button class="btn" id="f-next">Next</button>
+        </div>
+      </div>
+      <div class="quote-text" style="font-size:18px">${esc(f.fact)}</div>
+      <div class="meta-line"><a href="${esc(f.source_url)}" target="_blank" rel="noopener">${esc(f.source)} ↗</a></div>
+    </section>` : '<div class="card empty">No matching facts.</div>'}
+
+    <section class="card">
+      <div class="card-head">
+        <span class="eyebrow">Built Datasets (from dist/index.json)</span>
+        <a href="${esc(DATA_BASE + 'index.json')}" target="_blank" rel="noopener">index.json ↗</a>
+      </div>
+      <div style="overflow-x:auto">
+      <table class="catalog">
+        <thead><tr><th>Dataset</th><th>Entries</th><th>Shape</th><th>JSON</th></tr></thead>
+        <tbody>
+          ${Object.entries(index.datasets).map(([k, v]) => `
+            <tr>
+              <td><strong>${esc(k)}</strong><br><span style="color:var(--muted);font-size:12px">${esc(v.description)}</span></td>
+              <td>${v.total_entries.toLocaleString()}</td>
+              <td><code>${esc(v.shape)}${v.key ? ` (${esc(v.key)})` : ''}</code></td>
+              <td><a href="${esc(DATA_BASE + v.file)}" target="_blank" rel="noopener">${esc(v.file)}</a></td>
+            </tr>
+          `).join('')}
+          ${Object.entries(index.companions || {}).map(([k, v]) => `
+            <tr>
+              <td><strong>${esc(k)}</strong> <span class="pill">companion</span><br><span style="color:var(--muted);font-size:12px">${esc(v.description)}</span></td>
+              <td>—</td>
+              <td><code>${esc(v.shape)} (${esc(v.key)})</code></td>
+              <td><a href="${esc(DATA_BASE + v.file)}" target="_blank" rel="noopener">${esc(v.file)}</a></td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+      </div>
+    </section>
+  `;
+  app.querySelectorAll('[data-fcat]').forEach(b => b.onclick = () => { state.factCat = b.dataset.fcat; state.factIdx = 0; render(); });
+  if (f) {
+    document.getElementById('f-prev').onclick = () => { state.factIdx = (state.factIdx - 1 + filtered.length) % filtered.length; render(); };
+    document.getElementById('f-next').onclick = () => { state.factIdx = (state.factIdx + 1) % filtered.length; render(); };
+    document.getElementById('f-rand').onclick = () => { state.factIdx = Math.floor(Math.random() * filtered.length); render(); };
+  }
+}
+
+document.querySelectorAll('nav.tabs button').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('nav.tabs button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    state.tab = btn.dataset.tab;
+    render();
+  };
+});
+
+document.querySelectorAll('.seg button').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('.seg button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    state.rating = btn.dataset.rating;
+    state.clockPopover = null;
+    state.puzzleShowHint = false;
+    state.puzzleShowAnswer = false;
+    state.bookRevealed = false;
+    render();
+  };
+});
+
+init();
+</script>
+</body>
+</html>

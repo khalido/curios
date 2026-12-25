@@ -490,6 +490,51 @@
     "lang": "en"
   },
   {
+    "question": "If you counted out loud from 1 to 1,000,000 at one number per second without sleeping, roughly how many days would it take?",
+    "hint": "Divide 1,000,000 seconds by 86,400 seconds in a day — and notice how long 1,000,000,000 would take.",
+    "answer": "About 11.6 days for a million — and nearly 32 years for a billion. One day has 86,400 seconds, so 1,000,000 / 86,400 ≈ 11.6 days (even longer once six-digit numbers take 3 seconds to say).",
+    "category": "math",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "scale"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Billion",
+    "lang": "en"
+  },
+  {
+    "question": "If you stacked one million $1 coins flat on top of each other, roughly how tall would the tower be?",
+    "hint": "Guess the thickness of one $1 coin in millimeters (around 2 to 3 mm) and multiply by 1,000,000.",
+    "answer": "About 2.5 to 3 kilometers tall — over eight Sydney Towers stacked up. An Australian $1 coin is 2.8 mm thick (a US quarter is 1.75 mm), so one million coins reach ~2.8 km.",
+    "category": "math",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "scale"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Australian_one-dollar_coin",
+    "lang": "en"
+  },
+  {
+    "question": "If you walked nonstop at a normal pace around Earth's equator on a giant flat bridge, roughly how many days would it take?",
+    "hint": "Earth's circumference is ~40,000 km; pick a walking speed (~5 km/h) and divide.",
+    "answer": "About 330 days nonstop — or nearly 2 years walking 12 hours a day. At 5 km/h around 40,000 km, walking takes 8,000 hours, which is 8,000 / 24 ≈ 333 full days.",
+    "category": "math",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "earth"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Earth%27s_circumference",
+    "lang": "en"
+  },
+  {
     "question": "In a group of veterans, 70% have lost an eye, 75% have lost an ear, 80% have lost an arm, and 85% have lost a leg. What percentage, at least, must have lost all four?",
     "hint": "Hand out all injuries to 100 people, giving everyone up to 3 first — how many are left for a fourth?",
     "answer": "10%. Adding the four counts gives 70 + 75 + 80 + 85 = 310 injuries across 100 people. Every person can take 3, leaving at least 10 people with a fourth.",
@@ -504,6 +549,126 @@
       "percentages"
     ],
     "attribution": "Lewis Carroll, 'A Tangled Tale' (Knot X: Chelsea Buns (The Chelsea Pensioners))",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many commercial flights take off somewhere on Earth every minute?",
+    "hint": "Guess total daily commercial flights worldwide (around 100,000) and divide by 1,440 minutes in a day.",
+    "answer": "About 70 flights every minute — more than one takeoff per second. Roughly 100,000 commercial flights operate each day worldwide; divide by 1,440 minutes to get ~70/minute.",
+    "category": "math",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "scale"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Commercial_aviation",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many grains of uncooked rice are in a 1-kilogram bag?",
+    "hint": "Think how many grains make a single gram (around 30 to 60), then scale up by 1,000.",
+    "answer": "About 40,000 to 50,000 grains. One typical white rice grain weighs roughly 20–25 milligrams (about 40–50 grains per gram). Multiply by 1,000 grams and you land near 50,000 grains.",
+    "category": "math",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "everyday"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Rice",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many haircuts happen across Australia on an average day?",
+    "hint": "Estimate Australia's population (~27 million) and how many days pass between haircuts for an average person.",
+    "answer": "About 400,000 to 600,000 haircuts a day. With ~27 million people getting a trim roughly every 45–60 days (counting both frequent trims and long-hair gaps), divide 27 million by ~50 days.",
+    "category": "math",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "australia"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Fermi_problem",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many hours does a kid spend in school from kindergarten through Year 12?",
+    "hint": "Multiply hours per school day (~6) by school days per year (~200) and years of schooling (13).",
+    "answer": "About 15,000 hours. Six hours a day × ~200 school days gives ~1,200 hours a year. Across 13 years (K–12), that totals roughly 15,600 hours.",
+    "category": "math",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "everyday"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Education_in_Australia",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many kilograms of food does one person eat over an entire 80-year lifetime?",
+    "hint": "Guess daily food weight (around 1.5–2 kg, excluding plain water), then multiply by 365 days and 80 years.",
+    "answer": "About 40 to 60 metric tons — roughly the weight of ten African elephants. At ~1.7 kg of food a day × 365 days ≈ 620 kg/year, multiplied by 80 years lands right around 50 tons.",
+    "category": "math",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "everyday"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Human_nutrition",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many litres of water does a family of four use at home in a whole year?",
+    "hint": "Guess one person's daily litres (showers, toilets, laundry, dishes — maybe 150–250 L), then multiply by 4 and 365.",
+    "answer": "About 250,000 to 350,000 litres — roughly a backyard swimming pool every two months. At ~200 litres per person per day × 4 people × 365 days, the total hits ~290,000 litres.",
+    "category": "math",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "everyday"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Water_footprint",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many times does your heart beat before you turn 10 years old?",
+    "hint": "Start with about 70–80 beats a minute, then multiply up through hours, days, and 10 years.",
+    "answer": "About 400 million beats. At ~75 beats/min × 60 min × 24 hours, that is ~108,000 beats a day, or ~40 million a year. Over 10 years (kids' hearts beat slightly faster), it lands right around 400 million.",
+    "category": "math",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "body"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Heart_rate",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many words are printed in a typical 300-page paperback novel?",
+    "hint": "Estimate words per line (~10–12) and lines per page (~25–30), then multiply by 300.",
+    "answer": "About 80,000 to 100,000 words. At ~10 words a line × ~30 lines a page, each page holds ~300 words. Across 300 pages, that gives ~90,000 words.",
+    "category": "math",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "books"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Word_count",
     "lang": "en"
   },
   {
@@ -649,6 +814,21 @@
       "adapted"
     ],
     "attribution": "Henry Ernest Dudeney, 'Amusements in Mathematics' (64. The Three Clocks)",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many golf balls could you pack into a standard 40-foot shipping container?",
+    "hint": "Estimate the container's volume (~65 m³), one golf ball's volume (~40 cm³), and remember spheres leave ~30% empty space.",
+    "answer": "About 1 million golf balls. A 40-foot container holds ~67 m³ (67 million cm³). Packed spheres use ~65% of space (~44 million cm³), divided by ~41 cm³ per golf ball gives ~1.1 million balls.",
+    "category": "math",
+    "difficulty": "hard",
+    "tags": [
+      "fermi",
+      "spatial"
+    ],
+    "rating": "family",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Intermodal_container",
     "lang": "en"
   },
   {
@@ -892,6 +1072,22 @@
     "lang": "en"
   },
   {
+    "question": "How many piano tuners would you estimate work in a city of 5 million people like Sydney or Melbourne?",
+    "hint": "Chain four guesses: households per city, share owning a piano, tunings per year, and tunings one tuner does in a year.",
+    "answer": "Roughly 100 to 250 tuners. Say ~2 million households, ~1 in 25 owns a piano (~80,000), tuned ~once a year, and one tuner handles ~2–3 pianos/day × 250 workdays (~600/year): 80,000 / 600 ≈ 130.",
+    "category": "math",
+    "difficulty": "medium",
+    "tags": [
+      "fermi",
+      "classic"
+    ],
+    "rating": "family",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Fermi_problem",
+    "attribution": "Enrico Fermi",
+    "lang": "en"
+  },
+  {
     "question": "How many squares of any size are on a standard 8x8 chessboard?",
     "hint": "Count beyond 1×1 squares—how many spots can the top-left corner of a 2×2 or 3×3 square sit?",
     "answer": "204 squares. Count by size: 64 of 1×1, 49 of 2×2, 36 of 3×3, then 25, 16, 9, 4, and 1. Add the squares from 8^2 down to 1^2 to get 204.",
@@ -938,6 +1134,21 @@
     "lang": "en"
   },
   {
+    "question": "If every person in Australia stood shoulder-to-shoulder in a giant square, roughly how wide would each side of the square be?",
+    "hint": "Guess how many people fit in one square meter (say 2 to 4), divide 27 million by that, then take the square root.",
+    "answer": "About 3 kilometers on each side. Give each of ~27 million people 0.35 m² (~3 per m²), and everyone fits in ~9 million m² — a 3 km × 3 km square, smaller than Sydney's CBD and harbour.",
+    "category": "math",
+    "difficulty": "medium",
+    "tags": [
+      "fermi",
+      "australia"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Demographics_of_Australia",
+    "lang": "en"
+  },
+  {
     "question": "If it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets?",
     "hint": "How long does one machine take to make one widget?",
     "answer": "5 minutes. Five machines make 5 widgets in 5 minutes, so each machine makes 1 widget in 5 minutes. Put 100 machines to work in parallel and they finish 100 widgets in the same 5 minutes.",
@@ -951,6 +1162,21 @@
     "source": "curios-opus-4.8",
     "attribution": "Kahneman CRT",
     "source_url": "https://en.wikipedia.org/wiki/Cognitive_reflection_test",
+    "lang": "en"
+  },
+  {
+    "question": "If you lined up all 8 billion humans head-to-toe, roughly how many times would the line reach from Earth to the Moon?",
+    "hint": "Multiply 8 billion people by an average height (~1.5–1.6 m), then compare to the Moon's distance (~384,000 km).",
+    "answer": "About 30 to 35 times. Eight billion people × ~1.6 m equals ~12.8 billion meters (12.8 million km). Divide by 384,000 km to the Moon and you get ~33 trips.",
+    "category": "math",
+    "difficulty": "medium",
+    "tags": [
+      "fermi",
+      "space"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Lunar_distance",
     "lang": "en"
   },
   {
@@ -968,6 +1194,36 @@
       "relative-motion"
     ],
     "attribution": "Lewis Carroll, 'A Tangled Tale' (Knot VIII: De Omnibus Rebus (The Omnibuses))",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many drops of water fill a standard 50-meter Olympic swimming pool?",
+    "hint": "Pool volume is 50 m × 25 m × 2 m = 2,500 m³ (2.5 million litres), and one millilitre holds about 20 water drops.",
+    "answer": "About 50 billion drops. The pool holds 2.5 million litres (2.5 billion mL). At ~20 drops per mL, multiply 2.5 billion × 20 to get 50 billion drops.",
+    "category": "math",
+    "difficulty": "medium",
+    "tags": [
+      "fermi",
+      "scale"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many tennis balls would it take to cover the surface of a tennis court in a single flat layer?",
+    "hint": "A doubles court is ~24 m × 11 m (~260 m²), and each ball has a diameter of ~6.7 cm (~45 cm² square footprint).",
+    "answer": "About 55,000 to 65,000 tennis balls. A court's ~260 m² equals 2.6 million cm². Dividing by ~45 cm² per ball gives ~58,000 balls in a neat grid (slightly more if packed in hexagons).",
+    "category": "math",
+    "difficulty": "medium",
+    "tags": [
+      "fermi",
+      "spatial"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Tennis_court",
     "lang": "en"
   },
   {
@@ -1461,6 +1717,36 @@
     "lang": "en"
   },
   {
+    "question": "Roughly how many breaths will a person take across an 80-year lifetime?",
+    "hint": "Count your breaths in one minute right now (around 12–16), then multiply by minutes in a day, days in a year, and 80.",
+    "answer": "About 600 million breaths. At ~14 breaths/min × 60 × 24, you take ~20,000 breaths a day, or ~7.3 million a year. Multiply by 80 years to land right around 600 million.",
+    "category": "science",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "body"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Respiratory_rate",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many meters do your fingernails grow in total over an 80-year lifetime?",
+    "hint": "One nail grows about 3 mm per month — scale that up to a year, 80 years, and all 10 fingers.",
+    "answer": "About 3 meters per finger, or ~30 meters across all ten fingers combined. At ~3 mm/month (~3.6 cm/year) × 80 years, one nail grows ~2.9 meters total.",
+    "category": "science",
+    "difficulty": "easy",
+    "tags": [
+      "fermi",
+      "body"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Nail_(anatomy)",
+    "lang": "en"
+  },
+  {
     "question": "Why can you see your breath on a cold day?",
     "hint": "Warm breath holds invisible water gas — what happens when it suddenly meets freezing air?",
     "answer": "It condenses into a tiny cloud. Warm breath leaves your lungs nearly full of invisible water vapor. Cold air chills it fast enough that the extra water turns into tiny liquid droplets you can see; warm air keeps it invisible.",
@@ -1502,6 +1788,21 @@
     "source": "curios-opus-4.7",
     "attribution": "classic",
     "source_url": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how much rubber wears off car tires every single day across Australia?",
+    "hint": "Estimate cars on Australian roads (~15–20 million), km driven per day (~35 km), and grams of tread lost over a 50,000 km tire life.",
+    "answer": "Roughly 50 to 100 metric tons a day. Four tires shed ~4 kg of rubber over ~50,000 km (~0.08 g/km). Across ~18 million cars averaging ~35 km/day (~630 million km), that is ~50 tons/day.",
+    "category": "science",
+    "difficulty": "hard",
+    "tags": [
+      "fermi",
+      "everyday"
+    ],
+    "rating": "family",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Tire",
     "lang": "en"
   },
   {
@@ -1591,6 +1892,81 @@
     "rating": "family",
     "source": "curios-opus-4.7",
     "source_url": "https://en.wikipedia.org/wiki/Flame",
+    "lang": "en"
+  },
+  {
+    "question": "If you turned every person on Earth's body heat into light bulbs, roughly how many 100-watt bulbs would humanity match?",
+    "hint": "A resting human radiates roughly 100 watts of heat — now multiply by 8 billion people.",
+    "answer": "About 8 billion 100-watt bulbs — roughly 800 gigawatts of steady heat. Every person eats ~2,000 kcal/day (~8.4 million joules / 86,400 seconds ≈ 100 watts), so humanity equals ~800 large power plants.",
+    "category": "science",
+    "difficulty": "medium",
+    "tags": [
+      "fermi",
+      "physics"
+    ],
+    "rating": "family",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Basal_metabolic_rate",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how heavy is all the air sitting inside a typical school classroom?",
+    "hint": "Find the room's volume in cubic meters (say 8 m × 8 m × 3 m) and use ~1.2 kg per cubic meter of air.",
+    "answer": "About 230 kilograms — roughly the weight of three adults. An 8 m × 8 m × 3 m room holds ~192 m³ of air, and at ~1.2 kg/m³, that air weighs ~230 kg.",
+    "category": "science",
+    "difficulty": "medium",
+    "tags": [
+      "fermi",
+      "physics"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Density_of_air",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many blades of grass grow on a full-size soccer pitch?",
+    "hint": "Estimate the pitch area (~100 m × 70 m) and how many grass blades fit in a tiny 10 cm × 10 cm patch.",
+    "answer": "Around 500 million to 1 billion blades. A pitch is ~7,000 m² (= 700,000 patches of 10×10 cm). With roughly 1,000 blades per 10×10 cm square, you get ~700 million blades.",
+    "category": "science",
+    "difficulty": "medium",
+    "tags": [
+      "fermi",
+      "nature"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Football_pitch",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many litres of blood does your heart pump in a single day?",
+    "hint": "Each heartbeat pushes ~70 mL (about 1/14 of a litre), and your heart beats ~100,000 times a day.",
+    "answer": "About 7,000 litres a day — enough to fill a small tanker truck every week. Multiply ~0.07 litres per beat × ~100,000 beats/day to get ~7,000 litres circulating through your vessels.",
+    "category": "science",
+    "difficulty": "medium",
+    "tags": [
+      "fermi",
+      "body"
+    ],
+    "rating": "kids",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Cardiac_output",
+    "lang": "en"
+  },
+  {
+    "question": "Roughly how many sheets of paper come from a single full-grown pine tree?",
+    "hint": "Guess the usable wood pulp from one tree (~80–120 kg) and divide by the weight of one A4 sheet (~5 g).",
+    "answer": "About 15,000 to 25,000 sheets — roughly 30 to 50 reams. A mature pine yields ~100 kg of usable wood pulp, and at ~5 grams per A4 sheet (200 sheets/kg), 100 × 200 lands right around 20,000 sheets.",
+    "category": "science",
+    "difficulty": "medium",
+    "tags": [
+      "fermi",
+      "nature"
+    ],
+    "rating": "family",
+    "source": "curios-fermi",
+    "source_url": "https://en.wikipedia.org/wiki/Paper",
     "lang": "en"
   },
   {

@@ -185,28 +185,34 @@ in place of `show`/`season`/`episode_title`.
 ]
 ```
 
-## book-quotes.json — planned
+## book-quotes.json — built
 
-General (non-time-keyed) book quotes — distinct from `clock-quotes.json`. Flat
-array.
+General (non-time-keyed) verbatim public-domain book quotes — distinct from
+`clock-quotes.json`. Flat array, **101 entries** (49 pre-1928 P.G. Wodehouse +
+52 classics across 13 Project Gutenberg books). Optional `difficulty` (`easy` /
+`medium` / `hard`), `year`, `tags`, and `source_url` support "guess the book"
+consumers.
 
 ```json
 [
   {
-    "quote": "…",
-    "author": "…",
-    "title": "…",
-    "tags": ["…"],
-    "rating": "family",
-    "lang": "en",
-    "source": "…"
+    "quote": "Psmith rarely jumped. He entered the cab with something of the stateliness of an old Roman Emperor boarding his chariot.",
+    "author": "P.G. Wodehouse",
+    "title": "Psmith in the City",
+    "year": 1910,
+    "difficulty": "easy",
+    "tags": ["wodehouse", "psmith", "humor"],
+    "rating": "kids",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/6753",
+    "lang": "en"
   }
 ]
 ```
 
 ## puzzles.json — built
 
-Puzzles and riddles. Flat array. **139 entries**, all with verified `source_url` links (public-domain Gutenberg books + sourced classics). Longer puzzles use real `\n` newlines — render them as line breaks. Consumers with tight layouts (like 80 mm thermal receipts) can filter by `question.length <= 320` (137 of 139 fit).
+Puzzles, riddles, and Fermi estimations. Flat array. **164 entries** (51 public-domain Gutenberg puzzles + 88 sourced classics + 25 Fermi estimation questions tagged `"fermi"`), all with verified `source_url` links. Longer puzzles use real `\n` newlines — render them as line breaks. Consumers with tight layouts (like 80 mm thermal receipts) can filter by `question.length <= 320` (162 of 164 fit).
 
 - `category` — one of six canonical buckets: `logic`, `math`, `science`,
   `spatial`, `riddle`, `wordplay`. Filter on this.
@@ -264,9 +270,9 @@ Short interesting facts. Flat array. Every entry carries a canonical `category` 
 
 ## ideas.json — built
 
-Foundational polymath ideas — anchored in `math` (29) plus `physics` (10), `computing` (11), and `systems` (12). Flat array, **62 entries**, all with `summary` ≤ 140 chars (max 121) and HTTP-verified human-made explainer links.
+Foundational polymath ideas — anchored in `math` (32) plus `computing` (14), `systems` (14), `physics` (10), `biology` (10), and `economics` (10). Flat array, **90 entries**, all with `summary` ≤ 140 chars and HTTP-verified human-made explainer links.
 
-- `category` — canonical domain (`math`, `physics`, `computing`, `systems`).
+- `category` — canonical domain (`math`, `physics`, `computing`, `systems`, `biology`, `economics`).
 - `difficulty` — `easy` < `medium` < `hard`, orthogonal to `rating`.
 - `shows_up_in` — non-empty array of concrete cross-domain bridges.
 - `socratic_prompt` — open-ended "how / why / what-if" question for breakfast-table discussion or Socratic chat tutoring.

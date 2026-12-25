@@ -8,36 +8,36 @@ The main consumer is chota, a family home assistant (sibling repo `../chota-bot`
 
 | File | Where it shows | Notes |
 | --- | --- | --- |
-| `puzzles.json` | PUZZLE box on every sheet, one a day | Question + optional Socratic `hint` (`hint` + `answer` on all 139 entries). The box fits about 45 characters a line. |
+| `puzzles.json` | PUZZLE box on every sheet, one a day | 164 entries (incl. 25 Fermi estimations tagged `"fermi"`), all with Socratic `hint` + `answer`. The box fits about 45 characters a line. |
 | `on-this-day.json` | ready for chota | 732 curated milestones across all 366 days (`MM-DD → [entries]`, 2/day, all ≤140 chars). |
 | `tv-quotes.json`, `comic-quotes.json` | QUOTE line on the sheets | Bluey works well. Leave these alone. |
-| `clock-quotes.json` | the clock page and TV board | Unfiltered on purpose: the kids are old enough. |
+| `book-quotes.json` | ready for chota / rd | 101 verbatim public-domain quotes (49 pre-1928 Wodehouse + 52 classics), tagged with `difficulty` for "guess the book". |
+| `clock-quotes.json` | the clock page and TV board | All 4,685 entries now rated (`family: 3,685`, `kids: 991`, `mature: 9`, 0 `unrated`). |
 | `facts.json` | ready for chota | 152 verified one-sentence facts (all ≤140 chars) across all 10 topics (including `ai`). Ready to replace bootprint.space. |
-| `ideas.json` | ready for chota / rd | 62 foundational polymath ideas (`math` 29, `physics` 10, `computing` 11, `systems` 12), each with `summary` (≤121 chars), 3 cross-domain `shows_up_in` bridges, `socratic_prompt`, `try_it`, and verified explainer `source_url`. |
+| `ideas.json` | ready for chota / rd | 90 foundational polymath ideas (`math` 32, `computing` 14, `systems` 14, `physics` 10, `biology` 10, `economics` 10), each with `summary` (≤140 chars), 3 cross-domain `shows_up_in` bridges, `socratic_prompt`, `try_it`, and verified explainer `source_url`. |
 
 The readers are school-age kids and two parents. Short, true, fun.
 
-## where things stand (21 Dec 2026)
+## where things stand (25 Dec 2026)
 
-- `ideas.json`: **62 entries** across `math` (29), `physics` (10), `computing` (11), and `systems` (12). Every entry carries `summary` (≤121 chars, `receipt_limit: 140`), 3 concrete cross-domain `shows_up_in` bridges, an open-ended `socratic_prompt` (62/62 Jev keep), a 2-minute `try_it` experiment, and a **100% HTTP-200 verified** human-made explainer (`ciechanow.ski`, `ncase.me`, `3blue1brown.com`, `mathigon.org`, `betterexplained.com`, `samwho.dev`, `encore.dev`, `redblobgames.com`, `seeing-theory.brown.edu`, `wikipedia.org`). Prompt: `prompts/idea.md`; Jev rubric: `decisions/idea.json` (`keep=58, review=4, drop=0`).
-
+- `web/index.html` + GitHub Pages (`.github/workflows/pages.yml`): zero-build static viewer over all 8 built datasets + `books.json`/`authors.json` popovers. `.github/workflows/verify.yml` runs build verify + determinism on push/PR and `check_urls.py` monthly (ruff stays local).
+- `book-quotes.json`: **101 verbatim public-domain entries** across 13 Gutenberg books (49 pre-1928 P.G. Wodehouse Jeeves/Psmith/Blandings + 52 classics), verified verbatim against Gutenberg plain text and Jev-vetted (`decisions/book.json`).
+- `ideas.json`: **90 entries** across `math` (32), `computing` (14), `systems` (14), `physics` (10), `biology` (10), and `economics` (10). Every entry carries `summary` (≤140 chars), 3 concrete cross-domain `shows_up_in` bridges, an open-ended `socratic_prompt`, a 2-minute `try_it` experiment, and a **100% HTTP-200 verified** human-made explainer (`ciechanow.ski`, `ncase.me`, `3blue1brown.com`, `mathigon.org`, `betterexplained.com`, `samwho.dev`, `encore.dev`, `redblobgames.com`, `seeing-theory.brown.edu`, `wikipedia.org`). Prompt: `prompts/idea.md`; Jev rubric: `decisions/idea.json` (`keep=86, review=4, drop=0`).
 - `on-this-day.json`: **732 entries across 366/366 calendar days (100.0% coverage, including `02-29`)** — 2 per day from Wikipedia's `feed/onthisday` API (`src/fetch_on_this_day.py`), grim-filtered + Jev-selected (`decisions/on-this-day.json`, rebalanced so almost every day pairs two distinct categories), distilled in `ko-voice` (`prompts/on-this-day.md`), and Jev-grounded (`0.98` median). Every entry is ≤134 chars (`receipt_limit: 140`) with a canonical Wikipedia `source_url`. Built deterministically by stdlib-only `src/on_this_day.py`.
-- `puzzles.json`: **139 entries**, all with a non-spoiler Socratic `hint` (`≤114` chars) and `ko-voice` `answer` (`≤299` chars, using `prompts/puzzle-hint.md` + `rd`'s "Small words, real ideas" style, Jev-checked for both non-spoiler hints and solution fidelity), plus HTTP-200 verified `source_url` links (51 mined from Project Gutenberg — Dudeney's *Amusements* & *Canterbury Puzzles*, Carroll's *A Tangled Tale*, *The Book of Riddles* — plus 88 tightened classics). 137 of 139 are ≤320 chars (max 334). `source_url` and `max_length: 600` are enforced in `src/flat.py`.
+- `puzzles.json`: **164 entries** (51 Gutenberg + 88 classics + 25 Fermi estimation questions in `sources/puzzle/fermi.jsonl`), all with a non-spoiler Socratic `hint`, `ko-voice` `answer`, and HTTP-200 verified `source_url` links. 162 of 164 are ≤320 chars.
 - `facts.json`: **152 entries** across all 10 topics (`space`, `animals`, `ocean`, `body`, `science`, `inventions`, `history`, `words`, `australia`, `ai`), all ≤140 chars (max 138), all with HTTP-200 primary/encyclopedic `source_url` links.
-- Jev judging (`src/judge.py` + `decisions/{puzzle,fact}.json`): wired to `ko decide --each --json` (`typesafe/jev-1.16-20261216`). Puzzle triage: `keep=126, review=13, drop=0`. Fact triage: `keep=137, review=15, drop=0`.
-- `clock-quotes.json`: **4,685 entries across 1,440/1,440 minutes (100.0% coverage)** — added `sources/clock/curios-gaps.jsonl` for the last 9 minutes and cleaned upstream CSV author/title artifacts (`0` spelling/initial duplicates).
+- `clock-quotes.json`: **4,685 entries across 1,440/1,440 minutes (100.0% coverage)** — high-bar Jev audience rating pass stored in `sources/clock/ratings.json` (`mature >= 0.85` → only 9 entries, `kids >= 0.85` → 991, `family` → 3,685, `unrated` → 0).
 - `books.json` & `authors.json` (quote-clock popover companions; prompts in `prompts/{book,author}-popover.md`, Jev rubric in `decisions/popover.json`):
   - `dist/authors.json`: **all 1,192 clock authors** (100% of quotes have an author card; 731 KB), `938` Wikipedia URLs, `1,138` Open Library records, **734 `ko-voice` blurbs** (77.6% of quotes), **399 Jev-vetted tidbits** (0 ungrounded).
   - `dist/books.json`: **1,496 entries** (89.6% of quotes; `books_overrides.json` + batched Wikipedia), `218` `ko-voice` blurbs, **56 Jev-vetted tidbits**. Combined: **81.9% of all clock quotes** have a `ko-voice` blurb and **100%** have a book or author card. Registered under `companions` in `dist/index.json`.
-- Link verification (`src/check_urls.py`): checks all `source_url`s in `dist/*.json` out of band.
-- `docs/book-quotes.md`: parked ideation for the future `book` ("guess the book") dataset, including pre-1928 P.G. Wodehouse on Gutenberg.
+- Link verification (`src/check_urls.py`): checks all `source_url`s in `dist/*.json` out of band (and monthly via `.github/workflows/verify.yml`).
+- `docs/book-quotes.md`: v1 shipped (`dist/book-quotes.json`, 101 quotes).
 
 ## what to do next
 
-1. **Wire into `chota-bot` / `rd`:** swap `tools/bootprint.ts` for `dist/facts.json`, add a daily `dist/on-this-day.json` lookup (`onThisDay[mmdd]`), use `dist/ideas.json` for an *Idea of the Day* box + Socratic tutor chat opener, use `puzzles.json`'s new `hint` field (plus `question.length <= 320` on receipts), and load `dist/books.json` + `dist/authors.json` for quote-clock popovers.
-2. **Grow `facts.json` if/when rotation feels thin:** 152 verified entries covers ~7 months of weekday sheets without repeats; keep the bar high ("worth reading", not filler).
-3. **Optional puzzle polish:** 13 puzzles sit in Jev's review band (`uv run python src/judge.py puzzle --report`) — eyeball and trim/drop any you don't love.
-4. **Bonus Jev pass (backlog):** run `ko decide --choice "kids,family,mature"` over the 3,352 `unrated` entries in `dist/clock-quotes.json`.
+1. **Enable GitHub Pages once** in repo Settings → Pages → Source: **GitHub Actions** (so `.github/workflows/pages.yml` publishes `web/index.html` + `dist/*.json`).
+2. **Wire into `chota-bot` / `rd`:** swap `tools/bootprint.ts` for `dist/facts.json`, add a daily `dist/on-this-day.json` lookup (`onThisDay[mmdd]`), use `dist/ideas.json` for an *Idea of the Day* box + Socratic tutor chat opener, use `dist/book-quotes.json` for Friday "guess the book", use `puzzles.json`'s `hint` + `fermi` tag (plus `question.length <= 320` on receipts), and load `dist/books.json` + `dist/authors.json` for quote-clock popovers.
+3. **Grow `facts.json` or `book-quotes.json` only when rotation feels thin** after real family use.
 
 ## rules
 
@@ -52,5 +52,5 @@ The readers are school-age kids and two parents. Short, true, fun.
 - `dist/on-this-day.json` is keyed `"MM-DD"` (all 366 days, 2 entries/day, all ≤134 chars). `year` is a signed integer (negative = BCE, e.g. `06-15` has `-763` → format `year < 0` as `${Math.abs(year)} BCE`, otherwise `${year}`), then `${yearLabel} — ${entry.event}`. Rotate or pick the first `kids`-rated item on kid receipts and show both on the Friday family sheet or kiosk.
 - Filter `puzzles.json` by `question.length <= 320` when printing the 80 mm receipt box (longer puzzles stay in the dataset for screen/Friday-sheet use).
 - Every puzzle now carries a 1-sentence Socratic `hint` right beside `answer`: print `hint` as a small nudge (or offer it on demand in chat) before revealing yesterday's `answer`.
-- `dist/ideas.json` is a flat array of 62 polymath idea cards (`math`, `physics`, `computing`, `systems`). On receipts, print `name`, `summary` (all ≤121 chars), and `socratic_prompt` (optional `try_it` on the Friday family sheet). In Telegram/WhatsApp or `rd`, use `socratic_prompt` to kick off a Socratic back-and-forth and share `source_url` (`explainer_title`, `explainer_type`) when they want to explore further.
+- `dist/ideas.json` is a flat array of 90 polymath idea cards (`math`, `physics`, `computing`, `systems`, `biology`, `economics`). On receipts, print `name`, `summary` (all ≤134 chars), and `socratic_prompt` (optional `try_it` on the Friday family sheet). In Telegram/WhatsApp or `rd`, use `socratic_prompt` to kick off a Socratic back-and-forth and share `source_url` (`explainer_title`, `explainer_type`) when they want to explore further.
 - Quote clock page can load `dist/books.json` + `dist/authors.json` for click/hover popovers (`blurb`, `tidbit`, `wikipedia_url`, `cover_url` / `photo_url`, `years`).
