@@ -1,0 +1,604 @@
+{
+  "the-ambiguous-photograph": {
+    "pick": "7660d5436295",
+    "images": [
+      {
+        "file": "the-ambiguous-photograph-1.png",
+        "in": "question",
+        "alt": "A wet street scene. An open umbrella hides a man's head and shoulders. He has a coat with two buttons over one arm. Beside him, under her own umbrella, is a lady in a long, ruffled dress. A black poodle walks past in front of them, and behind the tree a waiter hurries off with a tray.",
+        "width": 1226,
+        "height": 1500
+      },
+      {
+        "file": "the-ambiguous-photograph-2.png",
+        "in": "question",
+        "alt": "Seven men of the Puzzle Club. Five stand together looking at a small photograph that one of them holds up. Two sit in armchairs.",
+        "width": 1264,
+        "height": 891
+      }
+    ],
+    "words": 1201,
+    "answer_words": 197
+  },
+  "the-mystery-of-ravensdene-park": {
+    "pick": "0f791b81bb32",
+    "images": [
+      {
+        "file": "the-mystery-of-ravensdene-park-1.png",
+        "in": "question",
+        "alt": "Plan of an oval park wall with seven gates. Clockwise from the top they are B, A, BB, C, D, E and CC. A house marked EE stands in the upper right, near gate A. A small lodge marked AA stands in the lower left, near gate E. A dotted line runs from gate D at the bottom up to a star near the middle.",
+        "width": 1264,
+        "height": 930
+      },
+      {
+        "file": "the-mystery-of-ravensdene-park-2.png",
+        "in": "question",
+        "alt": "Men of the Puzzle Club bend over a large plan spread on a table.",
+        "width": 1264,
+        "height": 728
+      },
+      {
+        "file": "the-mystery-of-ravensdene-park-answer-1.png",
+        "in": "answer",
+        "alt": "Two copies of the plan with every route drawn in and none crossing. The walk from C to CC goes right past the star in the first, and round the right of it in the second.",
+        "width": 1264,
+        "height": 472
+      }
+    ],
+    "words": 510,
+    "answer_words": 130
+  },
+  "the-great-grangemoor-mystery": {
+    "pick": "0ac4d9f83c5d",
+    "images": [
+      {
+        "file": "the-great-grangemoor-mystery-1.png",
+        "in": "question",
+        "alt": "Two policemen and a man in a hat and overcoat stand on either side of a tall clock with a cracked face.",
+        "width": 1264,
+        "height": 1373
+      },
+      {
+        "file": "the-great-grangemoor-mystery-2.png",
+        "in": "question",
+        "alt": "The clock face close up, cracked from the centre. The short, thick hour hand points just past twelve. The long minute hand points between eight and nine. The seconds hand points a little past four.",
+        "width": 1023,
+        "height": 1050
+      }
+    ],
+    "words": 634,
+    "answer_words": 269
+  },
+  "the-game-of-kayles": {
+    "pick": "84c4111b427b",
+    "images": [
+      {
+        "file": "the-game-of-kayles-1.png",
+        "in": "question",
+        "alt": "Men in hoods and tunics play in a field. One pin stands alone at the left, then a gap where a pin has fallen, then a row of eleven pins. A man on the right is about to throw a ball.",
+        "width": 1264,
+        "height": 919
+      }
+    ],
+    "words": 351,
+    "answer_words": 240
+  },
+  "the-millers-puzzle": {
+    "pick": "a113147213da",
+    "images": [
+      {
+        "file": "the-millers-puzzle-1.png",
+        "in": "question",
+        "alt": "Nine numbered sacks of flour in a row, in five groups: 7, then 2 and 8, then 1, 9 and 6, then 3 and 4, then 5.",
+        "width": 1264,
+        "height": 295
+      }
+    ],
+    "words": 197,
+    "answer_words": 78
+  },
+  "the-six-sheep-pens": {
+    "pick": "8d2f171f278d",
+    "images": [
+      {
+        "file": "the-six-sheep-pens-1.png",
+        "in": "question",
+        "alt": "Thirteen matches laid as a long box split into six equal pens side by side: three matches along the top, three along the bottom, and seven upright.",
+        "width": 1160,
+        "height": 458
+      },
+      {
+        "file": "the-six-sheep-pens-answer-1.png",
+        "in": "answer",
+        "alt": "Twelve matches: six make a hexagon and six run from its corners to the centre, which makes six equal triangles.",
+        "width": 525,
+        "height": 474
+      }
+    ],
+    "words": 83,
+    "answer_words": 20
+  },
+  "the-twelve-pennies": {
+    "pick": "e3a674821f76",
+    "images": [
+      {
+        "file": "the-twelve-pennies-1.png",
+        "in": "question",
+        "alt": "Twelve coins touching in a ring, numbered 1 to 12 in order round the inside.",
+        "width": 1128,
+        "height": 1134
+      }
+    ],
+    "words": 116,
+    "answer_words": 25
+  },
+  "an-easy-square-puzzle": {
+    "pick": "5ce95b3e2261",
+    "images": [
+      {
+        "file": "an-easy-square-puzzle-1.png",
+        "in": "question",
+        "alt": "Five equal right-angled triangles. Each is half of a rectangle twice as long as it is wide, cut corner to corner.",
+        "width": 1191,
+        "height": 898
+      },
+      {
+        "file": "an-easy-square-puzzle-answer-1.png",
+        "in": "answer",
+        "alt": "The finished square. Four whole triangles lie round the edge with a small tilted square left in the middle, and the two parts of the fifth triangle fill that.",
+        "width": 780,
+        "height": 772
+      }
+    ],
+    "words": 62,
+    "answer_words": 18
+  },
+  "arranging-the-jampots": {
+    "pick": "ce6c7dfb8d50",
+    "images": [
+      {
+        "file": "arranging-the-jampots-1.png",
+        "in": "question",
+        "alt": "A girl stands beside a cupboard of 24 numbered jampots, six to a shelf. Top shelf: 3, 1, 2, 15, 8, 21. Second: 17, 6, 18, 24, 12, 10. Third: 13, 9, 16, 4, 20, 5. Bottom: 19, 7, 23, 14, 22, 11.",
+        "width": 1124,
+        "height": 935
+      }
+    ],
+    "words": 248,
+    "answer_words": 109
+  },
+  "the-dovetailed-block": {
+    "pick": "f6e36ed6338e",
+    "images": [
+      {
+        "file": "the-dovetailed-block-1.png",
+        "in": "question",
+        "alt": "A cube made of two blocks, one on top of the other. On both of the sides you can see, the join has a dovetail in it: a wedge shape, wider at the bottom, that locks the blocks together.",
+        "width": 1088,
+        "height": 880
+      },
+      {
+        "file": "the-dovetailed-block-answer-1.png",
+        "in": "answer",
+        "alt": "The two halves pulled apart. The grooves and tongues run diagonally across the block, not from side to side.",
+        "width": 583,
+        "height": 1040
+      }
+    ],
+    "words": 120,
+    "answer_words": 24
+  },
+  "the-haberdashers-puzzle": {
+    "pick": "9fc862ab36d4",
+    "images": [
+      {
+        "file": "the-haberdashers-puzzle-1.png",
+        "in": "question",
+        "alt": "The Haberdasher sits on a stool and holds up a white triangle of cloth with three equal sides. Four other pilgrims stand round him.",
+        "width": 1264,
+        "height": 1198
+      },
+      {
+        "file": "the-haberdashers-puzzle-answer-1.png",
+        "in": "answer",
+        "alt": "Geometry drawing. A triangle ABC is cut into four numbered pieces, and the same four pieces make a square beside it. Two arcs show how the cuts are found.",
+        "width": 1264,
+        "height": 1037
+      },
+      {
+        "file": "the-haberdashers-puzzle-answer-2.png",
+        "in": "answer",
+        "alt": "The four pieces joined by hinges at their corners: as a chain, closed up into a triangle, and closed the other way into a square.",
+        "width": 1183,
+        "height": 1209
+      }
+    ],
+    "words": 315,
+    "answer_words": 316
+  },
+  "the-underground-maze": {
+    "pick": "ec0b425b138f",
+    "images": [
+      {
+        "file": "the-underground-maze-1.png",
+        "in": "question",
+        "alt": "Plan of a maze with a square marked A in the middle room and a doorway marked B at the top.",
+        "width": 1264,
+        "height": 646
+      },
+      {
+        "file": "the-underground-maze-answer-1.png",
+        "in": "answer",
+        "alt": "The same maze. A dotted line keeps close to the walls all the way from A to the door at B.",
+        "width": 1060,
+        "height": 537
+      }
+    ],
+    "words": 120,
+    "answer_words": 165
+  },
+  "crossing-the-moat": {
+    "pick": "bb63d86d56bb",
+    "images": [
+      {
+        "file": "crossing-the-moat-1.png",
+        "in": "question",
+        "alt": "The king's jester, in cap and bells, stands in a rowing boat beside a castle doorway with a length of rope in his hands. There are no oars.",
+        "width": 1041,
+        "height": 1500
+      }
+    ],
+    "words": 119,
+    "answer_words": 103
+  },
+  "bridging-the-ditch": {
+    "pick": "d3756cc855f1",
+    "images": [
+      {
+        "file": "bridging-the-ditch-1.png",
+        "in": "question",
+        "alt": "Plan of a ditch marked 10 feet wide. It comes in from the left, turns a square corner, then another, and goes off to the right.",
+        "width": 1264,
+        "height": 780
+      },
+      {
+        "file": "bridging-the-ditch-answer-1.png",
+        "in": "answer",
+        "alt": "The corner of the ditch from above. Seven planks are laid over each other across the outer corner, and the eighth runs from them to the inner corner.",
+        "width": 761,
+        "height": 813
+      }
+    ],
+    "words": 377,
+    "answer_words": 63
+  },
+  "the-chalked-numbers": {
+    "pick": "4f4825cb6768",
+    "images": [
+      {
+        "file": "the-chalked-numbers-1.png",
+        "in": "question",
+        "alt": "A Christmas party watches eight boys who stand with their backs to us. Their jackets are numbered 1, 2, 3 and 4 on the left, and 5, 7, 8 and 9 on the right. The boy with the 9 is looking back over his shoulder.",
+        "width": 1264,
+        "height": 1109
+      },
+      {
+        "file": "the-chalked-numbers-answer-1.png",
+        "in": "answer",
+        "alt": "The boys in two new groups: 1, 2, 7 and 8, then 5, 3, 4 and the last boy standing on his head, so his 9 reads as 6.",
+        "width": 1264,
+        "height": 489
+      }
+    ],
+    "words": 146,
+    "answer_words": 137
+  },
+  "the-buried-treasure": {
+    "pick": "c59d58babd01",
+    "images": [
+      {
+        "file": "the-buried-treasure-1.png",
+        "in": "question",
+        "alt": "Two men talk across the bar of a wineshop. Nearby a third man sits with his arms folded and his hat over his eyes, as if asleep.",
+        "width": 1264,
+        "height": 1140
+      },
+      {
+        "file": "the-buried-treasure-answer-1.png",
+        "in": "answer",
+        "alt": "Two diagrams. In the first, a point P inside a square is joined to three corners by lines marked 2, 3 and 4. In the second, P is outside a smaller square.",
+        "width": 1264,
+        "height": 697
+      }
+    ],
+    "words": 657,
+    "answer_words": 196
+  },
+  "the-broken-chessboard": {
+    "pick": "a81f05188b81",
+    "images": [
+      {
+        "file": "the-broken-chessboard-1.png",
+        "in": "question",
+        "alt": "A prince brings a chessboard down on another prince's head and bits of it fly off. Below are the thirteen pieces.",
+        "width": 1264,
+        "height": 1424
+      },
+      {
+        "file": "the-broken-chessboard-2.png",
+        "in": "question",
+        "alt": "The thirteen pieces close up, with light and dark squares. Twelve have five squares each, all different shapes. One is a block of four.",
+        "width": 1264,
+        "height": 461
+      },
+      {
+        "file": "the-broken-chessboard-answer-1.png",
+        "in": "answer",
+        "alt": "The finished eight by eight chessboard, with thick lines round each of the thirteen pieces.",
+        "width": 989,
+        "height": 1005
+      }
+    ],
+    "words": 364,
+    "answer_words": 44
+  },
+  "the-donjon-keep-window": {
+    "pick": "7ee967742c19",
+    "images": [
+      {
+        "file": "the-donjon-keep-window-1.png",
+        "in": "question",
+        "alt": "Sir Hugh points up at a small square window with four panes. His chief builder looks down, hand on chin.",
+        "width": 1264,
+        "height": 1051
+      },
+      {
+        "file": "the-donjon-keep-window-answer-1.png",
+        "in": "answer",
+        "alt": "A diamond-shaped window divided by bars into eight equal triangles.",
+        "width": 1264,
+        "height": 811
+      }
+    ],
+    "words": 168,
+    "answer_words": 106
+  },
+  "the-number-blocks": {
+    "pick": "32849b15b4ac",
+    "images": [
+      {
+        "file": "the-number-blocks-1.png",
+        "in": "question",
+        "alt": "A girl and a boy kneel at a low table with number blocks. Hers show 3485 with a 2 below. His show 6970 with a 1 below.",
+        "width": 1264,
+        "height": 1310
+      }
+    ],
+    "words": 225,
+    "answer_words": 29
+  },
+  "the-bun-puzzle": {
+    "pick": "11897b516520",
+    "images": [
+      {
+        "file": "the-bun-puzzle-1.png",
+        "in": "question",
+        "alt": "Three circles in a row: large, medium and small.",
+        "width": 1155,
+        "height": 466
+      },
+      {
+        "file": "the-bun-puzzle-answer-1.png",
+        "in": "answer",
+        "alt": "The three buns as circles on the sides of a right-angled triangle, and the cuts. The large bun is halved into D and E. The small bun H is left whole. The medium bun is cut into F and half its rim, G.",
+        "width": 1264,
+        "height": 573
+      }
+    ],
+    "words": 118,
+    "answer_words": 134
+  },
+  "the-landowners-fences": {
+    "pick": "59f4d3901141",
+    "images": [
+      {
+        "file": "the-landowners-fences-1.png",
+        "in": "question",
+        "alt": "The landowner and two other men look at a large plan pinned to a tree. It shows a square field with eleven small trees.",
+        "width": 1264,
+        "height": 1086
+      },
+      {
+        "file": "the-landowners-fences-2.png",
+        "in": "question",
+        "alt": "The plan close up. The eleven trees are scattered over the field.",
+        "width": 1264,
+        "height": 1307
+      },
+      {
+        "file": "the-landowners-fences-answer-1.png",
+        "in": "answer",
+        "alt": "The field with four straight lines across it. They make eleven enclosures with one tree in each.",
+        "width": 1048,
+        "height": 1035
+      }
+    ],
+    "words": 111,
+    "answer_words": 7
+  },
+  "the-wizards-cats": {
+    "pick": "766bb2828052",
+    "images": [
+      {
+        "file": "the-wizards-cats-1.png",
+        "in": "question",
+        "alt": "Ten black cats inside a big circle. One is near the middle, and three lines of three cats run out from it to the left, the upper right and the lower right.",
+        "width": 1166,
+        "height": 1161
+      },
+      {
+        "file": "the-wizards-cats-answer-1.png",
+        "in": "answer",
+        "alt": "Three equal overlapping circles drawn inside the big one, so that each of the ten cats has a space to itself.",
+        "width": 1169,
+        "height": 1163
+      }
+    ],
+    "words": 73,
+    "answer_words": 32
+  },
+  "the-christmas-pudding": {
+    "pick": "82b5ededaf17",
+    "images": [
+      {
+        "file": "the-christmas-pudding-1.png",
+        "in": "question",
+        "alt": "A round Christmas pudding on a plate with holly on top. About thirty dark plums are scattered over it.",
+        "width": 1155,
+        "height": 1227
+      },
+      {
+        "file": "the-christmas-pudding-answer-1.png",
+        "in": "answer",
+        "alt": "The pudding as a flat circle. A zigzag line through points A, B, C, D and E runs from top to bottom between the plums, with C at the centre.",
+        "width": 1144,
+        "height": 1145
+      }
+    ],
+    "words": 189,
+    "answer_words": 93
+  },
+  "the-ten-apples": {
+    "pick": "0811f3b36cc0",
+    "images": [
+      {
+        "file": "the-ten-apples-1.png",
+        "in": "question",
+        "alt": "A family round a table set with sixteen plates, four by four. There is an apple on every plate of the top row, and on the first and last plate of the other three rows.",
+        "width": 1264,
+        "height": 901
+      }
+    ],
+    "words": 142,
+    "answer_words": 55
+  },
+  "water-gas-and-electricity": {
+    "pick": "c040cef1d139",
+    "images": [
+      {
+        "file": "water-gas-and-electricity-1.png",
+        "in": "question",
+        "alt": "Three works with tall chimneys in a row, marked W, G and E. Below them three houses, marked A, B and C.",
+        "width": 1194,
+        "height": 670
+      },
+      {
+        "file": "water-gas-and-electricity-answer-1.png",
+        "in": "answer",
+        "alt": "All nine pipes drawn in. One of them, a dotted line from W to C, passes through house A.",
+        "width": 1133,
+        "height": 859
+      }
+    ],
+    "words": 141,
+    "answer_words": 104
+  },
+  "a-bank-holiday-puzzle": {
+    "pick": "6d207fa8f26e",
+    "images": [
+      {
+        "file": "a-bank-holiday-puzzle-1.png",
+        "in": "question",
+        "alt": "A map of 120 square towns, twelve across and ten down, joined by straight roads. A is the top left town and Z the bottom right. North, south, east and west are marked.",
+        "width": 1173,
+        "height": 1011
+      }
+    ],
+    "words": 133,
+    "answer_words": 218
+  },
+  "a-chessboard-fallacy": {
+    "pick": "0af294be745b",
+    "images": [
+      {
+        "file": "a-chessboard-fallacy-1.png",
+        "in": "question",
+        "alt": "Two drawings. First, an eight by eight board cut by a slanting line into A and B, with a small corner C. Second, the pieces moved into a taller, narrower board, with C at the top left.",
+        "width": 1264,
+        "height": 723
+      },
+      {
+        "file": "a-chessboard-fallacy-answer-1.png",
+        "in": "answer",
+        "alt": "The same two drawings made exactly. In the second, the lines of the squares on either side of the cut don't quite meet.",
+        "width": 1225,
+        "height": 734
+      }
+    ],
+    "words": 255,
+    "answer_words": 115
+  },
+  "jack-and-the-beanstalk": {
+    "pick": "b50e295e5da9",
+    "images": [
+      {
+        "file": "jack-and-the-beanstalk-1.png",
+        "in": "question",
+        "alt": "Jack climbs a thick beanstalk. Its stem winds round the pole from upper left to lower right. Big leaves and bean pods hang on both sides.",
+        "width": 941,
+        "height": 1500
+      },
+      {
+        "file": "jack-and-the-beanstalk-answer-1.png",
+        "in": "answer",
+        "alt": "Two poles side by side. On A the stem winds down from upper left to lower right. On B it winds the other way.",
+        "width": 1182,
+        "height": 1188
+      }
+    ],
+    "words": 32,
+    "answer_words": 99
+  },
+  "the-milkmaid-puzzle": {
+    "pick": "b2f219c43d26",
+    "images": [
+      {
+        "file": "the-milkmaid-puzzle-1.png",
+        "in": "question",
+        "alt": "A field with a straight river along the top. A milkmaid on a stool milks a cow in the bottom left corner. The dairy, with its door, is on the right.",
+        "width": 1136,
+        "height": 991
+      },
+      {
+        "file": "the-milkmaid-puzzle-answer-1.png",
+        "in": "answer",
+        "alt": "Diagram. The stool is reflected across the river to a point A. A straight line from A to the door crosses the river at B.",
+        "width": 993,
+        "height": 1113
+      }
+    ],
+    "words": 271,
+    "answer_words": 127
+  },
+  "drawing-a-spiral": {
+    "pick": "1d0c64609cbc",
+    "images": [
+      {
+        "file": "drawing-a-spiral-1.png",
+        "in": "question",
+        "alt": "A neat spiral of seven turns inside a square frame.",
+        "width": 1131,
+        "height": 1113
+      },
+      {
+        "file": "drawing-a-spiral-answer-1.png",
+        "in": "answer",
+        "alt": "The spiral on a square of paper set cornerwise. A dotted fold runs across the middle with two points close together on it, A and B.",
+        "width": 1264,
+        "height": 1265
+      }
+    ],
+    "words": 82,
+    "answer_words": 76
+  }
+}

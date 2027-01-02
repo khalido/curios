@@ -25,6 +25,7 @@ Swap the filename for any built file in the table below.
 | idea | [`dist/ideas.json`](dist/ideas.json) | `[entry, ...]` | 90 foundational math and cross-domain polymath ideas (`math`, `physics`, `computing`, `systems`, `biology`, `economics`), each with cross-domain bridges, a Socratic prompt, a mini experiment, and a curated explainer URL. |
 | story | [`dist/stories.json`](dist/stories.json) | `[entry, ...]` | 169 short stories in full, each with a blurb, an age, content notes and tags. The text is in `dist/story/<slug>.xhtml`, ready to drop into an EPUB. Five are in our own translation from Urdu and Japanese. |
 | poem | [`dist/poems.json`](dist/poems.json) | `[entry, ...]` | 139 poems in full, each with a short note to read after it. |
+| classic-puzzle | [`dist/classic-puzzles.json`](dist/classic-puzzles.json) | `[entry, ...]` | 30 puzzles from Henry Dudeney's books with their original pictures, a hint and the answer. Question and answer are in `dist/classic-puzzle/`, ready to drop into an EPUB. |
 
 Discover everything programmatically from [`dist/index.json`](dist/index.json) — a machine-readable catalog of the built datasets (filename, fetch URL, shape, fields, counts, `schema_version`). Per-dataset build metrics (coverage, per-source breakdowns) live in [`dist/stats.json`](dist/stats.json); the full per-file schema with examples is in [`dist/README.md`](dist/README.md).
 

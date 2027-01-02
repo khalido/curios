@@ -12,6 +12,7 @@ Each dataset has its own pipeline:
   - idea        → dist/ideas.json          (flat, src/flat.py)
   - story       → dist/stories.json        (flat index + dist/story/*.xhtml, src/reading.py)
   - poem        → dist/poems.json          (flat index + dist/poem/*.xhtml, src/reading.py)
+  - classic-puzzle → dist/classic-puzzles.json (flat index + dist/classic-puzzle/, src/classic_puzzles.py)
 
 `dist/stats.json` aggregates coverage and counts for every type.
 
@@ -25,6 +26,7 @@ Usage:
 import json
 import sys
 
+import classic_puzzles
 import clock
 import flat
 import on_this_day
@@ -32,7 +34,7 @@ import reading
 from common import DIST_DIR, write_json
 
 FLAT_TYPES = list(flat.TYPES)  # tv, movie, book, comic, puzzle, fact, idea
-ALL_TYPES = ["clock", "on-this-day", *FLAT_TYPES, *reading.KINDS]
+ALL_TYPES = ["clock", "on-this-day", *FLAT_TYPES, *reading.KINDS, classic_puzzles.KIND]
 
 RAW_BASE = "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/"
 
@@ -70,6 +72,10 @@ CATALOG = {
         "shape": "flat",
         "description": "Public-domain poems with a short note. Plain text in the index, typeset in poem/<slug>.xhtml, styles in reading.css.",
     },
+    "classic-puzzle": {
+        "shape": "flat",
+        "description": "Puzzles from old books, with their pictures, a hint and the answer. Question and answer are separate files in classic-puzzle/, styles in reading.css.",
+    },
 }
 
 
@@ -97,6 +103,8 @@ def build_index(all_stats: dict) -> dict:
         elif t in reading.KINDS:
             cfg = reading.KINDS[t]
             filename, required, text = cfg["output"], cfg["required"], cfg["text"]
+        elif t == classic_puzzles.KIND:
+            filename, required, text = classic_puzzles.OUTPUT, classic_puzzles.REQUIRED, classic_puzzles.TEXT_FIELD
         else:
             cfg = flat.TYPES[t]
             filename, required, text = cfg["output"], cfg["required"], cfg["text"]
@@ -177,6 +185,8 @@ def main() -> None:
                 on_this_day.verify()
             elif t in reading.KINDS:
                 reading.verify(t)
+            elif t == classic_puzzles.KIND:
+                classic_puzzles.verify()
             else:
                 flat.verify(t)
         return
@@ -194,6 +204,8 @@ def main() -> None:
             st = reading.build(t)
             if st is not None:
                 all_stats[t] = st
+        elif t == classic_puzzles.KIND:
+            all_stats[t] = classic_puzzles.build()
         else:
             st = flat.build(t)
             if st is not None:

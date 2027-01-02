@@ -1,4 +1,4 @@
-/* Styles for the story and poem fragments, for whoever builds the book or page.
+/* Styles for the story, poem and classic-puzzle fragments, for whoever builds the book or page.
    Goes to dist/ with them. Class names come from Standard Ebooks' markup. */
 body { margin: 0 5%; line-height: 1.4; }
 p { margin: 0; text-indent: 1.2em; }
@@ -48,7 +48,12 @@ td { vertical-align: top; padding: 0.1em 0.4em; }
 td + td { text-align: right; }
 li { margin: 0.3em 0; }
 
-/* notes on our own translations */
-sup { font-size: 0.7em; line-height: 0; }
+/* pictures in the classic puzzles */
+figure { margin: 1em 0; text-align: center; break-inside: avoid; page-break-inside: avoid; }
+figure img { max-width: 100%; }
+figure + p { text-indent: 0; }
+
+/* notes on our own translations, and fractions */
+sup, sub { font-size: 0.7em; line-height: 0; }
 .notes { margin-top: 2em; border-top: 1px solid; padding-top: 1em; font-size: 0.85em; }
 .notes p { margin: 0 0 0.7em; }

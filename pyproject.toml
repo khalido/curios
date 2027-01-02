@@ -15,4 +15,6 @@ dependencies = [
 scrape = [
     "beautifulsoup4>=4.12",
     "lxml>=5.0",
+    "numpy>=2",
+    "pillow>=11",
 ]

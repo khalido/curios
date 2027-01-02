@@ -18,13 +18,14 @@ from collections import defaultdict
 
 import httpx
 
+import classic_puzzles
 import clock
 import flat
 import on_this_day
 import reading
 from common import DIST_DIR
 
-INDEXES = flat.TYPES | reading.KINDS
+INDEXES = flat.TYPES | reading.KINDS | {classic_puzzles.KIND: {"output": classic_puzzles.OUTPUT}}
 # Asks bots to stay off its site, and answers 429. fetch_texts.py reads its git repos instead.
 SKIP_HOST = "https://standardebooks.org/"
 ALL_TYPES = ["clock", "on-this-day", *INDEXES]

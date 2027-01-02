@@ -117,18 +117,21 @@ def build(kind: str) -> dict | None:
     }
 
 
-def markup_problems(path: Path) -> list[str]:
+def markup_problems(path: Path, pictures: bool = False) -> list[str]:
     """What would stop a fragment dropping into an EPUB chapter unchanged: see
-    "what chota can rely on" in docs/reading.md."""
+    "what chota can rely on" in docs/reading.md. Only `classic_puzzles.py`
+    allows pictures."""
+    tags = TAGS_ALLOWED | ({"figure", "img"} if pictures else set())
+    attributes = {"class", "id", "href", "lang"} | ({"src", "alt"} if pictures else set())
     raw = path.read_text(encoding="utf-8")
     try:
         root = ET.fromstring(raw)  # also fails on &nbsp; and friends
     except ET.ParseError as exc:
         return [f"not XML: {exc}"]
-    out = [f"<{t}>" for t in sorted({e.tag for e in root.iter()} - TAGS_ALLOWED)]
+    out = [f"<{t}>" for t in sorted({e.tag for e in root.iter()} - tags)]
     ids = [e.get("id") for e in root.iter() if e.get("id")]
     links = [e.get("href") for e in root.iter() if e.get("href")]
-    out += [f"attribute {a}" for e in root.iter() for a in e.attrib if a not in ("class", "id", "href", "lang")]
+    out += [f"attribute {a}" for e in root.iter() for a in e.attrib if a not in attributes]
     out += [f"id doesn't start with the slug: {i}" for i in ids if not i.startswith(path.stem + "-")]
     out += [f"id used twice: {i}" for i, n in Counter(ids).items() if n > 1]
     out += [f"link goes nowhere: {h}" for h in links if h.removeprefix("#") not in ids or not h.startswith("#")]

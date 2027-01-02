@@ -34,6 +34,8 @@ The readers are school-age kids and two parents. Short, true, fun.
 - `docs/book-quotes.md`: v1 shipped (`dist/book-quotes.json`, 101 quotes).
 
 - **Stories and poems for the Kindle (2 Jan 2027):** `stories.json` has **169 stories**, each with a blurb, and `poems.json` has **139 poems**, each with a note. One XHTML file per piece. Five stories are in our own translation: three by Manto and one by Chughtai from Urdu, one by Miyazawa from Japanese. Design, sources and how to add more: [`docs/reading.md`](reading.md).
+- **Classic puzzles (2 Jan 2027):** 30 from Dudeney's two books, with pictures, for a puzzle a week in chota's Kindle edition. KO has seen the first 10 and likes them, old-timey manners included; the next 20 are new. More come in batches, and we publish only what we pick: [`docs/classic-puzzles.md`](classic-puzzles.md).
+- **How we choose things** is now written down: look at about ten old sources, pick one, add a blurb or our own modern version: [`docs/curating.md`](curating.md). A survival guide is the next idea for it. Ask KO before downloading the books.
 
 ## what to do next
 
@@ -54,6 +56,8 @@ The readers are school-age kids and two parents. Short, true, fun.
 ## for chota
 
 - **Stories and poems are in `dist/`.** `stories.json` and `poems.json` are the indexes, and `path` points at a clean XHTML fragment that drops into an EPUB chapter. Print `blurb` before a story and `note` after a poem. Use `hook` on a contents page. Filter on `rating`, `age_from` and `content_notes`: four stories and two poems are `mature`, so they vanish if you drop that tier. Styles are in `dist/reading.css`. What you can rely on is in [`docs/reading.md`](reading.md).
+
+- **Classic puzzles:** `classic-puzzles.json` is the index. Each has a question at `path`, an answer at `answer_path` and its pictures in `images`, all under `dist/classic-puzzle/`. Link to `hint`, and print `answer_note` after the answer where there is one. Keep puzzles in a `series` in order of `number`. Fields: [`dist/README.md`](../dist/README.md).
 
 - When `dist/facts.json` exists, chota swaps `tools/bootprint.ts` for a daily pick from it.
 - `dist/on-this-day.json` is keyed `"MM-DD"` (all 366 days, 2 entries/day, all ≤134 chars). `year` is a signed integer (negative = BCE, e.g. `06-15` has `-763` → format `year < 0` as `${Math.abs(year)} BCE`, otherwise `${year}`), then `${yearLabel} — ${entry.event}`. Rotate or pick the first `kids`-rated item on kid receipts and show both on the Friday family sheet or kiosk.

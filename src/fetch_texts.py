@@ -58,15 +58,19 @@ HEADINGS = {"h2", "h3", "h4", "h5", "hgroup"}
 BLOCKS = {"p", "div", "section", "article", "blockquote", "header", "footer", "li", "hgroup", "h2", "h3", "h4", "br"}
 
 
-def fetch(url: str, cache: Path) -> str:
-    """Download once into `cache`, then read from there."""
+def download(url: str, cache: Path) -> Path:
+    """Download once into `cache`, and say where it is."""
     dest = cache / re.sub(r"[^\w.-]+", "_", url.split("://", 1)[1])
     if not dest.exists():
         # httpx, not urllib: macOS's own root list is missing Gutenberg's.
         resp = httpx.get(url, headers={"User-Agent": UA}, timeout=45, follow_redirects=True)
         resp.raise_for_status()
         dest.write_bytes(resp.content)
-    return dest.read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+    return dest
+
+
+def fetch(url: str, cache: Path) -> str:
+    return download(url, cache).read_text(encoding="utf-8-sig").replace("\r\n", "\n")
 
 
 # --- Standard Ebooks ---------------------------------------------------------

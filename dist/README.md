@@ -350,6 +350,68 @@ fragment per piece, at `path` (relative to `dist/`), styled by `reading.css`.
 Fragments parse as XML on their own. They have no title, scripts, pictures or
 outside links. Headings inside a piece start at `h3`.
 
+## classic-puzzles.json — built
+
+Puzzles from old books with their original pictures. An index; the question and the answer are XHTML fragments in [`classic-puzzle/`](classic-puzzle/), styled by [`reading.css`](reading.css).
+
+```json
+{
+  "slug": "the-six-sheep-pens",
+  "title": "The Six Sheep-Pens",
+  "author": "Henry Ernest Dudeney",
+  "died": 1930,
+  "book": "Amusements in Mathematics",
+  "number": 205,
+  "published": 1917,
+  "category": "spatial",
+  "tags": [
+    "matches"
+  ],
+  "needs": [
+    "matches"
+  ],
+  "difficulty": "easy",
+  "rating": "kids",
+  "age_from": 8,
+  "content_notes": [],
+  "hint": "Does a pen have to have four sides?",
+  "checked": "Confirmed: a hexagon with three matches across makes six equal triangles from twelve matches, each match used whole.",
+  "words": 83,
+  "answer_words": 20,
+  "images": [
+    {
+      "file": "classic-puzzle/images/the-six-sheep-pens-1.png",
+      "in": "question",
+      "alt": "Thirteen matches laid as a long box split into six equal pens side by side: three matches along the top, three along the bottom, and seven upright.",
+      "width": 1160,
+      "height": 458
+    },
+    {
+      "file": "classic-puzzle/images/the-six-sheep-pens-answer-1.png",
+      "in": "answer",
+      "alt": "Twelve matches: six make a hexagon and six run from its corners to the centre, which makes six equal triangles.",
+      "width": 525,
+      "height": 474
+    }
+  ],
+  "lang": "en",
+  "source": "gutenberg",
+  "source_url": "https://www.gutenberg.org/ebooks/16713",
+  "free_in": "US",
+  "path": "classic-puzzle/the-six-sheep-pens.xhtml",
+  "answer_path": "classic-puzzle/the-six-sheep-pens-answer.xhtml"
+}
+```
+
+- `path` and `answer_path`: the fragments, relative to `dist/`. Inside them, a picture's `src` is relative to the fragment: `images/<file>`.
+- `images`: every picture, in order. `in` is `question` or `answer`. `alt` is the description, also in the fragment.
+- `needs`: what to have to hand: `paper`, `coins`, `counters`, `matches`, `scissors`, `compasses`. Empty means nothing.
+- `hint`: one line, at most 125 characters, never the answer.
+- `checked`: how the answer was confirmed, or that it can't be. For us, not for print.
+- `answer_note`: only on some. A line to print after the answer.
+- `series`: only on some, such as `The Puzzle Club`.
+- `category` and `difficulty` use the same words as `puzzles.json`. `number` is the puzzle's number in `book`.
+
 ## books.json — built
 
 Not a quote dataset — Open Library + Wikipedia **metadata** enriching the books

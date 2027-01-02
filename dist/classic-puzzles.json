@@ -1,0 +1,1403 @@
+[
+  {
+    "slug": "a-bank-holiday-puzzle",
+    "title": "A Bank Holiday Puzzle",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 253,
+    "published": 1917,
+    "category": "math",
+    "tags": [
+      "counting",
+      "map"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 11,
+    "content_notes": [],
+    "hint": "How many ways can you reach each town next to A? And the town they both lead to?",
+    "checked": "Confirmed by counting the routes to all 120 towns: only the twelfth town in the fifth row has 1,365.",
+    "words": 133,
+    "answer_words": 218,
+    "images": [
+      {
+        "file": "classic-puzzle/images/a-bank-holiday-puzzle-1.png",
+        "in": "question",
+        "alt": "A map of 120 square towns, twelve across and ten down, joined by straight roads. A is the top left town and Z the bottom right. North, south, east and west are marked.",
+        "width": 1173,
+        "height": 1011
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/a-bank-holiday-puzzle.xhtml",
+    "answer_path": "classic-puzzle/a-bank-holiday-puzzle-answer.xhtml"
+  },
+  {
+    "slug": "a-chessboard-fallacy",
+    "title": "A Chessboard Fallacy",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 413,
+    "published": 1917,
+    "category": "math",
+    "tags": [
+      "paradox",
+      "cutting"
+    ],
+    "needs": [
+      "paper",
+      "scissors"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 11,
+    "content_notes": [],
+    "hint": "The cut drops 8 squares while it crosses 7. How far has it dropped after crossing just one?",
+    "checked": "Confirmed: piece C is 1 1/7 squares tall, so the new shape is 7 by 9 1/7, which is still 64.",
+    "words": 255,
+    "answer_words": 115,
+    "images": [
+      {
+        "file": "classic-puzzle/images/a-chessboard-fallacy-1.png",
+        "in": "question",
+        "alt": "Two drawings. First, an eight by eight board cut by a slanting line into A and B, with a small corner C. Second, the pieces moved into a taller, narrower board, with C at the top left.",
+        "width": 1264,
+        "height": 723
+      },
+      {
+        "file": "classic-puzzle/images/a-chessboard-fallacy-answer-1.png",
+        "in": "answer",
+        "alt": "The same two drawings made exactly. In the second, the lines of the squares on either side of the cut don't quite meet.",
+        "width": 1225,
+        "height": 734
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/a-chessboard-fallacy.xhtml",
+    "answer_path": "classic-puzzle/a-chessboard-fallacy-answer.xhtml"
+  },
+  {
+    "slug": "an-easy-square-puzzle",
+    "title": "An Easy Square Puzzle",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 147,
+    "published": 1917,
+    "category": "spatial",
+    "tags": [
+      "cutting"
+    ],
+    "needs": [
+      "paper",
+      "scissors"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "Measure the longest side of one piece. Could that be the side of the square?",
+    "checked": "Confirmed: pieces 1 by 2 have an area of 1 each, so the square has area 5, and its side is the piece's long edge. Halving the long upright side of the fifth piece fills the small square in the middle.",
+    "words": 62,
+    "answer_words": 18,
+    "images": [
+      {
+        "file": "classic-puzzle/images/an-easy-square-puzzle-1.png",
+        "in": "question",
+        "alt": "Five equal right-angled triangles. Each is half of a rectangle twice as long as it is wide, cut corner to corner.",
+        "width": 1191,
+        "height": 898
+      },
+      {
+        "file": "classic-puzzle/images/an-easy-square-puzzle-answer-1.png",
+        "in": "answer",
+        "alt": "The finished square. Four whole triangles lie round the edge with a small tilted square left in the middle, and the two parts of the fifth triangle fill that.",
+        "width": 780,
+        "height": 772
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/an-easy-square-puzzle.xhtml",
+    "answer_path": "classic-puzzle/an-easy-square-puzzle-answer.xhtml"
+  },
+  {
+    "slug": "arranging-the-jampots",
+    "title": "Arranging the Jampots",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 238,
+    "published": 1917,
+    "category": "logic",
+    "tags": [
+      "sorting",
+      "moving counters"
+    ],
+    "needs": [
+      "paper",
+      "counters"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "Follow a loop: pot 3 is in 1's place, so what is in 3's place? What does finishing each loop save you?",
+    "checked": "Confirmed: the pots form seven loops, counting 13 and 19, which are already home, so 24 - 7 = 17 is the fewest. Dudeney's list of swaps does put them in order.",
+    "words": 248,
+    "answer_words": 109,
+    "images": [
+      {
+        "file": "classic-puzzle/images/arranging-the-jampots-1.png",
+        "in": "question",
+        "alt": "A girl stands beside a cupboard of 24 numbered jampots, six to a shelf. Top shelf: 3, 1, 2, 15, 8, 21. Second: 17, 6, 18, 24, 12, 10. Third: 13, 9, 16, 4, 20, 5. Bottom: 19, 7, 23, 14, 22, 11.",
+        "width": 1124,
+        "height": 935
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/arranging-the-jampots.xhtml",
+    "answer_path": "classic-puzzle/arranging-the-jampots-answer.xhtml"
+  },
+  {
+    "slug": "bridging-the-ditch",
+    "title": "Bridging the Ditch",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "series": "The King’s Jester",
+    "book": "The Canterbury Puzzles",
+    "number": 54,
+    "published": 1919,
+    "category": "spatial",
+    "tags": [
+      "building"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "hard",
+    "rating": "kids",
+    "age_from": 11,
+    "content_notes": [],
+    "hint": "Cross where the ditch turns a corner. A plank can rest on other planks.",
+    "checked": "Confirmed with numbers: planks laid across the outer corner can carry a crossbeam to within about 8 ft 8 in of the inner corner, so a 9 ft plank reaches it.",
+    "words": 377,
+    "answer_words": 63,
+    "images": [
+      {
+        "file": "classic-puzzle/images/bridging-the-ditch-1.png",
+        "in": "question",
+        "alt": "Plan of a ditch marked 10 feet wide. It comes in from the left, turns a square corner, then another, and goes off to the right.",
+        "width": 1264,
+        "height": 780
+      },
+      {
+        "file": "classic-puzzle/images/bridging-the-ditch-answer-1.png",
+        "in": "answer",
+        "alt": "The corner of the ditch from above. Seven planks are laid over each other across the outer corner, and the eighth runs from them to the inner corner.",
+        "width": 761,
+        "height": 813
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/bridging-the-ditch.xhtml",
+    "answer_path": "classic-puzzle/bridging-the-ditch-answer.xhtml"
+  },
+  {
+    "slug": "crossing-the-moat",
+    "title": "Crossing the Moat",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "series": "The King’s Jester",
+    "book": "The Canterbury Puzzles",
+    "number": 52,
+    "published": 1919,
+    "category": "science",
+    "tags": [
+      "trick",
+      "boats"
+    ],
+    "needs": [],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "Look at what he is still holding. What could he do with it, standing in the boat?",
+    "checked": "Not tried by us. The idea is sound: water holds back a sudden jerk and a slow drift differently, so jerks from inside can move a boat. Dudeney cites Rouse Ball for it.",
+    "words": 119,
+    "answer_words": 103,
+    "images": [
+      {
+        "file": "classic-puzzle/images/crossing-the-moat-1.png",
+        "in": "question",
+        "alt": "The king's jester, in cap and bells, stands in a rowing boat beside a castle doorway with a length of rope in his hands. There are no oars.",
+        "width": 1041,
+        "height": 1500
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/crossing-the-moat.xhtml",
+    "answer_path": "classic-puzzle/crossing-the-moat-answer.xhtml"
+  },
+  {
+    "slug": "drawing-a-spiral",
+    "title": "Drawing a Spiral",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 183,
+    "published": 1917,
+    "category": "spatial",
+    "tags": [
+      "drawing",
+      "illusion"
+    ],
+    "needs": [
+      "paper",
+      "compasses"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "Compasses need a centre. Does there have to be only one?",
+    "checked": "Confirmed by reasoning: half circles drawn on one line, with their centres at A and B in turn, each start where the last one ended.",
+    "words": 82,
+    "answer_words": 76,
+    "images": [
+      {
+        "file": "classic-puzzle/images/drawing-a-spiral-1.png",
+        "in": "question",
+        "alt": "A neat spiral of seven turns inside a square frame.",
+        "width": 1131,
+        "height": 1113
+      },
+      {
+        "file": "classic-puzzle/images/drawing-a-spiral-answer-1.png",
+        "in": "answer",
+        "alt": "The spiral on a square of paper set cornerwise. A dotted fold runs across the middle with two points close together on it, A and B.",
+        "width": 1264,
+        "height": 1265
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/drawing-a-spiral.xhtml",
+    "answer_path": "classic-puzzle/drawing-a-spiral-answer.xhtml"
+  },
+  {
+    "slug": "jack-and-the-beanstalk",
+    "title": "Jack and the Beanstalk",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 425,
+    "published": 1917,
+    "category": "science",
+    "tags": [
+      "nature",
+      "observation"
+    ],
+    "needs": [],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "Follow the stem round with your finger. Bean plants are fussy about which way they climb.",
+    "checked": "Confirmed: runner beans always twine the way drawn at B, anticlockwise seen from above. Hops go the other way.",
+    "answer_note": "In plain words: seen from above, a runner bean climbs anticlockwise, and a hop climbs clockwise.",
+    "words": 32,
+    "answer_words": 99,
+    "images": [
+      {
+        "file": "classic-puzzle/images/jack-and-the-beanstalk-1.png",
+        "in": "question",
+        "alt": "Jack climbs a thick beanstalk. Its stem winds round the pole from upper left to lower right. Big leaves and bean pods hang on both sides.",
+        "width": 941,
+        "height": 1500
+      },
+      {
+        "file": "classic-puzzle/images/jack-and-the-beanstalk-answer-1.png",
+        "in": "answer",
+        "alt": "Two poles side by side. On A the stem winds down from upper left to lower right. On B it winds the other way.",
+        "width": 1182,
+        "height": 1188
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/jack-and-the-beanstalk.xhtml",
+    "answer_path": "classic-puzzle/jack-and-the-beanstalk-answer.xhtml"
+  },
+  {
+    "slug": "the-ambiguous-photograph",
+    "title": "The Ambiguous Photograph",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "series": "The Puzzle Club",
+    "book": "The Canterbury Puzzles",
+    "number": 62,
+    "published": 1919,
+    "category": "logic",
+    "tags": [
+      "mystery",
+      "observation"
+    ],
+    "needs": [],
+    "difficulty": "medium",
+    "rating": "family",
+    "age_from": 10,
+    "content_notes": [
+      "a jealous wife has her husband followed"
+    ],
+    "hint": "His legs and the dog won't help. What is he carrying, and how does it fasten?",
+    "checked": "Not provable. It rests on the custom that women's coats button on the left and men's on the right, and the coat in the picture hangs over an arm, so which side is which has to be taken from Dudeney.",
+    "answer_note": "The custom still holds in most shops: women's coats and shirts button on the left, men's on the right.",
+    "words": 1201,
+    "answer_words": 197,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-ambiguous-photograph-1.png",
+        "in": "question",
+        "alt": "A wet street scene. An open umbrella hides a man's head and shoulders. He has a coat with two buttons over one arm. Beside him, under her own umbrella, is a lady in a long, ruffled dress. A black poodle walks past in front of them, and behind the tree a waiter hurries off with a tray.",
+        "width": 1226,
+        "height": 1500
+      },
+      {
+        "file": "classic-puzzle/images/the-ambiguous-photograph-2.png",
+        "in": "question",
+        "alt": "Seven men of the Puzzle Club. Five stand together looking at a small photograph that one of them holds up. Two sit in armchairs.",
+        "width": 1264,
+        "height": 891
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/the-ambiguous-photograph.xhtml",
+    "answer_path": "classic-puzzle/the-ambiguous-photograph-answer.xhtml"
+  },
+  {
+    "slug": "the-broken-chessboard",
+    "title": "The Broken Chessboard",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "The Canterbury Puzzles",
+    "number": 74,
+    "published": 1919,
+    "category": "spatial",
+    "tags": [
+      "cutting",
+      "history",
+      "pentominoes"
+    ],
+    "needs": [
+      "paper",
+      "scissors"
+    ],
+    "difficulty": "hard",
+    "rating": "family",
+    "age_from": 12,
+    "content_notes": [
+      "two princes come to blows"
+    ],
+    "hint": "Copy the light and dark squares too. In Dudeney's answer the strip of five lies along an edge.",
+    "checked": "Confirmed from the two drawings: the 13 pieces in his answer are exactly the 13 in the question, with the same light and dark squares, turned but never flipped.",
+    "answer_note": "\"A. in M.\" is Dudeney's other book, Amusements in Mathematics.",
+    "words": 364,
+    "answer_words": 44,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-broken-chessboard-1.png",
+        "in": "question",
+        "alt": "A prince brings a chessboard down on another prince's head and bits of it fly off. Below are the thirteen pieces.",
+        "width": 1264,
+        "height": 1424
+      },
+      {
+        "file": "classic-puzzle/images/the-broken-chessboard-2.png",
+        "in": "question",
+        "alt": "The thirteen pieces close up, with light and dark squares. Twelve have five squares each, all different shapes. One is a block of four.",
+        "width": 1264,
+        "height": 461
+      },
+      {
+        "file": "classic-puzzle/images/the-broken-chessboard-answer-1.png",
+        "in": "answer",
+        "alt": "The finished eight by eight chessboard, with thick lines round each of the thirteen pieces.",
+        "width": 989,
+        "height": 1005
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/the-broken-chessboard.xhtml",
+    "answer_path": "classic-puzzle/the-broken-chessboard-answer.xhtml"
+  },
+  {
+    "slug": "the-bun-puzzle",
+    "title": "The Bun Puzzle",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 148,
+    "published": 1917,
+    "category": "spatial",
+    "tags": [
+      "cutting",
+      "geometry"
+    ],
+    "needs": [
+      "paper",
+      "scissors"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 10,
+    "content_notes": [],
+    "hint": "Call the widths 5, 4 and 3. What kind of triangle has sides like that? So how big is the big bun?",
+    "checked": "Confirmed: if the three widths make a right-angled triangle, the two smaller buns together equal the big one, and all four shares come out the same. The printed circles are about 3% out.",
+    "answer_note": "The circles are printed a little out of scale, so measuring them won't quite work. Widths of 5, 4 and 3 would be exact.",
+    "words": 118,
+    "answer_words": 134,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-bun-puzzle-1.png",
+        "in": "question",
+        "alt": "Three circles in a row: large, medium and small.",
+        "width": 1155,
+        "height": 466
+      },
+      {
+        "file": "classic-puzzle/images/the-bun-puzzle-answer-1.png",
+        "in": "answer",
+        "alt": "The three buns as circles on the sides of a right-angled triangle, and the cuts. The large bun is halved into D and E. The small bun H is left whole. The medium bun is cut into F and half its rim, G.",
+        "width": 1264,
+        "height": 573
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/the-bun-puzzle.xhtml",
+    "answer_path": "classic-puzzle/the-bun-puzzle-answer.xhtml"
+  },
+  {
+    "slug": "the-buried-treasure",
+    "title": "The Buried Treasure",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "series": "The Puzzle Club",
+    "book": "The Canterbury Puzzles",
+    "number": 66,
+    "published": 1919,
+    "category": "math",
+    "tags": [
+      "mystery",
+      "geometry"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "hard",
+    "rating": "family",
+    "age_from": 14,
+    "content_notes": [],
+    "hint": "Call the side x. Draw lines from the treasure straight to two sides, then use Pythagoras three times.",
+    "checked": "Confirmed: a square of 179.37254 acres puts the treasure exactly 2, 3 and 4 furlongs from three corners, and inside the field. The other root puts it outside.",
+    "words": 657,
+    "answer_words": 196,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-buried-treasure-1.png",
+        "in": "question",
+        "alt": "Two men talk across the bar of a wineshop. Nearby a third man sits with his arms folded and his hat over his eyes, as if asleep.",
+        "width": 1264,
+        "height": 1140
+      },
+      {
+        "file": "classic-puzzle/images/the-buried-treasure-answer-1.png",
+        "in": "answer",
+        "alt": "Two diagrams. In the first, a point P inside a square is joined to three corners by lines marked 2, 3 and 4. In the second, P is outside a smaller square.",
+        "width": 1264,
+        "height": 697
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/the-buried-treasure.xhtml",
+    "answer_path": "classic-puzzle/the-buried-treasure-answer.xhtml"
+  },
+  {
+    "slug": "the-chalked-numbers",
+    "title": "The Chalked Numbers",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "series": "The Squire’s Christmas Party",
+    "book": "The Canterbury Puzzles",
+    "number": 58,
+    "published": 1919,
+    "category": "math",
+    "tags": [
+      "trick",
+      "numbers"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "easy",
+    "rating": "kids",
+    "age_from": 8,
+    "content_notes": [],
+    "hint": "Add up all eight numbers. Can the total be halved? Now look again at the boy on the right.",
+    "checked": "Confirmed: the eight numbers add up to 39, which is odd. With the 9 turned into a 6 they make 36, and there are exactly the four ways he lists.",
+    "words": 146,
+    "answer_words": 137,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-chalked-numbers-1.png",
+        "in": "question",
+        "alt": "A Christmas party watches eight boys who stand with their backs to us. Their jackets are numbered 1, 2, 3 and 4 on the left, and 5, 7, 8 and 9 on the right. The boy with the 9 is looking back over his shoulder.",
+        "width": 1264,
+        "height": 1109
+      },
+      {
+        "file": "classic-puzzle/images/the-chalked-numbers-answer-1.png",
+        "in": "answer",
+        "alt": "The boys in two new groups: 1, 2, 7 and 8, then 5, 3, 4 and the last boy standing on his head, so his 9 reads as 6.",
+        "width": 1264,
+        "height": 489
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/the-chalked-numbers.xhtml",
+    "answer_path": "classic-puzzle/the-chalked-numbers-answer.xhtml"
+  },
+  {
+    "slug": "the-christmas-pudding",
+    "title": "The Christmas Pudding",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 168,
+    "published": 1917,
+    "category": "spatial",
+    "tags": [
+      "cutting",
+      "christmas"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "Whatever the cut does on one side of the centre, it must do upside down on the other.",
+    "checked": "Confirmed by reasoning: a cut that looks the same after half a turn always makes two equal halves, and his line misses every plum.",
+    "words": 189,
+    "answer_words": 93,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-christmas-pudding-1.png",
+        "in": "question",
+        "alt": "A round Christmas pudding on a plate with holly on top. About thirty dark plums are scattered over it.",
+        "width": 1155,
+        "height": 1227
+      },
+      {
+        "file": "classic-puzzle/images/the-christmas-pudding-answer-1.png",
+        "in": "answer",
+        "alt": "The pudding as a flat circle. A zigzag line through points A, B, C, D and E runs from top to bottom between the plums, with C at the centre.",
+        "width": 1144,
+        "height": 1145
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/the-christmas-pudding.xhtml",
+    "answer_path": "classic-puzzle/the-christmas-pudding-answer.xhtml"
+  },
+  {
+    "slug": "the-donjon-keep-window",
+    "title": "The Donjon Keep Window",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "series": "Solvamhall Castle",
+    "book": "The Canterbury Puzzles",
+    "number": 36,
+    "published": 1919,
+    "category": "spatial",
+    "tags": [
+      "trick",
+      "shapes"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "Listen to exactly what Sir Hugh asks for. What does he not say?",
+    "checked": "Confirmed: two triangles with sides of one foot make a diamond with sides of one foot, and each splits into four triangles with sides of six inches, which makes eight.",
+    "words": 168,
+    "answer_words": 106,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-donjon-keep-window-1.png",
+        "in": "question",
+        "alt": "Sir Hugh points up at a small square window with four panes. His chief builder looks down, hand on chin.",
+        "width": 1264,
+        "height": 1051
+      },
+      {
+        "file": "classic-puzzle/images/the-donjon-keep-window-answer-1.png",
+        "in": "answer",
+        "alt": "A diamond-shaped window divided by bars into eight equal triangles.",
+        "width": 1264,
+        "height": 811
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/the-donjon-keep-window.xhtml",
+    "answer_path": "classic-puzzle/the-donjon-keep-window-answer.xhtml"
+  },
+  {
+    "slug": "the-dovetailed-block",
+    "title": "The Dovetailed Block",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 424,
+    "published": 1917,
+    "category": "spatial",
+    "tags": [
+      "3d",
+      "woodwork"
+    ],
+    "needs": [],
+    "difficulty": "medium",
+    "rating": "family",
+    "age_from": 10,
+    "content_notes": [],
+    "hint": "It can't slide straight out through the front or the side. Which directions are left?",
+    "checked": "Confirmed by reasoning: grooves cut along the diagonal come out as the same dovetail on all four sides, and the halves slide apart corner to corner.",
+    "words": 120,
+    "answer_words": 24,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-dovetailed-block-1.png",
+        "in": "question",
+        "alt": "A cube made of two blocks, one on top of the other. On both of the sides you can see, the join has a dovetail in it: a wedge shape, wider at the bottom, that locks the blocks together.",
+        "width": 1088,
+        "height": 880
+      },
+      {
+        "file": "classic-puzzle/images/the-dovetailed-block-answer-1.png",
+        "in": "answer",
+        "alt": "The two halves pulled apart. The grooves and tongues run diagonally across the block, not from side to side.",
+        "width": 583,
+        "height": 1040
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/the-dovetailed-block.xhtml",
+    "answer_path": "classic-puzzle/the-dovetailed-block-answer.xhtml"
+  },
+  {
+    "slug": "the-game-of-kayles",
+    "title": "The Game of Kayles",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "The Canterbury Puzzles",
+    "number": 73,
+    "published": 1919,
+    "category": "logic",
+    "tags": [
+      "game",
+      "two players"
+    ],
+    "needs": [
+      "coins"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "If you can leave two rows the same length, what can you do every time the other player moves?",
+    "checked": "Confirmed by solving the whole game: taking the sixth or the tenth pin are the only two winning first moves. One sentence of his is not quite complete, see answer_note.",
+    "answer_note": "One reply slips past Dudeney's last step. If you have left rows of 2 and 7 and the other player turns them into 2, 2 and 4, take the middle two from the 4. That leaves matching pairs again.",
+    "words": 351,
+    "answer_words": 240,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-game-of-kayles-1.png",
+        "in": "question",
+        "alt": "Men in hoods and tunics play in a field. One pin stands alone at the left, then a gap where a pin has fallen, then a row of eleven pins. A man on the right is about to throw a ball.",
+        "width": 1264,
+        "height": 919
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/the-game-of-kayles.xhtml",
+    "answer_path": "classic-puzzle/the-game-of-kayles-answer.xhtml"
+  },
+  {
+    "slug": "the-great-grangemoor-mystery",
+    "title": "The Great Grangemoor Mystery",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "The Canterbury Puzzles",
+    "number": 112,
+    "published": 1919,
+    "category": "math",
+    "tags": [
+      "mystery",
+      "clock"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "hard",
+    "rating": "family",
+    "age_from": 12,
+    "content_notes": [
+      "a man is shot dead",
+      "the murderer is executed"
+    ],
+    "hint": "The hour hand is 20 divisions ahead of the minute hand. The seconds hand is nearly 22 behind it. When does that happen?",
+    "checked": "Confirmed by working out all 22 times. The seconds hand is 21.8 divisions behind the minute hand, and the hour hand is ahead, only at 2h 54m 32 8/11s. In the picture the two main hands are drawn about 18 divisions apart, not 20; the words say 20.",
+    "words": 634,
+    "answer_words": 269,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-great-grangemoor-mystery-1.png",
+        "in": "question",
+        "alt": "Two policemen and a man in a hat and overcoat stand on either side of a tall clock with a cracked face.",
+        "width": 1264,
+        "height": 1373
+      },
+      {
+        "file": "classic-puzzle/images/the-great-grangemoor-mystery-2.png",
+        "in": "question",
+        "alt": "The clock face close up, cracked from the centre. The short, thick hour hand points just past twelve. The long minute hand points between eight and nine. The seconds hand points a little past four.",
+        "width": 1023,
+        "height": 1050
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/the-great-grangemoor-mystery.xhtml",
+    "answer_path": "classic-puzzle/the-great-grangemoor-mystery-answer.xhtml"
+  },
+  {
+    "slug": "the-haberdashers-puzzle",
+    "title": "The Haberdasher’s Puzzle",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "series": "The Canterbury Pilgrims",
+    "book": "The Canterbury Puzzles",
+    "number": 26,
+    "published": 1919,
+    "category": "spatial",
+    "tags": [
+      "cutting",
+      "famous"
+    ],
+    "needs": [
+      "paper",
+      "scissors"
+    ],
+    "difficulty": "hard",
+    "rating": "kids",
+    "age_from": 12,
+    "content_notes": [],
+    "hint": "Make three straight cuts. Two of them start halfway along a side.",
+    "checked": "Confirmed: by Dudeney's construction the square's side, squared, is exactly the area of the triangle, and this is the well-known hinged dissection.",
+    "words": 315,
+    "answer_words": 316,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-haberdashers-puzzle-1.png",
+        "in": "question",
+        "alt": "The Haberdasher sits on a stool and holds up a white triangle of cloth with three equal sides. Four other pilgrims stand round him.",
+        "width": 1264,
+        "height": 1198
+      },
+      {
+        "file": "classic-puzzle/images/the-haberdashers-puzzle-answer-1.png",
+        "in": "answer",
+        "alt": "Geometry drawing. A triangle ABC is cut into four numbered pieces, and the same four pieces make a square beside it. Two arcs show how the cuts are found.",
+        "width": 1264,
+        "height": 1037
+      },
+      {
+        "file": "classic-puzzle/images/the-haberdashers-puzzle-answer-2.png",
+        "in": "answer",
+        "alt": "The four pieces joined by hinges at their corners: as a chain, closed up into a triangle, and closed the other way into a square.",
+        "width": 1183,
+        "height": 1209
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/the-haberdashers-puzzle.xhtml",
+    "answer_path": "classic-puzzle/the-haberdashers-puzzle-answer.xhtml"
+  },
+  {
+    "slug": "the-landowners-fences",
+    "title": "The Landowner’s Fences",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 166,
+    "published": 1917,
+    "category": "spatial",
+    "tags": [
+      "drawing lines"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "easy",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "Two fences that cross make four fields. What is the most you can make with three? And with four?",
+    "checked": "Confirmed: four straight lines can make at most eleven fields, which needs all six crossings, and in his drawing each field has one tree.",
+    "words": 111,
+    "answer_words": 7,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-landowners-fences-1.png",
+        "in": "question",
+        "alt": "The landowner and two other men look at a large plan pinned to a tree. It shows a square field with eleven small trees.",
+        "width": 1264,
+        "height": 1086
+      },
+      {
+        "file": "classic-puzzle/images/the-landowners-fences-2.png",
+        "in": "question",
+        "alt": "The plan close up. The eleven trees are scattered over the field.",
+        "width": 1264,
+        "height": 1307
+      },
+      {
+        "file": "classic-puzzle/images/the-landowners-fences-answer-1.png",
+        "in": "answer",
+        "alt": "The field with four straight lines across it. They make eleven enclosures with one tree in each.",
+        "width": 1048,
+        "height": 1035
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/the-landowners-fences.xhtml",
+    "answer_path": "classic-puzzle/the-landowners-fences-answer.xhtml"
+  },
+  {
+    "slug": "the-milkmaid-puzzle",
+    "title": "The Milkmaid Puzzle",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 187,
+    "published": 1917,
+    "category": "math",
+    "tags": [
+      "geometry",
+      "shortest path"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 10,
+    "content_notes": [],
+    "hint": "Pretend the river is a mirror. Where would you see the stool?",
+    "checked": "Confirmed: any walk from the stool to the river and on to the door is as long as one from the mirror point A, and the straight line from A is the shortest.",
+    "words": 271,
+    "answer_words": 127,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-milkmaid-puzzle-1.png",
+        "in": "question",
+        "alt": "A field with a straight river along the top. A milkmaid on a stool milks a cow in the bottom left corner. The dairy, with its door, is on the right.",
+        "width": 1136,
+        "height": 991
+      },
+      {
+        "file": "classic-puzzle/images/the-milkmaid-puzzle-answer-1.png",
+        "in": "answer",
+        "alt": "Diagram. The stool is reflected across the river to a point A. A straight line from A to the door crosses the river at B.",
+        "width": 993,
+        "height": 1113
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/the-milkmaid-puzzle.xhtml",
+    "answer_path": "classic-puzzle/the-milkmaid-puzzle-answer.xhtml"
+  },
+  {
+    "slug": "the-millers-puzzle",
+    "title": "The Miller’s Puzzle",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "series": "The Canterbury Pilgrims",
+    "book": "The Canterbury Puzzles",
+    "number": 3,
+    "published": 1919,
+    "category": "math",
+    "tags": [
+      "numbers",
+      "arithmetic"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "Stop trying to save 196. Which other number for the middle can you make in two ways, using each sack once?",
+    "checked": "Confirmed by trying all 362,880 orders: four work, and only Dudeney's moves as few as five sacks.",
+    "words": 197,
+    "answer_words": 78,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-millers-puzzle-1.png",
+        "in": "question",
+        "alt": "Nine numbered sacks of flour in a row, in five groups: 7, then 2 and 8, then 1, 9 and 6, then 3 and 4, then 5.",
+        "width": 1264,
+        "height": 295
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/the-millers-puzzle.xhtml",
+    "answer_path": "classic-puzzle/the-millers-puzzle-answer.xhtml"
+  },
+  {
+    "slug": "the-mystery-of-ravensdene-park",
+    "title": "The Mystery of Ravensdene Park",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "series": "The Puzzle Club",
+    "book": "The Canterbury Puzzles",
+    "number": 65,
+    "published": 1919,
+    "category": "logic",
+    "tags": [
+      "mystery",
+      "map"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "medium",
+    "rating": "family",
+    "age_from": 10,
+    "content_notes": [
+      "a man is found stabbed"
+    ],
+    "hint": "Copy the plan. Draw the walk from C to CC first. Which gates and houses are now on the same side as the star?",
+    "checked": "Proved. The walk from C to CC cuts the park in two and leaves A, B, BB on the far side from the star, so only C and E can reach it. The butler was in bed before Hastings set out.",
+    "words": 510,
+    "answer_words": 130,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-mystery-of-ravensdene-park-1.png",
+        "in": "question",
+        "alt": "Plan of an oval park wall with seven gates. Clockwise from the top they are B, A, BB, C, D, E and CC. A house marked EE stands in the upper right, near gate A. A small lodge marked AA stands in the lower left, near gate E. A dotted line runs from gate D at the bottom up to a star near the middle.",
+        "width": 1264,
+        "height": 930
+      },
+      {
+        "file": "classic-puzzle/images/the-mystery-of-ravensdene-park-2.png",
+        "in": "question",
+        "alt": "Men of the Puzzle Club bend over a large plan spread on a table.",
+        "width": 1264,
+        "height": 728
+      },
+      {
+        "file": "classic-puzzle/images/the-mystery-of-ravensdene-park-answer-1.png",
+        "in": "answer",
+        "alt": "Two copies of the plan with every route drawn in and none crossing. The walk from C to CC goes right past the star in the first, and round the right of it in the second.",
+        "width": 1264,
+        "height": 472
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/the-mystery-of-ravensdene-park.xhtml",
+    "answer_path": "classic-puzzle/the-mystery-of-ravensdene-park-answer.xhtml"
+  },
+  {
+    "slug": "the-number-blocks",
+    "title": "The Number Blocks",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "The Canterbury Puzzles",
+    "number": 93,
+    "published": 1919,
+    "category": "math",
+    "tags": [
+      "numbers",
+      "arithmetic"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "hard",
+    "rating": "kids",
+    "age_from": 11,
+    "content_notes": [],
+    "hint": "On both sides, try a three-figure number times a two-figure one, with big figures in front.",
+    "checked": "Confirmed by trying every way of splitting the ten blocks: 58,560 is the largest and 6,970 the smallest. 6,970 can be made in other ways too.",
+    "words": 225,
+    "answer_words": 29,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-number-blocks-1.png",
+        "in": "question",
+        "alt": "A girl and a boy kneel at a low table with number blocks. Hers show 3485 with a 2 below. His show 6970 with a 1 below.",
+        "width": 1264,
+        "height": 1310
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/the-number-blocks.xhtml",
+    "answer_path": "classic-puzzle/the-number-blocks-answer.xhtml"
+  },
+  {
+    "slug": "the-six-sheep-pens",
+    "title": "The Six Sheep-Pens",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 205,
+    "published": 1917,
+    "category": "spatial",
+    "tags": [
+      "matches"
+    ],
+    "needs": [
+      "matches"
+    ],
+    "difficulty": "easy",
+    "rating": "kids",
+    "age_from": 8,
+    "content_notes": [],
+    "hint": "Does a pen have to have four sides?",
+    "checked": "Confirmed: a hexagon with three matches across makes six equal triangles from twelve matches, each match used whole.",
+    "words": 83,
+    "answer_words": 20,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-six-sheep-pens-1.png",
+        "in": "question",
+        "alt": "Thirteen matches laid as a long box split into six equal pens side by side: three matches along the top, three along the bottom, and seven upright.",
+        "width": 1160,
+        "height": 458
+      },
+      {
+        "file": "classic-puzzle/images/the-six-sheep-pens-answer-1.png",
+        "in": "answer",
+        "alt": "Twelve matches: six make a hexagon and six run from its corners to the centre, which makes six equal triangles.",
+        "width": 525,
+        "height": 474
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/the-six-sheep-pens.xhtml",
+    "answer_path": "classic-puzzle/the-six-sheep-pens-answer.xhtml"
+  },
+  {
+    "slug": "the-ten-apples",
+    "title": "The Ten Apples",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 228,
+    "published": 1917,
+    "category": "logic",
+    "tags": [
+      "solitaire",
+      "moving counters"
+    ],
+    "needs": [
+      "paper",
+      "counters"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "Before you start, move one apple from the right-hand edge into the middle.",
+    "checked": "Confirmed by playing it through: after moving 8 to 10, his nine jumps are all allowed and leave one apple.",
+    "words": 142,
+    "answer_words": 55,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-ten-apples-1.png",
+        "in": "question",
+        "alt": "A family round a table set with sixteen plates, four by four. There is an apple on every plate of the top row, and on the first and last plate of the other three rows.",
+        "width": 1264,
+        "height": 901
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/the-ten-apples.xhtml",
+    "answer_path": "classic-puzzle/the-ten-apples-answer.xhtml"
+  },
+  {
+    "slug": "the-twelve-pennies",
+    "title": "The Twelve Pennies",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 230,
+    "published": 1917,
+    "category": "logic",
+    "tags": [
+      "coins",
+      "moving counters"
+    ],
+    "needs": [
+      "coins"
+    ],
+    "difficulty": "easy",
+    "rating": "kids",
+    "age_from": 8,
+    "content_notes": [],
+    "hint": "Coins 1 to 6 never need to move. Start with one that can land on 3 or 4.",
+    "checked": "Confirmed by playing Dudeney's six moves through. He says there are other solutions.",
+    "words": 116,
+    "answer_words": 25,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-twelve-pennies-1.png",
+        "in": "question",
+        "alt": "Twelve coins touching in a ring, numbered 1 to 12 in order round the inside.",
+        "width": 1128,
+        "height": 1134
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/the-twelve-pennies.xhtml",
+    "answer_path": "classic-puzzle/the-twelve-pennies-answer.xhtml"
+  },
+  {
+    "slug": "the-underground-maze",
+    "title": "The Underground Maze",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "series": "The King’s Jester",
+    "book": "The Canterbury Puzzles",
+    "number": 50,
+    "published": 1919,
+    "category": "logic",
+    "tags": [
+      "maze"
+    ],
+    "needs": [],
+    "difficulty": "easy",
+    "rating": "kids",
+    "age_from": 8,
+    "content_notes": [],
+    "hint": "He can't see, but he can feel. What could one hand do the whole way?",
+    "checked": "Confirmed: in the plan, the walls of the middle room join on to the outside wall, so following them by hand must lead to the door. Only two pieces of wall stand apart, as he says.",
+    "answer_note": "\"A. in M.\" is Dudeney's other book, Amusements in Mathematics.",
+    "words": 120,
+    "answer_words": 165,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-underground-maze-1.png",
+        "in": "question",
+        "alt": "Plan of a maze with a square marked A in the middle room and a doorway marked B at the top.",
+        "width": 1264,
+        "height": 646
+      },
+      {
+        "file": "classic-puzzle/images/the-underground-maze-answer-1.png",
+        "in": "answer",
+        "alt": "The same maze. A dotted line keeps close to the walls all the way from A to the door at B.",
+        "width": 1060,
+        "height": 537
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/27635",
+    "free_in": "US",
+    "path": "classic-puzzle/the-underground-maze.xhtml",
+    "answer_path": "classic-puzzle/the-underground-maze-answer.xhtml"
+  },
+  {
+    "slug": "the-wizards-cats",
+    "title": "The Wizard’s Cats",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 167,
+    "published": 1917,
+    "category": "spatial",
+    "tags": [
+      "drawing lines"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "easy",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "The three circles are all the same size, and they overlap.",
+    "checked": "Confirmed: his three circles divide the ring into ten spaces, with one cat in each.",
+    "words": 73,
+    "answer_words": 32,
+    "images": [
+      {
+        "file": "classic-puzzle/images/the-wizards-cats-1.png",
+        "in": "question",
+        "alt": "Ten black cats inside a big circle. One is near the middle, and three lines of three cats run out from it to the left, the upper right and the lower right.",
+        "width": 1166,
+        "height": 1161
+      },
+      {
+        "file": "classic-puzzle/images/the-wizards-cats-answer-1.png",
+        "in": "answer",
+        "alt": "Three equal overlapping circles drawn inside the big one, so that each of the ten cats has a space to itself.",
+        "width": 1169,
+        "height": 1163
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/the-wizards-cats.xhtml",
+    "answer_path": "classic-puzzle/the-wizards-cats-answer.xhtml"
+  },
+  {
+    "slug": "water-gas-and-electricity",
+    "title": "Water, Gas, and Electricity",
+    "author": "Henry Ernest Dudeney",
+    "died": 1930,
+    "book": "Amusements in Mathematics",
+    "number": 251,
+    "published": 1917,
+    "category": "logic",
+    "tags": [
+      "famous",
+      "trick",
+      "drawing lines"
+    ],
+    "needs": [
+      "paper"
+    ],
+    "difficulty": "medium",
+    "rating": "kids",
+    "age_from": 9,
+    "content_notes": [],
+    "hint": "Played fairly, it can't be done. Is there anywhere a pipe could go that the puzzle doesn't forbid?",
+    "checked": "Confirmed: nine pipes between three works and three houses can't be drawn on flat paper without a crossing. That is a proved theorem. His way round it uses a house.",
+    "words": 141,
+    "answer_words": 104,
+    "images": [
+      {
+        "file": "classic-puzzle/images/water-gas-and-electricity-1.png",
+        "in": "question",
+        "alt": "Three works with tall chimneys in a row, marked W, G and E. Below them three houses, marked A, B and C.",
+        "width": 1194,
+        "height": 670
+      },
+      {
+        "file": "classic-puzzle/images/water-gas-and-electricity-answer-1.png",
+        "in": "answer",
+        "alt": "All nine pipes drawn in. One of them, a dotted line from W to C, passes through house A.",
+        "width": 1133,
+        "height": 859
+      }
+    ],
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/16713",
+    "free_in": "US",
+    "path": "classic-puzzle/water-gas-and-electricity.xhtml",
+    "answer_path": "classic-puzzle/water-gas-and-electricity-answer.xhtml"
+  }
+]

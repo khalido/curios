@@ -64,6 +64,13 @@ The build picks up every `*.jsonl` in `tv/` automatically. A `movie/` and `book/
 
 Design and copyright notes: [`docs/reading.md`](../docs/reading.md).
 
+## classic-puzzle/
+
+| File | Entries | Used | What it is |
+| --- | --- | --- | --- |
+| [`classic-puzzle/picks.json`](classic-puzzle/picks.json) | 30 | ✅ | Puzzles from Dudeney's *Amusements in Mathematics* (1917) and *The Canterbury Puzzles* (1919): hint, picture positions, how the answer was checked. Kept by hand. |
+| `classic-puzzle/texts.json`, `text/` | 30 | ✅ | Words from Project Gutenberg and pictures from Internet Archive scans, by `src/fetch_classic_puzzles.py`. |
+
 ## puzzle/
 
 One file per canonical `category`. The build globs every `*.jsonl` here regardless of filename, validates `category` against `PUZZLE_CATEGORIES`, enforces `source_url` and `max_length: 600`, and records receipt-fit counts (≤320 chars) in `dist/stats.json`.

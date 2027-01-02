@@ -321,5 +321,23 @@
       "love": 13,
       "spooky": 10
     }
+  },
+  "classic-puzzle": {
+    "total_entries": 30,
+    "rating_breakdown": {
+      "kids": 24,
+      "family": 6
+    },
+    "category_breakdown": {
+      "spatial": 12,
+      "math": 8,
+      "logic": 8,
+      "science": 2
+    },
+    "difficulty_breakdown": {
+      "medium": 18,
+      "hard": 6,
+      "easy": 6
+    }
   }
 }

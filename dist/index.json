@@ -323,6 +323,57 @@
         ],
         "text": "text"
       }
+    },
+    "classic-puzzle": {
+      "file": "classic-puzzles.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/classic-puzzles.json",
+      "shape": "flat",
+      "description": "Puzzles from old books, with their pictures, a hint and the answer. Question and answer are separate files in classic-puzzle/, styles in reading.css.",
+      "total_entries": 30,
+      "rating_breakdown": {
+        "kids": 24,
+        "family": 6
+      },
+      "category_breakdown": {
+        "spatial": 12,
+        "math": 8,
+        "logic": 8,
+        "science": 2
+      },
+      "difficulty_breakdown": {
+        "medium": 18,
+        "hard": 6,
+        "easy": 6
+      },
+      "fields": {
+        "required": [
+          "slug",
+          "title",
+          "author",
+          "book",
+          "number",
+          "published",
+          "category",
+          "tags",
+          "needs",
+          "difficulty",
+          "rating",
+          "age_from",
+          "content_notes",
+          "hint",
+          "checked",
+          "words",
+          "answer_words",
+          "images",
+          "lang",
+          "source",
+          "source_url",
+          "free_in",
+          "path",
+          "answer_path"
+        ],
+        "text": "path"
+      }
     }
   },
   "companions": {
