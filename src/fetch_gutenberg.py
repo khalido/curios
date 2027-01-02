@@ -9,22 +9,17 @@ Usage:
 
 import argparse
 import json
-import urllib.request
+import shutil
 from pathlib import Path
 
 from common import SOURCES_DIR
+from fetch_texts import PG_TXT, download
 
 REGISTRY = SOURCES_DIR / "book" / "sources.json"
-UA = "curios/1.0 (+https://github.com/khalido/curios)"
 
 
 def fetch_book(gutenberg_id: int, out_dir: Path) -> Path:
-    url = f"https://www.gutenberg.org/cache/epub/{gutenberg_id}/pg{gutenberg_id}.txt"
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    dest = out_dir / f"pg{gutenberg_id}.txt"
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        dest.write_bytes(resp.read())
-    return dest
+    return shutil.copy(download(PG_TXT.format(id=gutenberg_id)), out_dir / f"pg{gutenberg_id}.txt")
 
 
 def main() -> None:

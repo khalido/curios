@@ -12,7 +12,7 @@ pair, the scraper kept so the scrape is reproducible.
 
 | File | Rows | Used by build? | Description |
 | --- | ---: | --- | --- |
-| [`johannesne.csv`](clock/johannesne.csv) | ~3,600 | ✅ | Pipe-separated CSV: `time \| time_phrase \| quote \| title \| author \| nsfw`. From [JohannesNE/literature-clock](https://github.com/JohannesNE/literature-clock) — the canonical, actively-maintained literary-clock dataset. |
+| [`johannesne.csv`](clock/johannesne.csv) | ~3,600 | ✅ | Pipe-separated CSV: `time \| time_phrase \| quote \| title \| author \| nsfw`. From [JohannesNE/literature-clock](https://github.com/JohsEnevoldsen/literature-clock) — the canonical, actively-maintained literary-clock dataset. |
 | [`scifi-fantasy.csv`](clock/scifi-fantasy.csv) | ~1,400 | ✅ | Same shape as JohannesNE, RFC 4180 quoted. From [brianpipa/literaryclock-scifi-fantasy](https://github.com/brianpipa/literaryclock-scifi-fantasy) — a focused sci-fi/fantasy curation. ~87% not in JohannesNE. |
 | [`curios-gaps.jsonl`](clock/curios-gaps.jsonl) | 9 | ✅ | Verified literary, poetry, memoir, and diary quotes filling the final 9 empty minutes to bring clock coverage to 1,440/1,440 (100%). |
 | [`ratings.json`](clock/ratings.json) | 3,352 | ✅ | High-bar Jev audience ratings (`kids: 990`, `family: 2,353`, `mature: 9`) applied by `src/clock.py` to upstream `unrated` CSV rows without modifying the upstream CSVs. |

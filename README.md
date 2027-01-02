@@ -1,6 +1,6 @@
 # curios
 
-A curated library of content datasets for dashboards, kiosks, and daily briefs. Quote datasets (literary clock, books, TV, comics), an on-this-day calendar, a puzzle + Fermi pool with Socratic hints, short verified facts, and polymath idea cards — plain JSON files, no accounts, no API. Grab a file from [`dist/`](dist/) and wire it in, or browse everything in the static viewer (`web/index.html`, published via GitHub Pages).
+A curated library of content datasets for dashboards, kiosks, and daily briefs. Quote datasets (literary clock, books, TV, comics), an on-this-day calendar, a puzzle + Fermi pool with Socratic hints, short verified facts, polymath idea cards, and full short stories, poems and old picture puzzles — plain JSON files, no accounts, no API. Grab a file from [`dist/`](dist/) and wire it in, or browse everything in the static viewer (`web/index.html`, published via GitHub Pages).
 
 Fetch a dataset directly without cloning:
 
@@ -262,7 +262,7 @@ The build is deterministic — a no-source-changed run produces a byte-identical
 
 Each dataset is built from snapshots committed under [`sources/`](sources/), so the build is reproducible offline.
 
-- clock — [JohannesNE/literature-clock](https://github.com/JohannesNE/literature-clock) (3,459 kept), [brianpipa/literaryclock-scifi-fantasy](https://github.com/brianpipa/literaryclock-scifi-fantasy) (1,217 kept), 9 verified gap-fills in [`sources/clock/curios-gaps.jsonl`](sources/clock/curios-gaps.jsonl) (100% minute coverage), and high-bar Jev audience ratings in [`sources/clock/ratings.json`](sources/clock/ratings.json) (`family: 3,685`, `kids: 991`, `mature: 9`, 0 `unrated`).
+- clock — [JohannesNE/literature-clock](https://github.com/JohsEnevoldsen/literature-clock) (3,459 kept), [brianpipa/literaryclock-scifi-fantasy](https://github.com/brianpipa/literaryclock-scifi-fantasy) (1,217 kept), 9 verified gap-fills in [`sources/clock/curios-gaps.jsonl`](sources/clock/curios-gaps.jsonl) (100% minute coverage), and high-bar Jev audience ratings in [`sources/clock/ratings.json`](sources/clock/ratings.json) (`family: 3,685`, `kids: 991`, `mature: 9`, 0 `unrated`).
 - on-this-day — Wikipedia's [On This Day REST feed](https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/07/20), filtered and curated to 2 family-friendly milestones per calendar day (732 total across 366 days).
 - book — 101 verbatim quotes from 13 public-domain Project Gutenberg books (6 pre-1928 P.G. Wodehouse + 7 classics), tracked in [`sources/book/sources.json`](sources/book/sources.json).
 - tv — scraped one page at a time; the Bluey set is from [cubbyathome.com](https://www.cubbyathome.com/bluey-quotes-80049565).
@@ -273,7 +273,7 @@ Each dataset is built from snapshots committed under [`sources/`](sources/), so 
 
 ## static preview (github pages)
 
-[`web/index.html`](web/index.html) is a zero-build static browser for every dataset in `dist/` (live literary clock with book/author popovers, On This Day, Puzzles with progressive hints, Ideas, Guess the Book, Facts, and Catalog). Preview locally with `uv run python -m http.server` and open `http://localhost:8000/web/`. `.github/workflows/pages.yml` deploys `web/` + `dist/` automatically to GitHub Pages on push to `main`.
+[`web/index.html`](web/index.html) is a zero-build static browser for every dataset in `dist/` (live literary clock with book/author popovers, On This Day, Puzzles with progressive hints, Ideas, Guess the Book, stories and poems to read, Facts, and Catalog). Preview locally with `uv run python -m http.server` and open `http://localhost:8000/web/`. `.github/workflows/pages.yml` deploys `web/` + `dist/` automatically to GitHub Pages on push to `main`.
 
 Full provenance and how to add a source: [`sources/README.md`](sources/README.md), [`docs/sources.md`](docs/sources.md), [`docs/build-notes.md`](docs/build-notes.md).
 

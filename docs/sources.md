@@ -8,7 +8,7 @@ on the table. (tv/movie/book sources are scraped per-page and documented in
 
 | Source | Entries kept | Notes |
 | --- | ---: | --- |
-| [JohannesNE/literature-clock](https://github.com/JohannesNE/literature-clock) | 3,459 | The canonical literary-clock dataset, actively maintained. Pipe-separated CSV. |
+| [JohannesNE/literature-clock](https://github.com/JohsEnevoldsen/literature-clock) | 3,459 | The canonical literary-clock dataset, actively maintained. Pipe-separated CSV. |
 | [brianpipa/literaryclock-scifi-fantasy](https://github.com/brianpipa/literaryclock-scifi-fantasy) | 1,217 | Sci-fi/fantasy curation. ~87% of entries are not in JohannesNE. |
 
 ## evaluated and rejected

@@ -59,7 +59,7 @@
     "sources": [
       {
         "name": "johannesne",
-        "url": "https://raw.githubusercontent.com/JohannesNE/literature-clock/master/litclock_annotated.csv"
+        "url": "https://raw.githubusercontent.com/JohsEnevoldsen/literature-clock/master/litclock_annotated.csv"
       },
       {
         "name": "scifi-fantasy",

@@ -38,8 +38,8 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 from PIL import Image, ImageFilter
 
 from classic_puzzles import KIND, fetch_hash, load
-from common import ROOT, SOURCES_DIR, write_json
-from fetch_texts import download, fetch, typeset
+from common import SOURCES_DIR, write_json
+from fetch_texts import CACHE, download, fetch, typeset
 
 PG_IMAGE = "https://www.gutenberg.org/cache/epub/{id}/images/{name}"
 PG_HTML = "https://www.gutenberg.org/cache/epub/{id}/pg{id}-images.html"
@@ -226,8 +226,7 @@ def main() -> None:
     parser.add_argument("--out", type=Path, default=SOURCES_DIR / KIND)
     parser.add_argument("--place", action="store_true", help="only fill in page and box for new pictures")
     args = parser.parse_args()
-    cache = ROOT / ".cache" / "reading"  # the same one fetch_texts.py uses
-    cache.mkdir(parents=True, exist_ok=True)
+    cache = CACHE
 
     picks = load("picks")
     books = picks["books"]

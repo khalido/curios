@@ -45,7 +45,7 @@ ALL_TIMES_SET = set(ALL_TIMES)
 # CSV is shaped. The shape lets us share one loader for all sources.
 SOURCES = {
     "johannesne": {
-        "url": "https://raw.githubusercontent.com/JohannesNE/literature-clock/master/litclock_annotated.csv",
+        "url": "https://raw.githubusercontent.com/JohsEnevoldsen/literature-clock/master/litclock_annotated.csv",
         "file": CLOCK_DIR / "johannesne.csv",
         "has_header": False,
         "quoting": csv.QUOTE_NONE,

@@ -231,6 +231,18 @@
     table.catalog { width: 100%; border-collapse: collapse; font-size: 13px; }
     table.catalog th, table.catalog td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
     table.catalog th { font-family: var(--mono); font-size: 11px; text-transform: uppercase; color: var(--muted); }
+    .search { font: inherit; font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); min-width: 0; flex: 0 1 180px; margin-left: auto; }
+    .read-list { list-style: none; margin: 0; padding: 0; }
+    .read-list a { display: grid; grid-template-columns: 1fr auto; gap: 0 14px; padding: 9px 2px; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+    .read-list a:hover { background: var(--pill); }
+    .read-list strong { font-family: var(--serif); font-size: 16px; }
+    .read-list .by, .read-list .len, .read-list .hook { color: var(--muted); font-size: 13px; }
+    .read-list .len { white-space: nowrap; padding-top: 3px; }
+    .read-list .hook { grid-column: 1 / -1; }
+    .reader { max-width: 38rem; margin: 0 auto; }
+    .reader h2 { font-family: var(--serif); font-size: 27px; line-height: 1.2; margin: 18px 0 4px; }
+    .reader .blurb { font-size: 15px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 12px; margin: 14px 0 24px; white-space: pre-line; }
+    .reader .text { font-family: var(--serif); font-size: 18px; line-height: 1.6; }
     .empty { color: var(--muted); font-style: italic; padding: 12px 0; }
     input[type="date"] {
       font: inherit;
@@ -263,6 +275,7 @@
 
   <nav class="tabs" role="tablist">
     <button data-tab="today" class="active">Today</button>
+    <button data-tab="read">Read</button>
     <button data-tab="puzzles">Puzzles</button>
     <button data-tab="ideas">Ideas</button>
     <button data-tab="quotes">Guess the Book &amp; Quotes</button>
@@ -309,6 +322,10 @@ const state = {
   bookRevealed: false,
   factCat: 'all',
   factIdx: 0,
+  readKind: 'story', // story | poem | classic-puzzle
+  readCat: 'all',
+  readFind: '',
+  readSlug: null,
 };
 
 function allowRating(r) {
@@ -361,6 +378,7 @@ async function init() {
       `${Object.keys(ds).length} datasets · ${total.toLocaleString()} entries · plain JSON`;
     state.clockTime = nowHHMM();
     state.otdDate = todayMMDD();
+    readHash();
     render();
   } catch (err) {
     document.getElementById('header-meta').textContent = 'Could not load index.json';
@@ -374,6 +392,7 @@ async function render() {
   const app = document.getElementById('app');
   try {
     if (state.tab === 'today') await renderToday(app, seq);
+    else if (state.tab === 'read') await renderRead(app, seq);
     else if (state.tab === 'puzzles') await renderPuzzles(app, seq);
     else if (state.tab === 'ideas') await renderIdeas(app, seq);
     else if (state.tab === 'quotes') await renderQuotes(app, seq);
@@ -562,6 +581,118 @@ async function renderToday(app, seq) {
   if (ni) ni.onclick = () => { state.todayIdeaIdx++; render(); };
 }
 
+const READ = {
+  'story': { file: 'stories.json', label: 'Stories', all: 'All stories' },
+  'poem': { file: 'poems.json', label: 'Poems', all: 'All poems' },
+  'classic-puzzle': { file: 'classic-puzzles.json', label: 'Old puzzles', all: 'All old puzzles' },
+};
+
+const fragments = {};
+async function loadFragment(path) {
+  if (!fragments[path]) {
+    const res = await fetch(DATA_BASE + path);
+    if (!res.ok) throw new Error(`Failed to load ${path}: ${res.status}`);
+    fragments[path] = await res.text();
+  }
+  return fragments[path];
+}
+
+// A piece goes in its own shadow root, so reading.css styles it and nothing else.
+// It is XHTML, so it is parsed as XML: <a id="x"/> is not valid HTML.
+function showFragment(host, path, xhtml) {
+  const doc = new DOMParser().parseFromString(`<div xmlns="http://www.w3.org/1999/xhtml">${xhtml}</div>`, 'application/xhtml+xml');
+  if (doc.querySelector('parsererror')) throw new Error(`${path} is not well-formed`);
+  const folder = DATA_BASE + path.replace(/[^/]+$/, '');
+  doc.querySelectorAll('img').forEach(i => i.setAttribute('src', folder + i.getAttribute('src')));
+  const root = host.attachShadow({ mode: 'open' });
+  root.innerHTML = `<link rel="stylesheet" href="${DATA_BASE}reading.css"><style>a { color: inherit }</style>`;
+  root.append(document.importNode(doc.documentElement, true));
+  root.addEventListener('click', e => { // footnotes, there and back
+    const a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    e.preventDefault();
+    root.getElementById(a.getAttribute('href').slice(1))?.scrollIntoView({ block: 'center' });
+  });
+}
+
+function readLength(kind, r) {
+  const size = kind === 'poem' ? `${r.lines} lines` : kind === 'story' ? `${Math.max(1, Math.round(r.words / 230))} min` : r.difficulty;
+  return `${size} · ${r.age_from}+`;
+}
+
+async function renderRead(app, seq) {
+  const kind = state.readKind;
+  const all = (await load(READ[kind].file)).filter(r => allowRating(r.rating));
+  if (seq !== renderSeq) return;
+  if (state.readSlug) return renderPiece(app, seq, kind, all.find(r => r.slug === state.readSlug));
+
+  const cats = ['all', ...new Set(all.map(r => r.category).sort())];
+  if (!cats.includes(state.readCat)) state.readCat = 'all';
+  const find = state.readFind.toLowerCase();
+  const shown = all.filter(r =>
+    (state.readCat === 'all' || r.category === state.readCat) &&
+    (!find || [r.title, r.author, r.series, ...r.tags].join(' ').toLowerCase().includes(find)));
+
+  app.innerHTML = `
+    <div class="filters">
+      ${Object.entries(READ).map(([k, v]) => `<button data-rkind="${k}" class="${k===kind?'active':''}">${v.label}</button>`).join('')}
+      <input class="search" id="r-find" type="search" placeholder="Title, author or tag" aria-label="Find a title, author or tag" value="${esc(state.readFind)}">
+      ${shown.length ? '<button id="r-any">Surprise me</button>' : ''}
+    </div>
+    <div class="filters">
+      ${cats.map(c => `<button data-rcat="${esc(c)}" class="${state.readCat===c?'active':''}">${esc(c)}</button>`).join('')}
+      <span class="eyebrow" style="margin-left:auto">${shown.length}</span>
+    </div>
+    ${shown.length ? `<ul class="read-list">${shown.map(r => `
+      <li><a href="#${kind}/${esc(r.slug)}">
+        <span><strong>${esc(r.title)}</strong> <span class="by">${esc(r.author)}${r.series ? ` · ${esc(r.series)}` : ''}</span></span>
+        <span class="len">${esc(readLength(kind, r))}</span>
+        ${r.hook ? `<span class="hook">${esc(r.hook)}</span>` : ''}
+      </a></li>`).join('')}</ul>` : '<div class="card empty">Nothing matches.</div>'}
+  `;
+  app.querySelectorAll('[data-rkind]').forEach(b => b.onclick = () => { location.hash = b.dataset.rkind; });
+  app.querySelectorAll('[data-rcat]').forEach(b => b.onclick = () => { state.readCat = b.dataset.rcat; render(); });
+  const any = document.getElementById('r-any');
+  if (any) any.onclick = () => { location.hash = `${kind}/${shown[Math.floor(Math.random() * shown.length)].slug}`; };
+  const box = document.getElementById('r-find');
+  box.oninput = async () => {
+    state.readFind = box.value;
+    const at = box.selectionStart;
+    await render();
+    const again = document.getElementById('r-find');
+    if (again) { again.focus(); again.setSelectionRange(at, at); }
+  };
+}
+
+async function renderPiece(app, seq, kind, r) {
+  const back = `<a href="#${kind}">← ${READ[kind].all}</a>`;
+  if (!r) {
+    app.innerHTML = `<div class="reader">${back}<p class="empty">Not here, or hidden by the audience filter above.</p></div>`;
+    return;
+  }
+  const [text, answer] = await Promise.all([loadFragment(r.path), r.answer_path ? loadFragment(r.answer_path) : null]);
+  if (seq !== renderSeq) return;
+  const about = [r.translator ? `translated by ${r.translator}` : '', r.excerpt_of ? `from ${r.excerpt_of}` : '', r.book ? `${r.book}, no. ${r.number}` : '', r.published, readLength(kind, r), r.needs?.length ? `needs ${r.needs.join(' and ')}` : ''].filter(Boolean);
+  app.innerHTML = `<article class="reader">
+    ${back}
+    <h2>${esc(r.title)}</h2>
+    <div class="meta-line"><strong>${esc(r.author)}</strong> <span>${esc(about.join(' · '))}</span></div>
+    ${r.content_notes.length ? `<details class="meta-line"><summary>Content notes (may spoil it)</summary>${esc(r.content_notes.join(', '))}</details>` : ''}
+    ${r.blurb ? `<p class="blurb">${esc(r.blurb)}</p>` : '<br>'}
+    <div class="text" id="r-text"></div>
+    ${r.note ? `<div class="reveal-box" style="margin-top:28px; white-space:pre-line">${esc(r.note)}</div>` : ''}
+    ${r.hint ? `<div class="btn-row" style="margin-top:20px"><button class="btn" id="r-hint">Hint</button><button class="btn primary" id="r-ans">Answer</button></div>
+      <div class="reveal-box hint" id="r-hint-box" hidden>${esc(r.hint)}</div>
+      <div id="r-ans-box" hidden><div class="text reveal-box" id="r-answer" style="font-size:18px"></div>${r.answer_note ? `<p class="meta-line">${esc(r.answer_note)}</p>` : ''}</div>` : ''}
+    <p class="meta-line" style="margin-top:28px"><a href="${esc(safeUrl(r.source_url))}" target="_blank" rel="noopener">Source ↗</a></p>
+  </article>`;
+  showFragment(document.getElementById('r-text'), r.path, text);
+  if (r.hint) {
+    showFragment(document.getElementById('r-answer'), r.answer_path, answer);
+    for (const k of ['hint', 'ans']) document.getElementById(`r-${k}`).onclick = () => { const b = document.getElementById(`r-${k}-box`); b.hidden = !b.hidden; };
+  }
+}
+
 async function renderPuzzles(app, seq) {
   const puzzles = await load('puzzles.json');
   if (seq !== renderSeq) return;
@@ -581,6 +712,7 @@ async function renderPuzzles(app, seq) {
       ${cats.map(c => `<button data-pcat="${c}" class="${state.puzzleCat===c?'active':''}">${c}</button>`).join('')}
       <span style="margin-left:8px" class="eyebrow">Difficulty:</span>
       ${diffs.map(d => `<button data-pdiff="${d}" class="${state.puzzleDiff===d?'active':''}">${d}</button>`).join('')}
+      <a href="#classic-puzzle" style="margin-left:auto; font-size:13px">Old puzzles with pictures →</a>
     </div>
     ${p ? `<section class="card">
       <div class="card-head">
@@ -818,13 +950,29 @@ async function renderFacts(app, seq) {
   }
 }
 
+function showTab(tab) {
+  state.tab = tab;
+  document.querySelectorAll('nav.tabs button').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+}
+
+// Every tab has an address, and so does every piece: #puzzles, #story, #poem/<slug>.
+function readHash() {
+  const [name, slug] = location.hash.slice(1).split('/');
+  if (READ[name]) {
+    if (name !== state.readKind) Object.assign(state, { readCat: 'all', readFind: '' });
+    Object.assign(state, { readKind: name, readSlug: slug || null });
+  }
+  const tabs = [...document.querySelectorAll('nav.tabs button')].map(b => b.dataset.tab);
+  showTab(READ[name] ? 'read' : tabs.includes(name) ? name : 'today');
+}
+
+window.onhashchange = () => {
+  readHash();
+  render().then(() => { if (state.tab === 'read' && state.readSlug) scrollTo(0, 0); });
+};
+
 document.querySelectorAll('nav.tabs button').forEach(btn => {
-  btn.onclick = () => {
-    document.querySelectorAll('nav.tabs button').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    state.tab = btn.dataset.tab;
-    render();
-  };
+  btn.onclick = () => { location.hash = btn.dataset.tab === 'read' ? state.readKind : btn.dataset.tab; };
 });
 
 document.querySelectorAll('.seg button').forEach(btn => {

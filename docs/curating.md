@@ -33,11 +33,11 @@ Anything a reader could get hurt by gets a modern version from a current officia
 | --- | --- | --- |
 | story, poem | [`reading.md`](reading.md) | a blurb before a story, a note after a poem |
 | classic-puzzle | [`classic-puzzles.md`](classic-puzzles.md) | a hint, and `answer_note` where something needs explaining |
-| survival | not started, see below | a blurb or a modern version |
+| survival | ten sample cards, see below | a blurb or a modern version |
 
 ## next idea: a survival guide
 
-One card per skill: the old page with its drawing, then a blurb or what we'd do now. Nothing has been downloaded or read yet. These are from Gutenberg's catalogue:
+One card per skill: the old page with its drawing, then a blurb or what we'd do now. Ten sample cards are being made, and nothing is published until KO has seen them. These are from Gutenberg's catalogue:
 
 | Book | Gutenberg |
 | --- | --- |

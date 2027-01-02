@@ -20,7 +20,7 @@ The readers are school-age kids and two parents. Short, true, fun.
 
 ## where things stand (2 Jan 2027)
 
-- `web/index.html` + GitHub Pages (`.github/workflows/pages.yml`): zero-build static viewer over the first 8 datasets (not stories or poems yet) + `books.json`/`authors.json` popovers. `.github/workflows/verify.yml` runs build verify + determinism on push/PR and `check_urls.py` monthly (ruff stays local).
+- `web/index.html` + GitHub Pages (`.github/workflows/pages.yml`): zero-build static viewer over every dataset + `books.json`/`authors.json` popovers, live at https://khalido.github.io/curios/ and republished on every push to `main`. Stories, poems and old puzzles are under **Read**, and each has its own link (`#story/<slug>`). `.github/workflows/verify.yml` runs build verify + determinism on push/PR and `check_urls.py` monthly (ruff stays local).
 - `book-quotes.json`: **101 verbatim public-domain entries** across 13 Gutenberg books (49 pre-1928 P.G. Wodehouse Jeeves/Psmith/Blandings + 52 classics), verified verbatim against Gutenberg plain text and Jev-vetted (`decisions/book.json`).
 - `ideas.json`: **90 entries** across `math` (32), `computing` (14), `systems` (14), `physics` (10), `biology` (10), and `economics` (10). Every entry carries `summary` (≤140 chars), 3 concrete cross-domain `shows_up_in` bridges, an open-ended `socratic_prompt`, a 2-minute `try_it` experiment, and a **100% HTTP-200 verified** human-made explainer (`ciechanow.ski`, `ncase.me`, `3blue1brown.com`, `mathigon.org`, `betterexplained.com`, `samwho.dev`, `encore.dev`, `redblobgames.com`, `seeing-theory.brown.edu`, `wikipedia.org`). Prompt: `prompts/idea.md`; Jev rubric: `decisions/idea.json` (`keep=86, review=4, drop=0`).
 - `on-this-day.json`: **732 entries across 366/366 calendar days (100.0% coverage, including `02-29`)** — 2 per day from Wikipedia's `feed/onthisday` API (`src/fetch_on_this_day.py`), grim-filtered + Jev-selected (`decisions/on-this-day.json`, rebalanced so almost every day pairs two distinct categories), distilled in `ko-voice` (`prompts/on-this-day.md`), and Jev-grounded (`0.98` median). Every entry is ≤134 chars (`receipt_limit: 140`) with a canonical Wikipedia `source_url`. Built deterministically by stdlib-only `src/on_this_day.py`.
@@ -30,21 +30,20 @@ The readers are school-age kids and two parents. Short, true, fun.
 - `books.json` & `authors.json` (quote-clock popover companions; prompts in `prompts/{book,author}-popover.md`, Jev rubric in `decisions/popover.json`):
   - `dist/authors.json`: **all 1,192 clock authors** (100% of quotes have an author card; 731 KB), `938` Wikipedia URLs, `1,138` Open Library records, **734 `ko-voice` blurbs** (77.6% of quotes), **399 Jev-vetted tidbits** (0 ungrounded).
   - `dist/books.json`: **1,496 entries** (89.6% of quotes; `books_overrides.json` + batched Wikipedia), `218` `ko-voice` blurbs, **56 Jev-vetted tidbits**. Combined: **81.9% of all clock quotes** have a `ko-voice` blurb and **100%** have a book or author card. Registered under `companions` in `dist/index.json`.
-- Link verification (`src/check_urls.py`): checks all `source_url`s in `dist/*.json` out of band (and monthly via `.github/workflows/verify.yml`).
+- Link verification (`src/check_urls.py`): checks all `source_url`s in `dist/*.json` out of band (and monthly via `.github/workflows/verify.yml`). Wikipedia pages are looked up 50 at a time through its API, because it turns away hundreds of separate requests.
+- **The clock's sci-fi source has changed upstream** (about 11 lines added, 7 removed). Our snapshot is unchanged. Build with `--no-fetch` until someone has read the new quotes, because a plain `build.py` pulls them in unrated.
 - `docs/book-quotes.md`: v1 shipped (`dist/book-quotes.json`, 101 quotes).
 
 - **Stories and poems for the Kindle (2 Jan 2027):** `stories.json` has **169 stories**, each with a blurb, and `poems.json` has **139 poems**, each with a note. One XHTML file per piece. Five stories are in our own translation: three by Manto and one by Chughtai from Urdu, one by Miyazawa from Japanese. Design, sources and how to add more: [`docs/reading.md`](reading.md).
 - **Classic puzzles (2 Jan 2027):** 30 from Dudeney's two books, with pictures, for a puzzle a week in chota's Kindle edition. KO has seen the first 10 and likes them, old-timey manners included; the next 20 are new. More come in batches, and we publish only what we pick: [`docs/classic-puzzles.md`](classic-puzzles.md).
-- **How we choose things** is now written down: look at about ten old sources, pick one, add a blurb or our own modern version: [`docs/curating.md`](curating.md). A survival guide is the next idea for it. Ask KO before downloading the books.
+- **How we choose things** is now written down: look at about ten old sources, pick one, add a blurb or our own modern version: [`docs/curating.md`](curating.md). A survival guide is the next idea for it. Ten sample cards are being made from 12 old books. They aren't in this repo: KO sees them before they become a dataset.
 
 ## what to do next
 
 0. **Stories and poems:** try chota's book on a real Kindle (footnotes, italics, verse line breaks). KO hasn't read the five translations yet; doubtful lines are in each file's `translator_notes`. KO's rules: never change an author's words, and keep the charm and humour of the Urdu.
 
-1. **Add stories and poems to the site.** It's live at https://khalido.github.io/curios/ and republishes on every push to `main` (`.github/workflows/pages.yml`), but has no page for them yet.
-2. **Wire into `chota-bot` / `rd`:** swap `tools/bootprint.ts` for `dist/facts.json`, add a daily `dist/on-this-day.json` lookup (`onThisDay[mmdd]`), use `dist/ideas.json` for an *Idea of the Day* box + Socratic tutor chat opener, use `dist/book-quotes.json` for Friday "guess the book", use `puzzles.json`'s `hint` + `fermi` tag (plus `question.length <= 320` on receipts), and load `dist/books.json` + `dist/authors.json` for quote-clock popovers.
-3. **Fix `src/fetch_gutenberg.py`:** it fails on Gutenberg's certificate on macOS, because `urllib` uses an old root list. Use `httpx`, as `fetch_texts.py` does.
-4. **Grow `facts.json` or `book-quotes.json` only when rotation feels thin** after real family use.
+1. **Wire into `chota-bot` / `rd`:** swap `tools/bootprint.ts` for `dist/facts.json`, add a daily `dist/on-this-day.json` lookup (`onThisDay[mmdd]`), use `dist/ideas.json` for an *Idea of the Day* box + Socratic tutor chat opener, use `dist/book-quotes.json` for Friday "guess the book", use `puzzles.json`'s `hint` + `fermi` tag (plus `question.length <= 320` on receipts), and load `dist/books.json` + `dist/authors.json` for quote-clock popovers.
+2. **Grow `facts.json` or `book-quotes.json` only when rotation feels thin** after real family use.
 
 ## rules
 

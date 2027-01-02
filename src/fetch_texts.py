@@ -47,6 +47,7 @@ from reading import KINDS
 UA = "curios/1.0 (+https://github.com/khalido/curios)"
 SE_RAW = "https://raw.githubusercontent.com/standardebooks/{repo}/{commit}/src/epub/text/{file}"
 SE_PAGE = "https://standardebooks.org/ebooks/"
+CACHE = ROOT / ".cache" / "reading"  # delete it to fetch afresh
 PG_TXT = "https://www.gutenberg.org/cache/epub/{id}/pg{id}.txt"
 
 WIKISOURCE = "https://en.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&oldid={}"
@@ -58,8 +59,9 @@ HEADINGS = {"h2", "h3", "h4", "h5", "hgroup"}
 BLOCKS = {"p", "div", "section", "article", "blockquote", "header", "footer", "li", "hgroup", "h2", "h3", "h4", "br"}
 
 
-def download(url: str, cache: Path) -> Path:
+def download(url: str, cache: Path = CACHE) -> Path:
     """Download once into `cache`, and say where it is."""
+    cache.mkdir(parents=True, exist_ok=True)
     dest = cache / re.sub(r"[^\w.-]+", "_", url.split("://", 1)[1])
     if not dest.exists():
         # httpx, not urllib: macOS's own root list is missing Gutenberg's.
@@ -456,8 +458,7 @@ def main() -> None:
     ap.add_argument("--out", type=Path, default=SOURCES_DIR)
     ap.add_argument("--only", choices=KINDS)
     args = ap.parse_args()
-    cache = ROOT / ".cache" / "reading"  # delete it to fetch afresh
-    cache.mkdir(parents=True, exist_ok=True)
+    cache = CACHE
 
     for kind in [args.only] if args.only else KINDS:
         picks = json.loads((SOURCES_DIR / kind / "picks.json").read_text(encoding="utf-8"))
