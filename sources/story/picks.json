@@ -2017,5 +2017,145 @@
     "file": "hearts-and-hands.xhtml",
     "id": "hearts-and-hands",
     "category": "drama"
+  },
+  {
+    "slug": "sultanas-dream",
+    "title": "Sultana’s Dream",
+    "author": "Rokeya Sakhawat Hossain",
+    "died": 1932,
+    "published": 1905,
+    "wikisource": "Sultana's Dream",
+    "revision": 10771585,
+    "compared_with": "https://digital.library.upenn.edu/women/sultana/dream/dream.html",
+    "fixes": [
+      [
+        "‘ No, dear Sultana",
+        "‘No, dear Sultana"
+      ]
+    ]
+  },
+  {
+    "slug": "pictures-dont-lie",
+    "title": "Pictures Don’t Lie",
+    "author": "Katherine MacLean",
+    "died": 2019,
+    "published": 1951,
+    "gutenberg_id": 51193,
+    "first": "The man from the _News_ asked, \"What do you think of the aliens, Mister",
+    "last": "\"We'll need a magnifying glass for that.\""
+  },
+  {
+    "slug": "the-snowball-effect",
+    "title": "The Snowball Effect",
+    "author": "Katherine MacLean",
+    "died": 2019,
+    "published": 1952,
+    "gutenberg_id": 50766,
+    "first": "\"All right,\" I said, \"what _is_ sociology good for?\"",
+    "last": "me, I've never heard of Watashaw."
+  },
+  {
+    "slug": "hall-of-mirrors",
+    "title": "Hall of Mirrors",
+    "author": "Fredric Brown",
+    "died": 1972,
+    "published": 1953,
+    "gutenberg_id": 29720,
+    "first": "For an instant you think it is temporary blindness, this sudden dark",
+    "last": "again, diminishing into far distance.",
+    "indented": "letters"
+  },
+  {
+    "slug": "the-holes-around-mars",
+    "title": "The Holes Around Mars",
+    "author": "Jerome Bixby",
+    "died": 1998,
+    "published": 1954,
+    "gutenberg_id": 32360,
+    "first": "Spaceship crews should be selected on the basis of their non-irritating",
+    "last": "Mars--_Bottomos_.\""
+  },
+  {
+    "slug": "the-big-trip-up-yonder",
+    "title": "The Big Trip Up Yonder",
+    "author": "Kurt Vonnegut",
+    "died": 2007,
+    "published": 1954,
+    "gutenberg_id": 30240,
+    "first": "Gramps Ford, his chin resting on his hands, his hands on the crook of",
+    "last": "next."
+  },
+  {
+    "slug": "seven-day-terror",
+    "title": "Seven-Day Terror",
+    "author": "R. A. Lafferty",
+    "died": 2002,
+    "published": 1962,
+    "repo": "r-a-lafferty_short-fiction",
+    "commit": "99310f20d94e993741732fd72318a09d3e6d5c47",
+    "file": "seven-day-terror.xhtml",
+    "id": "seven-day-terror",
+    "category": "scifi",
+    "tags": [
+      "funny",
+      "childhood",
+      "machines"
+    ]
+  },
+  {
+    "slug": "toy-shop",
+    "title": "Toy Shop",
+    "author": "Harry Harrison",
+    "died": 2012,
+    "published": 1962,
+    "repo": "harry-harrison_short-fiction",
+    "commit": "22c535e6007d0dcb8940f37e7b99201a49f9d8b5",
+    "file": "toy-shop.xhtml",
+    "id": "toy-shop"
+  },
+  {
+    "slug": "the-hanging-stranger",
+    "title": "The Hanging Stranger",
+    "author": "Philip K. Dick",
+    "died": 1982,
+    "published": 1953,
+    "repo": "philip-k-dick_short-fiction",
+    "commit": "8cc8727c726e3ca07332f74b5512a51eaded1867",
+    "file": "the-hanging-stranger.xhtml",
+    "id": "the-hanging-stranger"
+  },
+  {
+    "slug": "the-night-wire",
+    "title": "The Night Wire",
+    "author": "H. F. Arnold",
+    "died": null,
+    "published": 1926,
+    "gutenberg_id": 68555,
+    "first": "“New York, September 30 CP FLASH",
+    "last": "that killed John Morgan will forever remain a mystery.",
+    "indented": "letters"
+  },
+  {
+    "slug": "from-beyond",
+    "title": "From Beyond",
+    "author": "H. P. Lovecraft",
+    "died": 1937,
+    "published": 1934,
+    "repo": "h-p-lovecraft_short-fiction",
+    "commit": "389b568c3050835ce87051c020751a54b22f8628",
+    "file": "from-beyond.xhtml",
+    "id": "from-beyond",
+    "category": "scifi"
+  },
+  {
+    "slug": "tony-and-the-beetles",
+    "title": "Tony and the Beetles",
+    "author": "Philip K. Dick",
+    "died": 1982,
+    "published": 1953,
+    "repo": "philip-k-dick_short-fiction",
+    "commit": "8cc8727c726e3ca07332f74b5512a51eaded1867",
+    "file": "tony-and-the-beetles.xhtml",
+    "id": "tony-and-the-beetles"
   }
 ]

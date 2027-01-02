@@ -827,6 +827,52 @@
     },
     "text": "6957536ee8f1"
   },
+  "from-beyond": {
+    "category": {
+      "comedy": 0.0,
+      "mystery": 0.0,
+      "scifi": 0.47,
+      "spooky": 0.53,
+      "fantasy": 0.0,
+      "adventure": 0.0,
+      "drama": 0.0
+    },
+    "model": "typesafe/jev-1.16-20261216",
+    "tags": {
+      "animals": 0.07,
+      "childhood": 0.01,
+      "family": 0.01,
+      "friendship": 0.35,
+      "love": 0.01,
+      "school": 0.01,
+      "crime": 0.42,
+      "clever-trick": 0.05,
+      "magic": 0.14,
+      "space": 0.5,
+      "machines": 0.94,
+      "sea": 0.01,
+      "war": 0.01,
+      "sport": 0.01,
+      "money": 0.01,
+      "nature": 0.03,
+      "courage": 0.1,
+      "freedom": 0.03,
+      "twist": 0.51,
+      "sad": 0.27,
+      "wonder": 0.73,
+      "home": 0.04,
+      "death": 0.9,
+      "funny": 0.12,
+      "spooky": 0.98,
+      "grim": 0.69,
+      "growing-old": 0.08
+    },
+    "asked": {
+      "category": "5d423c8cd747",
+      "tags": "5e27f7af0876"
+    },
+    "text": "8ebd11b82282"
+  },
   "gentlemen-and-players": {
     "category": {
       "comedy": 0.0,
@@ -918,6 +964,52 @@
       "tags": "5e27f7af0876"
     },
     "text": "bfa5e3b5aba1"
+  },
+  "hall-of-mirrors": {
+    "category": {
+      "comedy": 0.0,
+      "mystery": 0.0,
+      "scifi": 1.0,
+      "spooky": 0.0,
+      "fantasy": 0.0,
+      "adventure": 0.0,
+      "drama": 0.0
+    },
+    "model": "typesafe/jev-1.16-20261216",
+    "tags": {
+      "animals": 0.01,
+      "childhood": 0.02,
+      "family": 0.15,
+      "friendship": 0.03,
+      "love": 0.21,
+      "school": 0.03,
+      "crime": 0.02,
+      "clever-trick": 0.1,
+      "magic": 0.08,
+      "space": 0.11,
+      "machines": 0.98,
+      "sea": 0.01,
+      "war": 0.01,
+      "sport": 0.01,
+      "money": 0.02,
+      "nature": 0.02,
+      "courage": 0.36,
+      "freedom": 0.1,
+      "twist": 0.84,
+      "sad": 0.91,
+      "wonder": 0.54,
+      "home": 0.11,
+      "death": 0.62,
+      "funny": 0.07,
+      "spooky": 0.16,
+      "grim": 0.44,
+      "growing-old": 0.92
+    },
+    "asked": {
+      "category": "5d423c8cd747",
+      "tags": "5e27f7af0876"
+    },
+    "text": "40772bb3a97e"
   },
   "he-walked-around-the-horses": {
     "category": {
@@ -2161,6 +2253,52 @@
     },
     "text": "88f48e1570c2"
   },
+  "pictures-dont-lie": {
+    "category": {
+      "comedy": 0.0,
+      "mystery": 0.0,
+      "scifi": 1.0,
+      "spooky": 0.0,
+      "fantasy": 0.0,
+      "adventure": 0.0,
+      "drama": 0.0
+    },
+    "model": "typesafe/jev-1.16-20261216",
+    "tags": {
+      "animals": 0.15,
+      "childhood": 0.01,
+      "family": 0.01,
+      "friendship": 0.34,
+      "love": 0.01,
+      "school": 0.01,
+      "crime": 0.03,
+      "clever-trick": 0.09,
+      "magic": 0.02,
+      "space": 0.99,
+      "machines": 0.73,
+      "sea": 0.08,
+      "war": 0.08,
+      "sport": 0.02,
+      "money": 0.01,
+      "nature": 0.05,
+      "courage": 0.14,
+      "freedom": 0.03,
+      "twist": 0.94,
+      "sad": 0.34,
+      "wonder": 0.93,
+      "home": 0.04,
+      "death": 0.11,
+      "funny": 0.25,
+      "spooky": 0.28,
+      "grim": 0.12,
+      "growing-old": 0.04
+    },
+    "asked": {
+      "category": "5d423c8cd747",
+      "tags": "5e27f7af0876"
+    },
+    "text": "c690e5af221e"
+  },
   "rikki-tikki-tavi": {
     "category": {
       "comedy": 0.0,
@@ -2299,6 +2437,52 @@
     },
     "text": "9a67610ee0a6"
   },
+  "seven-day-terror": {
+    "category": {
+      "comedy": 0.52,
+      "mystery": 0.0,
+      "scifi": 0.36,
+      "spooky": 0.0,
+      "fantasy": 0.12,
+      "adventure": 0.0,
+      "drama": 0.0
+    },
+    "model": "typesafe/jev-1.16-20261216",
+    "tags": {
+      "animals": 0.1,
+      "childhood": 0.92,
+      "family": 0.53,
+      "friendship": 0.03,
+      "love": 0.01,
+      "school": 0.02,
+      "crime": 0.11,
+      "clever-trick": 0.49,
+      "magic": 0.94,
+      "space": 0.02,
+      "machines": 0.95,
+      "sea": 0.01,
+      "war": 0.01,
+      "sport": 0.02,
+      "money": 0.11,
+      "nature": 0.03,
+      "courage": 0.06,
+      "freedom": 0.02,
+      "twist": 0.59,
+      "sad": 0.08,
+      "wonder": 0.7,
+      "home": 0.07,
+      "death": 0.12,
+      "funny": 0.96,
+      "spooky": 0.3,
+      "grim": 0.07,
+      "growing-old": 0.03
+    },
+    "asked": {
+      "category": "5d423c8cd747",
+      "tags": "5e27f7af0876"
+    },
+    "text": "0270e93051f5"
+  },
   "silver-blaze": {
     "category": {
       "comedy": 0.0,
@@ -2390,6 +2574,52 @@
       "tags": "5e27f7af0876"
     },
     "text": "a4805afc6e4b"
+  },
+  "sultanas-dream": {
+    "category": {
+      "comedy": 0.01,
+      "mystery": 0.0,
+      "scifi": 0.95,
+      "spooky": 0.0,
+      "fantasy": 0.04,
+      "adventure": 0.0,
+      "drama": 0.0
+    },
+    "model": "typesafe/jev-1.16-20261216",
+    "tags": {
+      "animals": 0.01,
+      "childhood": 0.03,
+      "family": 0.05,
+      "friendship": 0.1,
+      "love": 0.03,
+      "school": 0.15,
+      "crime": 0.02,
+      "clever-trick": 0.77,
+      "magic": 0.12,
+      "space": 0.06,
+      "machines": 0.47,
+      "sea": 0.02,
+      "war": 0.7,
+      "sport": 0.07,
+      "money": 0.06,
+      "nature": 0.1,
+      "courage": 0.42,
+      "freedom": 0.87,
+      "twist": 0.6,
+      "sad": 0.16,
+      "wonder": 0.77,
+      "home": 0.09,
+      "death": 0.12,
+      "funny": 0.58,
+      "spooky": 0.09,
+      "grim": 0.16,
+      "growing-old": 0.03
+    },
+    "asked": {
+      "category": "5d423c8cd747",
+      "tags": "5e27f7af0876"
+    },
+    "text": "c63b42743461"
   },
   "the-1-000-000-bank-note": {
     "category": {
@@ -2896,6 +3126,52 @@
       "tags": "5e27f7af0876"
     },
     "text": "fcc8bd37263e"
+  },
+  "the-big-trip-up-yonder": {
+    "category": {
+      "comedy": 0.19,
+      "mystery": 0.0,
+      "scifi": 0.81,
+      "spooky": 0.0,
+      "fantasy": 0.0,
+      "adventure": 0.0,
+      "drama": 0.0
+    },
+    "model": "typesafe/jev-1.16-20261216",
+    "tags": {
+      "animals": 0.01,
+      "childhood": 0.03,
+      "family": 0.8,
+      "friendship": 0.05,
+      "love": 0.06,
+      "school": 0.01,
+      "crime": 0.29,
+      "clever-trick": 0.8,
+      "magic": 0.08,
+      "space": 0.03,
+      "machines": 0.39,
+      "sea": 0.01,
+      "war": 0.04,
+      "sport": 0.16,
+      "money": 0.33,
+      "nature": 0.01,
+      "courage": 0.13,
+      "freedom": 0.34,
+      "twist": 0.9,
+      "sad": 0.24,
+      "wonder": 0.14,
+      "home": 0.28,
+      "death": 0.37,
+      "funny": 0.93,
+      "spooky": 0.05,
+      "grim": 0.18,
+      "growing-old": 0.89
+    },
+    "asked": {
+      "category": "5d423c8cd747",
+      "tags": "5e27f7af0876"
+    },
+    "text": "7c1976b2e250"
   },
   "the-blue-cross": {
     "category": {
@@ -4093,6 +4369,52 @@
     },
     "text": "2978fab5c406"
   },
+  "the-hanging-stranger": {
+    "category": {
+      "comedy": 0.0,
+      "mystery": 0.01,
+      "scifi": 0.94,
+      "spooky": 0.05,
+      "fantasy": 0.0,
+      "adventure": 0.0,
+      "drama": 0.0
+    },
+    "model": "typesafe/jev-1.16-20261216",
+    "tags": {
+      "animals": 0.59,
+      "childhood": 0.02,
+      "family": 0.2,
+      "friendship": 0.02,
+      "love": 0.01,
+      "school": 0.01,
+      "crime": 0.31,
+      "clever-trick": 0.41,
+      "magic": 0.06,
+      "space": 0.98,
+      "machines": 0.03,
+      "sea": 0.0,
+      "war": 0.08,
+      "sport": 0.01,
+      "money": 0.02,
+      "nature": 0.02,
+      "courage": 0.49,
+      "freedom": 0.61,
+      "twist": 0.79,
+      "sad": 0.46,
+      "wonder": 0.33,
+      "home": 0.07,
+      "death": 0.95,
+      "funny": 0.05,
+      "spooky": 0.95,
+      "grim": 0.79,
+      "growing-old": 0.02
+    },
+    "asked": {
+      "category": "5d423c8cd747",
+      "tags": "5e27f7af0876"
+    },
+    "text": "2dc7fbecf32f"
+  },
   "the-happy-prince": {
     "category": {
       "comedy": 0.0,
@@ -4184,6 +4506,52 @@
       "tags": "5e27f7af0876"
     },
     "text": "6a415dca59e7"
+  },
+  "the-holes-around-mars": {
+    "category": {
+      "comedy": 0.02,
+      "mystery": 0.01,
+      "scifi": 0.97,
+      "spooky": 0.0,
+      "fantasy": 0.0,
+      "adventure": 0.0,
+      "drama": 0.0
+    },
+    "model": "typesafe/jev-1.16-20261216",
+    "tags": {
+      "animals": 0.06,
+      "childhood": 0.02,
+      "family": 0.02,
+      "friendship": 0.05,
+      "love": 0.01,
+      "school": 0.01,
+      "crime": 0.01,
+      "clever-trick": 0.06,
+      "magic": 0.03,
+      "space": 0.99,
+      "machines": 0.26,
+      "sea": 0.08,
+      "war": 0.03,
+      "sport": 0.05,
+      "money": 0.01,
+      "nature": 0.07,
+      "courage": 0.14,
+      "freedom": 0.02,
+      "twist": 0.58,
+      "sad": 0.1,
+      "wonder": 0.93,
+      "home": 0.02,
+      "death": 0.03,
+      "funny": 0.82,
+      "spooky": 0.22,
+      "grim": 0.04,
+      "growing-old": 0.02
+    },
+    "asked": {
+      "category": "5d423c8cd747",
+      "tags": "5e27f7af0876"
+    },
+    "text": "59b85786ef54"
   },
   "the-interlopers": {
     "category": {
@@ -5289,6 +5657,52 @@
     },
     "text": "32151cbc3132"
   },
+  "the-night-wire": {
+    "category": {
+      "comedy": 0.0,
+      "mystery": 0.01,
+      "scifi": 0.1,
+      "spooky": 0.89,
+      "fantasy": 0.0,
+      "adventure": 0.0,
+      "drama": 0.0
+    },
+    "model": "typesafe/jev-1.16-20261216",
+    "tags": {
+      "animals": 0.01,
+      "childhood": 0.01,
+      "family": 0.01,
+      "friendship": 0.02,
+      "love": 0.01,
+      "school": 0.01,
+      "crime": 0.07,
+      "clever-trick": 0.02,
+      "magic": 0.21,
+      "space": 0.55,
+      "machines": 0.22,
+      "sea": 0.01,
+      "war": 0.01,
+      "sport": 0.01,
+      "money": 0.01,
+      "nature": 0.42,
+      "courage": 0.13,
+      "freedom": 0.02,
+      "twist": 0.91,
+      "sad": 0.43,
+      "wonder": 0.67,
+      "home": 0.02,
+      "death": 0.98,
+      "funny": 0.05,
+      "spooky": 0.98,
+      "grim": 0.6,
+      "growing-old": 0.02
+    },
+    "asked": {
+      "category": "5d423c8cd747",
+      "tags": "5e27f7af0876"
+    },
+    "text": "8d5a980123e8"
+  },
   "the-notorious-jumping-frog-of-calaveras-county": {
     "category": {
       "comedy": 1.0,
@@ -5979,6 +6393,52 @@
     },
     "text": "e67896afcc7f"
   },
+  "the-snowball-effect": {
+    "category": {
+      "comedy": 0.02,
+      "mystery": 0.0,
+      "scifi": 0.97,
+      "spooky": 0.0,
+      "fantasy": 0.0,
+      "adventure": 0.0,
+      "drama": 0.01
+    },
+    "model": "typesafe/jev-1.16-20261216",
+    "tags": {
+      "animals": 0.01,
+      "childhood": 0.01,
+      "family": 0.02,
+      "friendship": 0.18,
+      "love": 0.01,
+      "school": 0.74,
+      "crime": 0.19,
+      "clever-trick": 0.4,
+      "magic": 0.01,
+      "space": 0.01,
+      "machines": 0.05,
+      "sea": 0.0,
+      "war": 0.01,
+      "sport": 0.07,
+      "money": 0.77,
+      "nature": 0.02,
+      "courage": 0.06,
+      "freedom": 0.16,
+      "twist": 0.68,
+      "sad": 0.23,
+      "wonder": 0.46,
+      "home": 0.02,
+      "death": 0.05,
+      "funny": 0.56,
+      "spooky": 0.11,
+      "grim": 0.15,
+      "growing-old": 0.03
+    },
+    "asked": {
+      "category": "5d423c8cd747",
+      "tags": "5e27f7af0876"
+    },
+    "text": "13112630cf14"
+  },
   "the-spiders-thread": {
     "category": {
       "comedy": 0.0,
@@ -6119,49 +6579,49 @@
   },
   "the-stolen-white-elephant": {
     "category": {
-      "comedy": 0.95,
+      "comedy": 0.96,
       "mystery": 0.04,
       "scifi": 0.0,
       "spooky": 0.0,
-      "fantasy": 0.01,
+      "fantasy": 0.0,
       "adventure": 0.0,
       "drama": 0.0
     },
-    "model": "typesafe/jev-1.16-20261216",
     "tags": {
       "animals": 0.98,
       "childhood": 0.01,
-      "family": 0.02,
+      "family": 0.03,
       "friendship": 0.08,
       "love": 0.01,
       "school": 0.01,
-      "crime": 0.95,
-      "clever-trick": 0.25,
+      "crime": 0.96,
+      "clever-trick": 0.3,
       "magic": 0.01,
-      "space": 0.0,
-      "machines": 0.06,
+      "space": 0.01,
+      "machines": 0.08,
       "sea": 0.04,
       "war": 0.03,
-      "sport": 0.06,
-      "money": 0.45,
+      "sport": 0.08,
+      "money": 0.46,
       "nature": 0.04,
       "courage": 0.2,
       "freedom": 0.04,
-      "twist": 0.89,
-      "sad": 0.58,
+      "twist": 0.87,
+      "sad": 0.6,
       "wonder": 0.22,
-      "home": 0.02,
-      "death": 0.92,
+      "home": 0.03,
+      "death": 0.94,
       "funny": 0.96,
       "spooky": 0.07,
-      "grim": 0.29,
+      "grim": 0.25,
       "growing-old": 0.04
     },
+    "model": "typesafe/jev-1.16-20261216",
     "asked": {
       "category": "5d423c8cd747",
       "tags": "5e27f7af0876"
     },
-    "text": "6a905044fe68"
+    "text": "cd7776706761"
   },
   "the-story-of-ali-cogia": {
     "category": {
@@ -6761,6 +7221,52 @@
     },
     "text": "192ed7c456cb"
   },
+  "tony-and-the-beetles": {
+    "category": {
+      "comedy": 0.0,
+      "mystery": 0.0,
+      "scifi": 1.0,
+      "spooky": 0.0,
+      "fantasy": 0.0,
+      "adventure": 0.0,
+      "drama": 0.0
+    },
+    "model": "typesafe/jev-1.16-20261216",
+    "tags": {
+      "animals": 0.31,
+      "childhood": 0.95,
+      "family": 0.37,
+      "friendship": 0.33,
+      "love": 0.02,
+      "school": 0.03,
+      "crime": 0.05,
+      "clever-trick": 0.06,
+      "magic": 0.01,
+      "space": 0.99,
+      "machines": 0.19,
+      "sea": 0.49,
+      "war": 0.98,
+      "sport": 0.26,
+      "money": 0.03,
+      "nature": 0.05,
+      "courage": 0.21,
+      "freedom": 0.92,
+      "twist": 0.57,
+      "sad": 0.78,
+      "wonder": 0.17,
+      "home": 0.6,
+      "death": 0.11,
+      "funny": 0.07,
+      "spooky": 0.05,
+      "grim": 0.85,
+      "growing-old": 0.09
+    },
+    "asked": {
+      "category": "5d423c8cd747",
+      "tags": "5e27f7af0876"
+    },
+    "text": "d0b412b11164"
+  },
   "toomai-of-the-elephants": {
     "category": {
       "comedy": 0.0,
@@ -6806,6 +7312,52 @@
       "tags": "5e27f7af0876"
     },
     "text": "5bbfb039096a"
+  },
+  "toy-shop": {
+    "category": {
+      "comedy": 0.0,
+      "mystery": 0.01,
+      "scifi": 0.99,
+      "spooky": 0.0,
+      "fantasy": 0.0,
+      "adventure": 0.0,
+      "drama": 0.0
+    },
+    "model": "typesafe/jev-1.16-20261216",
+    "tags": {
+      "animals": 0.01,
+      "childhood": 0.02,
+      "family": 0.03,
+      "friendship": 0.05,
+      "love": 0.01,
+      "school": 0.01,
+      "crime": 0.28,
+      "clever-trick": 0.75,
+      "magic": 0.14,
+      "space": 0.58,
+      "machines": 0.95,
+      "sea": 0.03,
+      "war": 0.03,
+      "sport": 0.09,
+      "money": 0.41,
+      "nature": 0.01,
+      "courage": 0.04,
+      "freedom": 0.02,
+      "twist": 0.83,
+      "sad": 0.09,
+      "wonder": 0.43,
+      "home": 0.01,
+      "death": 0.01,
+      "funny": 0.54,
+      "spooky": 0.04,
+      "grim": 0.02,
+      "growing-old": 0.02
+    },
+    "asked": {
+      "category": "5d423c8cd747",
+      "tags": "5e27f7af0876"
+    },
+    "text": "176645c0a5b0"
   },
   "ukridges-accident-syndicate": {
     "category": {

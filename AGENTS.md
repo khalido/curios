@@ -19,7 +19,7 @@ Ten datasets are built today: `clock`, `on-this-day`, `tv`, `book`, `comic`, `pu
 | puzzle | `dist/puzzles.json` | `[entry]` flat array | 164 entries (51 Gutenberg + 88 classics + 25 Fermi; 6 categories, all with Socratic `hint`, `answer`, `source_url`) |
 | fact | `dist/facts.json` | `[entry]` flat array | 152 entries across 10 topics, all ≤140 chars with verified `source_url` |
 | idea | `dist/ideas.json` | `[entry]` flat array | 90 foundational polymath ideas (`math`, `physics`, `computing`, `systems`, `biology`, `economics`), all ≤140-char `summary` + `shows_up_in`, `socratic_prompt`, `try_it`, and verified explainer `source_url` |
-| story | `dist/stories.json` + `dist/story/*.xhtml` | `[entry]` index, one XHTML file per story | 157 short stories with full text, a blurb, age and content notes; 5 in our own translation |
+| story | `dist/stories.json` + `dist/story/*.xhtml` | `[entry]` index, one XHTML file per story | 169 short stories with full text, a blurb, age and content notes; 5 in our own translation |
 | poem | `dist/poems.json` + `dist/poem/*.xhtml` | `[entry]` index, one XHTML file per poem | 139 poems with full text, each with a short note to print after it |
 
 `book` is general, non-time-keyed book quotes — distinct from `clock`, which is literary quotes that happen to mention a time. `dist/books.json` is separate again: Open Library *metadata* enriching the clock dataset, not a quote set.

@@ -9,7 +9,8 @@ lives, in one of four places:
   - Project Gutenberg: a plain-text book, cut between the piece's exact `first`
     and `last` lines.
   - `wikisource`: a page title on English Wikisource, with its `revision`. Only for a piece neither of
-    the others has, and only from a scan that has been proofread twice.
+    the others has, and only from a scan that has been proofread twice. A page with no scan needs
+    `compared_with`: the address of another copy it matches, word for word.
   - `translation`: our own English, in markdown beside its original under
     `sources/story/`. See `translations.py`.
 
@@ -231,7 +232,8 @@ def _indent(line: str, margin: int) -> str:
 
 def _prose(pick: dict, lines: list[str]) -> tuple[str, str, int]:
     """Paragraphs are split by blank lines. A block with every line indented is
-    verse, so it keeps its lines, unless the pick says `"indented": "letters"`.
+    verse, so it keeps its lines, unless the pick says `"indented": "letters"`:
+    then it's a letter, and runs on into the next one until there is a signature.
     `drop_note_marks` takes out a
     book's own footnote numbers, such as [1] or (1)."""
     page = "\n".join(lines)
@@ -264,7 +266,11 @@ def _prose(pick: dict, lines: list[str]) -> tuple[str, str, int]:
                 group = [ln.strip() for ln in group]
                 parts += [(i > 0 and far, html.escape(typeset(t), quote=False)) for i, t in enumerate(group if far else [" ".join(group)], len(parts))]
             words += [t for _, t in parts]
-            out.append('<blockquote class="letter">' + "".join(f'<p class="signature">{t}</p>' if sign else f"<p>{t}</p>" for sign, t in parts) + "</blockquote>")
+            body = "".join(f'<p class="signature">{t}</p>' if sign else f"<p>{t}</p>" for sign, t in parts) + "</blockquote>"
+            if out and out[-1].startswith('<blockquote class="letter">') and 'class="signature"' not in out[-1]:
+                out[-1] = out[-1].removesuffix("</blockquote>") + body  # the same letter's next paragraph
+            else:
+                out.append('<blockquote class="letter">' + body)
             continue
         # Lines stay apart in verse, and where each is a whole italic phrase.
         indented = all(ln.startswith("  ") for ln in rows)
@@ -346,12 +352,17 @@ def from_wikisource(pick: dict, cache: Path) -> tuple[str, str, int]:
     if unchecked := set(re.findall(r'data-page-quality="(\d)"', page)) - {"4"}:
         sys.exit(f"FAIL: {pick['slug']}: scan pages not proofread twice: {unchecked}")
     root = ET.fromstring(re.sub(r"<style.*?</style>|<!--.*?-->", "", page, flags=re.DOTALL))
+    scan = root.find("div[@class='prp-pages-output']")
+    if scan is None and "compared_with" not in pick:
+        sys.exit(f"FAIL: {pick['slug']}: no scan behind the page, so it needs `compared_with`")
     out = []
-    for p in root.find("div[@class='prp-pages-output']").findall("p"):
+    for p in (root if scan is None else scan).findall("p"):
         if p.find("br") is not None and not (p.text or "").strip():
             out.append("<hr />")
         said = "".join(f"<i>{html.escape(''.join(e.itertext()), quote=False)}</i>" if e.tag == "i" else html.escape(t, quote=False) for e, t in _runs(p))
         said = re.sub(r"—+", "—", " ".join(said.replace("\u200b", "").split()))
+        if scan is None:
+            said = typeset(said)  # typed in by hand, with straight quotes
         out.append("<p>" + re.sub(r"\. \. \.( \.)?", lambda m: "…." if m[1] else "…", said) + "</p>")
     markup = _fix("".join(out), pick)
     return f"<div>{markup}</div>", html.unescape(re.sub(r"<[^>]+>", "", markup.replace("</p>", " "))), 0

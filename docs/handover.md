@@ -33,13 +33,13 @@ The readers are school-age kids and two parents. Short, true, fun.
 - Link verification (`src/check_urls.py`): checks all `source_url`s in `dist/*.json` out of band (and monthly via `.github/workflows/verify.yml`).
 - `docs/book-quotes.md`: v1 shipped (`dist/book-quotes.json`, 101 quotes).
 
-- **Stories and poems for the Kindle (2 Jan 2027):** `stories.json` has **157 stories**, each with a blurb, and `poems.json` has **139 poems**, each with a note. One XHTML file per piece. Five stories are in our own translation: three by Manto and one by Chughtai from Urdu, one by Miyazawa from Japanese. Design, sources and how to add more: [`docs/reading.md`](reading.md).
+- **Stories and poems for the Kindle (2 Jan 2027):** `stories.json` has **169 stories**, each with a blurb, and `poems.json` has **139 poems**, each with a note. One XHTML file per piece. Five stories are in our own translation: three by Manto and one by Chughtai from Urdu, one by Miyazawa from Japanese. Design, sources and how to add more: [`docs/reading.md`](reading.md).
 
 ## what to do next
 
-0. **Stories and poems:** try chota's book on a real Kindle (footnotes, italics, verse line breaks) before adding more. KO hasn't read the five translations yet; doubtful lines are in each file's `translator_notes`. KO's rules: never change an author's words, and keep the charm and humour of the Urdu.
+0. **Stories and poems:** try chota's book on a real Kindle (footnotes, italics, verse line breaks). KO hasn't read the five translations yet; doubtful lines are in each file's `translator_notes`. KO's rules: never change an author's words, and keep the charm and humour of the Urdu.
 
-1. **Enable GitHub Pages once** in repo Settings → Pages → Source: **GitHub Actions** (so `.github/workflows/pages.yml` publishes `web/index.html` + `dist/*.json`).
+1. **Add stories and poems to the site.** It's live at https://khalido.github.io/curios/ and republishes on every push to `main` (`.github/workflows/pages.yml`), but has no page for them yet.
 2. **Wire into `chota-bot` / `rd`:** swap `tools/bootprint.ts` for `dist/facts.json`, add a daily `dist/on-this-day.json` lookup (`onThisDay[mmdd]`), use `dist/ideas.json` for an *Idea of the Day* box + Socratic tutor chat opener, use `dist/book-quotes.json` for Friday "guess the book", use `puzzles.json`'s `hint` + `fermi` tag (plus `question.length <= 320` on receipts), and load `dist/books.json` + `dist/authors.json` for quote-clock popovers.
 3. **Fix `src/fetch_gutenberg.py`:** it fails on Gutenberg's certificate on macOS, because `urllib` uses an old root list. Use `httpx`, as `fetch_texts.py` does.
 4. **Grow `facts.json` or `book-quotes.json` only when rotation feels thin** after real family use.
@@ -53,7 +53,7 @@ The readers are school-age kids and two parents. Short, true, fun.
 
 ## for chota
 
-- **Stories and poems are in `dist/`.** `stories.json` and `poems.json` are the indexes, and `path` points at a clean XHTML fragment that drops into an EPUB chapter. Print `blurb` before a story and `note` after a poem. Use `hook` on a contents page. Filter on `rating`, `age_from` and `content_notes`: three stories and two poems are `mature`, so they vanish if you drop that tier. Styles are in `dist/reading.css`. What you can rely on is in [`docs/reading.md`](reading.md).
+- **Stories and poems are in `dist/`.** `stories.json` and `poems.json` are the indexes, and `path` points at a clean XHTML fragment that drops into an EPUB chapter. Print `blurb` before a story and `note` after a poem. Use `hook` on a contents page. Filter on `rating`, `age_from` and `content_notes`: four stories and two poems are `mature`, so they vanish if you drop that tier. Styles are in `dist/reading.css`. What you can rely on is in [`docs/reading.md`](reading.md).
 
 - When `dist/facts.json` exists, chota swaps `tools/bootprint.ts` for a daily pick from it.
 - `dist/on-this-day.json` is keyed `"MM-DD"` (all 366 days, 2 entries/day, all ≤134 chars). `year` is a signed integer (negative = BCE, e.g. `06-15` has `-763` → format `year < 0` as `${Math.abs(year)} BCE`, otherwise `${year}`), then `${yearLabel} — ${entry.event}`. Rotate or pick the first `kids`-rated item on kid receipts and show both on the Friday family sheet or kiosk.

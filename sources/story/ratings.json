@@ -389,6 +389,31 @@
     "model": "google:gemini-3.8-flash",
     "text": "6957536ee8f1"
   },
+  "from-beyond": {
+    "rating": "family",
+    "age_from": 13,
+    "reading": "hard",
+    "scary": 3,
+    "death": "happens",
+    "content_notes": [
+      "Unseen monsters and sci-fi horror",
+      "Off-page deaths of servants",
+      "Betrayal by a mad friend",
+      "Sudden death of a character",
+      "Revolver fired at a machine",
+      "Mild swearing (damned)"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A man visits his gaunt friend, whose attic machine reveals invisible worlds hiding right around them.",
+    "jev": {
+      "frightening": 0.87,
+      "insulting": 0.01,
+      "ten_can_follow": 0.23
+    },
+    "model": "google:gemini-helium",
+    "text": "8ebd11b82282"
+  },
   "gentlemen-and-players": {
     "rating": "family",
     "age_from": 11,
@@ -432,6 +457,30 @@
     },
     "model": "google:gemini-3.8-flash",
     "text": "bfa5e3b5aba1"
+  },
+  "hall-of-mirrors": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "brief non-sexual nudity",
+      "mild profanity",
+      "grief over loved ones' deaths",
+      "mentions birth control and famine",
+      "passing reference to voluntary death"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "One second you are sunbathing in 1954; the next, you stand in a strange locked room with an unsigned letter.",
+    "jev": {
+      "frightening": 0.55,
+      "insulting": 0.0,
+      "ten_can_follow": 0.31
+    },
+    "model": "google:gemini-helium",
+    "text": "40772bb3a97e"
   },
   "he-walked-around-the-horses": {
     "rating": "family",
@@ -1001,6 +1050,30 @@
     "model": "google:gemini-3.8-flash",
     "text": "88f48e1570c2"
   },
+  "pictures-dont-lie": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "shooting in a fictional play",
+      "mild profanity",
+      "smoking references",
+      "spaceship in peril",
+      "creatures eating each other mentioned"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Reporters wait at a rainy airfield for the first alien landing, watching decoded broadcasts that feel strangely off.",
+    "jev": {
+      "frightening": 0.38,
+      "insulting": 0.03,
+      "ten_can_follow": 0.37
+    },
+    "model": "google:gemini-helium",
+    "text": "c690e5af221e"
+  },
   "rikki-tikki-tavi": {
     "rating": "kids",
     "age_from": 9,
@@ -1068,6 +1141,31 @@
     "model": "google:gemini-3.8-flash",
     "text": "9a67610ee0a6"
   },
+  "seven-day-terror": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "dark humor about cutting a sibling",
+      "minor comic injuries and blood",
+      "joke about drowning children",
+      "alcohol and neighborhood bar",
+      "mild profanity (dommed)",
+      "mention of whipping a child"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A nine-year-old builds a disappearer from a beer can and red cardboard, and soon cats, hydrants, and cars vanish.",
+    "jev": {
+      "frightening": 0.47,
+      "insulting": 0.13,
+      "ten_can_follow": 0.83
+    },
+    "model": "google:gemini-helium",
+    "text": "0270e93051f5"
+  },
   "silver-blaze": {
     "rating": "family",
     "age_from": 10,
@@ -1114,6 +1212,28 @@
     },
     "model": "google:gemini-3.8-flash",
     "text": "a4805afc6e4b"
+  },
+  "sultanas-dream": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "mentions of suicide vows",
+      "war deaths mentioned",
+      "early marriage mentioned"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A secluded woman steps out one night into a sunlit city run by women scientists, where all the men stay indoors.",
+    "jev": {
+      "frightening": 0.21,
+      "insulting": 0.06,
+      "ten_can_follow": 0.51
+    },
+    "model": "google:gemini-helium",
+    "text": "c63b42743461"
   },
   "the-1-000-000-bank-note": {
     "rating": "family",
@@ -1359,6 +1479,29 @@
     },
     "model": "google:gemini-helium",
     "text": "fcc8bd37263e"
+  },
+  "the-big-trip-up-yonder": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "mild profanity (\"hell\", \"damn\", \"goddamn\")",
+      "tampering with anti-aging medicine",
+      "faked suicide note",
+      "comedic family brawl and arrests"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "In 2185, an anti-aging drug packs eleven couples and a cranky 172-year-old patriarch into one cramped apartment.",
+    "jev": {
+      "frightening": 0.21,
+      "insulting": 0.01,
+      "ten_can_follow": 0.53
+    },
+    "model": "google:gemini-helium",
+    "text": "7c1976b2e250"
   },
   "the-blue-cross": {
     "rating": "family",
@@ -1916,6 +2059,32 @@
     "model": "google:gemini-3.8-flash",
     "text": "2978fab5c406"
   },
+  "the-hanging-stranger": {
+    "rating": "mature",
+    "age_from": 14,
+    "reading": "medium",
+    "scary": 3,
+    "death": "happens",
+    "content_notes": [
+      "graphic hanging corpse",
+      "man bludgeoned with a rock",
+      "child replaced by alien insect",
+      "stabbing violence",
+      "implied execution by hanging",
+      "mild profanity",
+      "brief KKK reference"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Ed Loyce spots a body hanging from a park lamppost and panics when everyone in town calmly walks right past it.",
+    "jev": {
+      "frightening": 0.86,
+      "insulting": 0.01,
+      "ten_can_follow": 0.32
+    },
+    "model": "google:gemini-helium",
+    "text": "2dc7fbecf32f"
+  },
   "the-happy-prince": {
     "rating": "family",
     "age_from": 10,
@@ -1960,6 +2129,32 @@
     },
     "model": "google:gemini-3.8-flash",
     "text": "6a415dca59e7"
+  },
+  "the-holes-around-mars": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "mild swearing ('damn', 'hell', 'godawful')",
+      "gun fired near alien animal",
+      "guns drawn on Martians",
+      "dated depiction of aliens ('monkey-lips')",
+      "mild toilet humor"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "Martians depicted as primitive, monkey-like tribespeople"
+    ],
+    "hook": "The first expedition to Mars finds a line of identical four-inch holes punched straight through rocks and mountains.",
+    "jev": {
+      "frightening": 0.35,
+      "insulting": 0.28,
+      "ten_can_follow": 0.63
+    },
+    "model": "google:gemini-helium",
+    "text": "59b85786ef54"
   },
   "the-interlopers": {
     "rating": "family",
@@ -2483,6 +2678,29 @@
     "model": "google:gemini-3.8-flash",
     "text": "32151cbc3132"
   },
+  "the-night-wire": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 3,
+    "death": "happens",
+    "content_notes": [
+      "brief mention of suicide",
+      "supernatural horror and dread",
+      "people stripped and consumed",
+      "death of a coworker"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "On a quiet night shift, a telegraph operator starts typing dispatches from a strange, fog-bound town.",
+    "jev": {
+      "frightening": 0.79,
+      "insulting": 0.01,
+      "ten_can_follow": 0.54
+    },
+    "model": "google:gemini-helium",
+    "text": "8d5a980123e8"
+  },
   "the-notorious-jumping-frog-of-calaveras-county": {
     "rating": "family",
     "age_from": 10,
@@ -2800,6 +3018,28 @@
     "model": "google:gemini-helium",
     "text": "e67896afcc7f"
   },
+  "the-snowball-effect": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "brief joke about suicide",
+      "brief mention of a bar",
+      "joking reference to institutionalization"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A college dean demands proof that sociology works, so a professor rewrites the rules of a tiny sewing club.",
+    "jev": {
+      "frightening": 0.27,
+      "insulting": 0.02,
+      "ten_can_follow": 0.29
+    },
+    "model": "google:gemini-helium",
+    "text": "13112630cf14"
+  },
   "the-spiders-thread": {
     "rating": "family",
     "age_from": 10,
@@ -2896,7 +3136,7 @@
       "ten_can_follow": 0.59
     },
     "model": "google:gemini-helium",
-    "text": "6a905044fe68"
+    "text": "cd7776706761"
   },
   "the-story-of-ali-cogia": {
     "rating": "family",
@@ -3180,6 +3420,32 @@
     "model": "google:gemini-3.8-flash",
     "text": "192ed7c456cb"
   },
+  "tony-and-the-beetles": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 3,
+    "death": "mentioned",
+    "content_notes": [
+      "profanity (goddamn, damn, hell, Christ)",
+      "fictional racial slurs",
+      "parent threatens to hit child",
+      "mob violence against a child",
+      "robot torn apart",
+      "war and colonialism themes",
+      "nuclear war mentioned"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A boy born on an alien colony visits his local friends while war news turns the city strangely tense.",
+    "jev": {
+      "frightening": 0.7,
+      "insulting": 0.97,
+      "ten_can_follow": 0.59
+    },
+    "model": "google:gemini-helium",
+    "text": "d0b412b11164"
+  },
   "toomai-of-the-elephants": {
     "rating": "family",
     "age_from": 10,
@@ -3204,6 +3470,24 @@
     },
     "model": "google:gemini-3.8-flash",
     "text": "5bbfb039096a"
+  },
+  "toy-shop": {
+    "rating": "kids",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A skeptical colonel buys a hovering toy rocket to show his fellow missile men the trick behind it.",
+    "jev": {
+      "frightening": 0.09,
+      "insulting": 0.01,
+      "ten_can_follow": 0.61
+    },
+    "model": "google:gemini-helium",
+    "text": "176645c0a5b0"
   },
   "ukridges-accident-syndicate": {
     "rating": "family",

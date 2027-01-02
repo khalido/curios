@@ -529,6 +529,39 @@
     "path": "story/cost-of-living.xhtml"
   },
   {
+    "slug": "from-beyond",
+    "title": "From Beyond",
+    "author": "H. P. Lovecraft",
+    "died": 1937,
+    "published": 1934,
+    "category": "scifi",
+    "tags": [
+      "spooky",
+      "machines",
+      "death"
+    ],
+    "rating": "family",
+    "age_from": 13,
+    "reading": "hard",
+    "scary": 3,
+    "content_notes": [
+      "Unseen monsters and sci-fi horror",
+      "Off-page deaths of servants",
+      "Betrayal by a mad friend",
+      "Sudden death of a character",
+      "Revolver fired at a machine",
+      "Mild swearing (damned)"
+    ],
+    "hook": "A man visits his gaunt friend, whose attic machine reveals invisible worlds hiding right around them.",
+    "blurb": "Ten weeks ago, Crawford Tillinghast threw his best friend out of the house. Now a scrawled, muddled note orders the friend back. Tillinghast has wasted to a trembling wreck, the servants are gone, and he won’t have the electric lights on.",
+    "words": 3007,
+    "lang": "en",
+    "source": "standard-ebooks",
+    "source_url": "https://standardebooks.org/ebooks/h-p-lovecraft/short-fiction",
+    "free_in": "US",
+    "path": "story/from-beyond.xhtml"
+  },
+  {
     "slug": "gentlemen-and-players",
     "title": "Gentlemen and Players",
     "author": "E. W. Hornung",
@@ -588,6 +621,38 @@
     "source_url": "https://www.gutenberg.org/ebooks/4682",
     "free_in": "US",
     "path": "story/gertrude-the-governess-or-simple-seventeen.xhtml"
+  },
+  {
+    "slug": "hall-of-mirrors",
+    "title": "Hall of Mirrors",
+    "author": "Fredric Brown",
+    "died": 1972,
+    "published": 1953,
+    "category": "scifi",
+    "tags": [
+      "machines",
+      "growing-old",
+      "sad"
+    ],
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "content_notes": [
+      "brief non-sexual nudity",
+      "mild profanity",
+      "grief over loved ones' deaths",
+      "mentions birth control and famine",
+      "passing reference to voluntary death"
+    ],
+    "hook": "One second you are sunbathing in 1954; the next, you stand in a strange locked room with an unsigned letter.",
+    "blurb": "A second ago you were lounging in swim trunks beside your fiancée on a sunny Beverly Hills patio. Now you’re standing in a dark closet without a stitch on. Outside it is a room you’ve never seen, and a letter with your name on it.",
+    "words": 2448,
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/29720",
+    "free_in": "US",
+    "path": "story/hall-of-mirrors.xhtml"
   },
   {
     "slug": "he-walked-around-the-horses",
@@ -1368,6 +1433,38 @@
     "path": "story/omnilingual.xhtml"
   },
   {
+    "slug": "pictures-dont-lie",
+    "title": "Pictures Don’t Lie",
+    "author": "Katherine MacLean",
+    "died": 2019,
+    "published": 1951,
+    "category": "scifi",
+    "tags": [
+      "space",
+      "twist",
+      "wonder"
+    ],
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "content_notes": [
+      "shooting in a fictional play",
+      "mild profanity",
+      "smoking references",
+      "spaceship in peril",
+      "creatures eating each other mentioned"
+    ],
+    "hook": "Reporters wait at a rainy airfield for the first alien landing, watching decoded broadcasts that feel strangely off.",
+    "blurb": "Reporters, TV crews and a Senator with a memorized speech are waiting at a rainy airfield for the first alien spaceship ever to land. A tired young radio decoder invited it, more or less. He sent the crew a Disney film, and they wanted an encore.",
+    "words": 6653,
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/51193",
+    "free_in": "US",
+    "path": "story/pictures-dont-lie.xhtml"
+  },
+  {
     "slug": "rikki-tikki-tavi",
     "title": "Rikki-Tikki-Tavi",
     "author": "Rudyard Kipling",
@@ -1459,6 +1556,39 @@
     "path": "story/rocket-summer.xhtml"
   },
   {
+    "slug": "seven-day-terror",
+    "title": "Seven-Day Terror",
+    "author": "R. A. Lafferty",
+    "died": 2002,
+    "published": 1962,
+    "category": "scifi",
+    "tags": [
+      "funny",
+      "childhood",
+      "machines"
+    ],
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "content_notes": [
+      "dark humor about cutting a sibling",
+      "minor comic injuries and blood",
+      "joke about drowning children",
+      "alcohol and neighborhood bar",
+      "mild profanity (dommed)",
+      "mention of whipping a child"
+    ],
+    "hook": "A nine-year-old builds a disappearer from a beer can and red cardboard, and soon cats, hydrants, and cars vanish.",
+    "blurb": "Nine-year-old Clarence Willoughby has built a “disappearer” out of a beer can and two pieces of red cardboard. His mother, who has to admire his foresight, suggests he try it on Blanche Manners’ cat.",
+    "words": 2263,
+    "lang": "en",
+    "source": "standard-ebooks",
+    "source_url": "https://standardebooks.org/ebooks/r-a-lafferty/short-fiction",
+    "free_in": "US",
+    "path": "story/seven-day-terror.xhtml"
+  },
+  {
     "slug": "silver-blaze",
     "title": "Silver Blaze",
     "author": "Arthur Conan Doyle",
@@ -1520,6 +1650,36 @@
     "source_url": "https://standardebooks.org/ebooks/saki/short-fiction",
     "free_in": "US",
     "path": "story/sredni-vashtar.xhtml"
+  },
+  {
+    "slug": "sultanas-dream",
+    "title": "Sultana’s Dream",
+    "author": "Rokeya Sakhawat Hossain",
+    "died": 1932,
+    "published": 1905,
+    "category": "scifi",
+    "tags": [
+      "freedom",
+      "clever-trick",
+      "wonder"
+    ],
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "content_notes": [
+      "mentions of suicide vows",
+      "war deaths mentioned",
+      "early marriage mentioned"
+    ],
+    "hook": "A secluded woman steps out one night into a sunlit city run by women scientists, where all the men stay indoors.",
+    "blurb": "The women in the street say Sultana looks “very mannish”. By this they mean shy and timid. She only stepped out for a stroll with a friend, it’s somehow broad daylight, and where are all the men?",
+    "words": 3989,
+    "lang": "en",
+    "source": "wikisource",
+    "source_url": "https://en.wikisource.org/wiki/Sultana%27s_Dream",
+    "free_in": "US",
+    "path": "story/sultanas-dream.xhtml"
   },
   {
     "slug": "the-1-000-000-bank-note",
@@ -1851,6 +2011,37 @@
     "source_url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett",
     "free_in": "US",
     "path": "story/the-bet.xhtml"
+  },
+  {
+    "slug": "the-big-trip-up-yonder",
+    "title": "The Big Trip Up Yonder",
+    "author": "Kurt Vonnegut",
+    "died": 2007,
+    "published": 1954,
+    "category": "scifi",
+    "tags": [
+      "funny",
+      "twist",
+      "growing-old"
+    ],
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 1,
+    "content_notes": [
+      "mild profanity (\"hell\", \"damn\", \"goddamn\")",
+      "tampering with anti-aging medicine",
+      "faked suicide note",
+      "comedic family brawl and arrests"
+    ],
+    "hook": "In 2185, an anti-aging drug packs eleven couples and a cranky 172-year-old patriarch into one cramped apartment.",
+    "blurb": "Gramps Ford, 172, has been bringing up his own death about once a day for fifty years. His huge family, crammed into his New York apartment and sleeping on mattresses in the hall, is trying very hard to stay in his will.",
+    "words": 3553,
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/30240",
+    "free_in": "US",
+    "path": "story/the-big-trip-up-yonder.xhtml"
   },
   {
     "slug": "the-blue-cross",
@@ -2614,6 +2805,40 @@
     "path": "story/the-griffin-and-the-minor-canon.xhtml"
   },
   {
+    "slug": "the-hanging-stranger",
+    "title": "The Hanging Stranger",
+    "author": "Philip K. Dick",
+    "died": 1982,
+    "published": 1953,
+    "category": "scifi",
+    "tags": [
+      "space",
+      "death",
+      "spooky"
+    ],
+    "rating": "mature",
+    "age_from": 14,
+    "reading": "medium",
+    "scary": 3,
+    "content_notes": [
+      "graphic hanging corpse",
+      "man bludgeoned with a rock",
+      "child replaced by alien insect",
+      "stabbing violence",
+      "implied execution by hanging",
+      "mild profanity",
+      "brief KKK reference"
+    ],
+    "hook": "Ed Loyce spots a body hanging from a park lamppost and panics when everyone in town calmly walks right past it.",
+    "blurb": "Something is hanging from the lamppost in Pikeville’s little town park, and it isn’t a dummy. Ed Loyce, who spent the day digging in his basement, wants the police. The man from the shoe shop says sure, he saw it hours ago, when he went out for coffee.",
+    "words": 5168,
+    "lang": "en",
+    "source": "standard-ebooks",
+    "source_url": "https://standardebooks.org/ebooks/philip-k-dick/short-fiction",
+    "free_in": "US",
+    "path": "story/the-hanging-stranger.xhtml"
+  },
+  {
     "slug": "the-happy-prince",
     "title": "The Happy Prince",
     "author": "Oscar Wilde",
@@ -2672,6 +2897,39 @@
     "source_url": "https://standardebooks.org/ebooks/lord-dunsany/the-book-of-wonder/sidney-h-sime",
     "free_in": "US",
     "path": "story/the-hoard-of-the-gibbelins.xhtml"
+  },
+  {
+    "slug": "the-holes-around-mars",
+    "title": "The Holes Around Mars",
+    "author": "Jerome Bixby",
+    "died": 1998,
+    "published": 1954,
+    "category": "scifi",
+    "tags": [
+      "space",
+      "wonder",
+      "funny"
+    ],
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "content_notes": [
+      "mild swearing ('damn', 'hell', 'godawful')",
+      "gun fired near alien animal",
+      "guns drawn on Martians",
+      "dated depiction of aliens ('monkey-lips')",
+      "mild toilet humor",
+      "racial or national stereotypes"
+    ],
+    "hook": "The first expedition to Mars finds a line of identical four-inch holes punched straight through rocks and mountains.",
+    "blurb": "The first man to step onto Mars promptly trips and lands on his pants. In front of him sits a rock with a perfectly round hole through it. Worse, for his crew, Hugh Allenby is a man who loves puns.",
+    "words": 5618,
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/32360",
+    "free_in": "US",
+    "path": "story/the-holes-around-mars.xhtml"
   },
   {
     "slug": "the-interlopers",
@@ -3369,6 +3627,36 @@
     "path": "story/the-new-accelerator.xhtml"
   },
   {
+    "slug": "the-night-wire",
+    "title": "The Night Wire",
+    "author": "H. F. Arnold",
+    "died": null,
+    "published": 1926,
+    "category": "spooky",
+    "tags": [
+      "death",
+      "twist"
+    ],
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 3,
+    "content_notes": [
+      "brief mention of suicide",
+      "supernatural horror and dread",
+      "people stripped and consumed",
+      "death of a coworker"
+    ],
+    "hook": "On a quiet night shift, a telegraph operator starts typing dispatches from a strange, fog-bound town.",
+    "blurb": "Past three in the morning, high up in a skyscraper, the news is slow. Still, John Morgan is typing on two machines at once, and one keeps bringing word of a heavy fog in a town called “Xebico.” His boss has never heard of it.",
+    "words": 2456,
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/68555",
+    "free_in": "US",
+    "path": "story/the-night-wire.xhtml"
+  },
+  {
     "slug": "the-notorious-jumping-frog-of-calaveras-county",
     "title": "The Notorious Jumping Frog of Calaveras County",
     "author": "Mark Twain",
@@ -3792,6 +4080,35 @@
     "source_url": "https://www.gutenberg.org/ebooks/1289",
     "free_in": "US",
     "path": "story/the-signal-man.xhtml"
+  },
+  {
+    "slug": "the-snowball-effect",
+    "title": "The Snowball Effect",
+    "author": "Katherine MacLean",
+    "died": 2019,
+    "published": 1952,
+    "category": "scifi",
+    "tags": [
+      "money",
+      "school"
+    ],
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 1,
+    "content_notes": [
+      "brief joke about suicide",
+      "brief mention of a bar",
+      "joking reference to institutionalization"
+    ],
+    "hook": "A college dean demands proof that sociology works, so a professor rewrites the rules of a tiny sewing club.",
+    "blurb": "“What is sociology good for?” A university president who needs money wants an answer, or Professor Caswell’s department is in trouble. The professor, who looks ready to throw a book at him, asks for six months.",
+    "words": 4834,
+    "lang": "en",
+    "source": "gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/50766",
+    "free_in": "US",
+    "path": "story/the-snowball-effect.xhtml"
   },
   {
     "slug": "the-spiders-thread",
@@ -4293,6 +4610,40 @@
     "path": "story/tobermory.xhtml"
   },
   {
+    "slug": "tony-and-the-beetles",
+    "title": "Tony and the Beetles",
+    "author": "Philip K. Dick",
+    "died": 1982,
+    "published": 1953,
+    "category": "scifi",
+    "tags": [
+      "space",
+      "war",
+      "childhood"
+    ],
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 3,
+    "content_notes": [
+      "profanity (goddamn, damn, hell, Christ)",
+      "fictional racial slurs",
+      "parent threatens to hit child",
+      "mob violence against a child",
+      "robot torn apart",
+      "war and colonialism themes",
+      "nuclear war mentioned"
+    ],
+    "hook": "A boy born on an alien colony visits his local friends while war news turns the city strangely tense.",
+    "blurb": "Dad is swearing at the speaker over the sink: the war against the “beetles” is going badly. Ten-year-old Tony straps on his helmet anyway and heads into town, where his friends, who have claws and shells, are helping him build a model spaceport.",
+    "words": 4685,
+    "lang": "en",
+    "source": "standard-ebooks",
+    "source_url": "https://standardebooks.org/ebooks/philip-k-dick/short-fiction",
+    "free_in": "US",
+    "path": "story/tony-and-the-beetles.xhtml"
+  },
+  {
     "slug": "toomai-of-the-elephants",
     "title": "Toomai of the Elephants",
     "author": "Rudyard Kipling",
@@ -4323,6 +4674,31 @@
     "source_url": "https://standardebooks.org/ebooks/rudyard-kipling/the-jungle-book",
     "free_in": "US",
     "path": "story/toomai-of-the-elephants.xhtml"
+  },
+  {
+    "slug": "toy-shop",
+    "title": "Toy Shop",
+    "author": "Harry Harrison",
+    "died": 2012,
+    "published": 1962,
+    "category": "scifi",
+    "tags": [
+      "machines",
+      "clever-trick"
+    ],
+    "rating": "kids",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "content_notes": [],
+    "hook": "A skeptical colonel buys a hovering toy rocket to show his fellow missile men the trick behind it.",
+    "blurb": "The toy rocket looks a lot like a can of ham, but up it floats, riding what the salesman calls “space waves.” Colonel “Biff” Hawton is far too sophisticated to be amazed. He’s just hanging around the toy display until he works out the trick.",
+    "words": 1881,
+    "lang": "en",
+    "source": "standard-ebooks",
+    "source_url": "https://standardebooks.org/ebooks/harry-harrison/short-fiction",
+    "free_in": "US",
+    "path": "story/toy-shop.xhtml"
   },
   {
     "slug": "ukridges-accident-syndicate",

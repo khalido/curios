@@ -54,7 +54,7 @@ The build picks up every `*.jsonl` in `tv/` automatically. A `movie/` and `book/
 
 | File | Rows | Used by build? | Description |
 | --- | ---: | --- | --- |
-| [`story/picks.json`](story/picks.json), [`poem/picks.json`](poem/picks.json) | 157, 139 | ✅ | Where each piece's text lives: [Standard Ebooks](https://standardebooks.org/)' git repos at a pinned commit, Project Gutenberg, Wikisource at a pinned revision, or our own translation. Kept by hand. |
+| [`story/picks.json`](story/picks.json), [`poem/picks.json`](poem/picks.json) | 169, 139 | ✅ | Where each piece's text lives: [Standard Ebooks](https://standardebooks.org/)' git repos at a pinned commit, Project Gutenberg, Wikisource at a pinned revision, or our own translation. Kept by hand. |
 | `*/text/*.xhtml`, `*/texts.json` | one per pick | ✅ | The texts themselves, from `src/fetch_texts.py`. |
 | `*/ratings.json` | one per pick | ✅ | Age, content notes and a one-line hook, from `src/rate_texts.py`. |
 | `*/tags.json` | one per pick | ✅ | Jev's probability for every category and tag, from `src/tag_texts.py`. |

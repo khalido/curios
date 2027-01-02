@@ -197,6 +197,17 @@
     "prompt": "ac848f58d31c",
     "text": "6957536ee8f1"
   },
+  "from-beyond": {
+    "blurb": "Ten weeks ago, Crawford Tillinghast threw his best friend out of the house. Now a scrawled, muddled note orders the friend back. Tillinghast has wasted to a trembling wreck, the servants are gone, and he won’t have the electric lights on.",
+    "jev": {
+      "spoils": 0.13,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "8ebd11b82282"
+  },
   "gentlemen-and-players": {
     "blurb": "Raffles is a brilliant slow bowler who would burn his bats if cricket weren’t such good cover for burglary. Now he has lied his friend Bunny, no cricketer at all, into a week of matches at a very grand house.",
     "jev": {
@@ -218,6 +229,17 @@
     "model": "vercel:anthropic/claude-sonnet-5.6",
     "prompt": "ac848f58d31c",
     "text": "bfa5e3b5aba1"
+  },
+  "hall-of-mirrors": {
+    "blurb": "A second ago you were lounging in swim trunks beside your fiancée on a sunny Beverly Hills patio. Now you’re standing in a dark closet without a stitch on. Outside it is a room you’ve never seen, and a letter with your name on it.",
+    "jev": {
+      "spoils": 0.16,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "40772bb3a97e"
   },
   "he-walked-around-the-horses": {
     "blurb": "Prussia, 1809. An English diplomat walks around his horses to look at the other side. Now his coach is a farm wagon with a wheel off, and the innkeeper is a different man, who swears he has never seen him before.",
@@ -516,6 +538,17 @@
     "prompt": "ac848f58d31c",
     "text": "88f48e1570c2"
   },
+  "pictures-dont-lie": {
+    "blurb": "Reporters, TV crews and a Senator with a memorized speech are waiting at a rainy airfield for the first alien spaceship ever to land. A tired young radio decoder invited it, more or less. He sent the crew a Disney film, and they wanted an encore.",
+    "jev": {
+      "spoils": 0.12,
+      "true": 0.85
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "c690e5af221e"
+  },
   "rikki-tikki-tavi": {
     "blurb": "A half-drowned mongoose moves into a family’s bungalow in India and promptly sticks his nose in the ink, then burns it on a cigar. The garden looks like splendid hunting. But the tailorbirds are crying, because of someone called Nag.",
     "jev": {
@@ -549,6 +582,17 @@
     "prompt": "ac848f58d31c",
     "text": "9a67610ee0a6"
   },
+  "seven-day-terror": {
+    "blurb": "Nine-year-old Clarence Willoughby has built a “disappearer” out of a beer can and two pieces of red cardboard. His mother, who has to admire his foresight, suggests he try it on Blanche Manners’ cat.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "0270e93051f5"
+  },
   "silver-blaze": {
     "blurb": "Someone put opium in the stable lad’s curried mutton. By morning the favourite for the Wessex Cup was missing, his trainer lay dead on Dartmoor, and all England was talking about it except Sherlock Holmes, who wasn’t saying a word.",
     "jev": {
@@ -573,6 +617,17 @@
     "model": "vercel:anthropic/claude-sonnet-5.6",
     "prompt": "ac848f58d31c",
     "text": "a4805afc6e4b"
+  },
+  "sultanas-dream": {
+    "blurb": "The women in the street say Sultana looks “very mannish”. By this they mean shy and timid. She only stepped out for a stroll with a friend, it’s somehow broad daylight, and where are all the men?",
+    "jev": {
+      "spoils": 0.16,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "c63b42743461"
   },
   "the-1-000-000-bank-note": {
     "blurb": "A starving young American is trying to sneak a muddy, once-bitten pear out of a London gutter when two old gentlemen call him indoors and hand him an envelope. Inside is a single banknote for a million pounds. He’d better ask for change.",
@@ -694,6 +749,17 @@
     "model": "vercel:anthropic/claude-sonnet-5.6",
     "prompt": "ac848f58d31c",
     "text": "fcc8bd37263e"
+  },
+  "the-big-trip-up-yonder": {
+    "blurb": "Gramps Ford, 172, has been bringing up his own death about once a day for fifty years. His huge family, crammed into his New York apartment and sleeping on mattresses in the hall, is trying very hard to stay in his will.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.85
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "7c1976b2e250"
   },
   "the-blue-cross": {
     "blurb": "The head of the Paris police has come to London to catch a giant of a thief. So far he has found salt in the sugar basin, sugar in the saltcellars and, up the wall, soup thrown by a clergyman.",
@@ -984,6 +1050,17 @@
     "prompt": "ac848f58d31c",
     "text": "2978fab5c406"
   },
+  "the-hanging-stranger": {
+    "blurb": "Something is hanging from the lamppost in Pikeville’s little town park, and it isn’t a dummy. Ed Loyce, who spent the day digging in his basement, wants the police. The man from the shoe shop says sure, he saw it hours ago, when he went out for coffee.",
+    "jev": {
+      "spoils": 0.14,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "2dc7fbecf32f"
+  },
   "the-happy-prince": {
     "blurb": "Six weeks behind his friends, thanks to a romance with a Reed, a Swallow on his way to Egypt beds down between the feet of a golden statue. There isn’t a cloud in the sky. Something keeps dripping on him.",
     "jev": {
@@ -1005,6 +1082,17 @@
     "model": "vercel:anthropic/claude-sonnet-5.6",
     "prompt": "ac848f58d31c",
     "text": "6a415dca59e7"
+  },
+  "the-holes-around-mars": {
+    "blurb": "The first man to step onto Mars promptly trips and lands on his pants. In front of him sits a rock with a perfectly round hole through it. Worse, for his crew, Hugh Allenby is a man who loves puns.",
+    "jev": {
+      "spoils": 0.1,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "59b85786ef54"
   },
   "the-interlopers": {
     "blurb": "Two families have spent three generations fighting over a steep strip of forest that isn’t even much good for hunting. Tonight, in a howling winter wind, Ulrich von Gradwitz is out there with a rifle, looking for his neighbour.",
@@ -1270,6 +1358,17 @@
     "prompt": "ac848f58d31c",
     "text": "32151cbc3132"
   },
+  "the-night-wire": {
+    "blurb": "Past three in the morning, high up in a skyscraper, the news is slow. Still, John Morgan is typing on two machines at once, and one keeps bringing word of a heavy fog in a town called “Xebico.” His boss has never heard of it.",
+    "jev": {
+      "spoils": 0.12,
+      "true": 0.86
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "8d5a980123e8"
+  },
   "the-notorious-jumping-frog-of-calaveras-county": {
     "blurb": "Ask old Simon Wheeler one polite question about a minister named Smiley, and he’ll trap you in a corner with his chair. Then he’ll start on a different Smiley, a man who would bet on which of two birds would leave a fence first.",
     "jev": {
@@ -1435,6 +1534,17 @@
     "prompt": "ac848f58d31c",
     "text": "e67896afcc7f"
   },
+  "the-snowball-effect": {
+    "blurb": "“What is sociology good for?” A university president who needs money wants an answer, or Professor Caswell’s department is in trouble. The professor, who looks ready to throw a book at him, asks for six months.",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.87
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "13112630cf14"
+  },
   "the-spiders-thread": {
     "blurb": "Far below the lotus pond in Paradise lies Hell, and one morning the Buddha looks down through the water. There squirms Kandata, a great robber with exactly one good deed to his name: he once decided not to step on a spider.",
     "jev": {
@@ -1477,7 +1587,7 @@
     "problems": [],
     "model": "vercel:anthropic/claude-sonnet-5.6",
     "prompt": "ac848f58d31c",
-    "text": "6a905044fe68"
+    "text": "cd7776706761"
   },
   "the-story-of-ali-cogia": {
     "blurb": "Before setting off for Mecca, Ali Cogia hides a thousand gold pieces in a vase, fills it up with olives and leaves it with a friend. He mentions only the olives. Seven years later, the friend’s wife says she rather fancies some.",
@@ -1622,6 +1732,17 @@
     "prompt": "ac848f58d31c",
     "text": "192ed7c456cb"
   },
+  "tony-and-the-beetles": {
+    "blurb": "Dad is swearing at the speaker over the sink: the war against the “beetles” is going badly. Ten-year-old Tony straps on his helmet anyway and heads into town, where his friends, who have claws and shells, are helping him build a model spaceport.",
+    "jev": {
+      "spoils": 0.15,
+      "true": 0.85
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "d0b412b11164"
+  },
   "toomai-of-the-elephants": {
     "blurb": "Ten-year-old Little Toomai can call a huge old elephant a “fat old pig” and get away with it. But when may he help catch wild ones? Only after he has seen the elephants dance, says the chief catcher, which is a grown-up joke for never.",
     "jev": {
@@ -1632,6 +1753,17 @@
     "model": "vercel:anthropic/claude-sonnet-5.6",
     "prompt": "ac848f58d31c",
     "text": "5bbfb039096a"
+  },
+  "toy-shop": {
+    "blurb": "The toy rocket looks a lot like a can of ham, but up it floats, riding what the salesman calls “space waves.” Colonel “Biff” Hawton is far too sophisticated to be amazed. He’s just hanging around the toy display until he works out the trick.",
+    "jev": {
+      "spoils": 0.19,
+      "true": 0.78
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "176645c0a5b0"
   },
   "ukridges-accident-syndicate": {
     "blurb": "A weekly paper has paid a man five pounds for spraining his ankle. Ukridge, broke as usual, sees the possibilities at once: he and his friends will subscribe to every such paper going, draw lots, and send one lucky fellow out to break his leg.",

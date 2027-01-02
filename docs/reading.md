@@ -23,7 +23,7 @@ One XHTML file per piece, with everything about the piece in JSON beside it. An 
 | --- | --- | --- |
 | Standard Ebooks | XHTML, one file per story, at a pinned commit | cuts out the piece and keeps its markup |
 | Project Gutenberg | plain text, not pinned | cuts from the pick's `first` line to its `last`, then rebuilds paragraphs, italics, verse and breaks |
-| Wikisource | HTML, at a pinned revision | reads it only when every scanned page has been proofread twice |
+| Wikisource | HTML, at a pinned revision | reads it only when every scanned page has been proofread twice. A page with no scan needs `compared_with`, another copy it matches word for word. For *Sultana's Dream*, the only one, that is the Penn Libraries page Wikisource copied, so a slip of Penn's would pass: nobody has checked it against a 1905 printing |
 | our translations | markdown in `sources/story/<author>/`, original beside it | converts to XHTML with linked notes |
 
 The fragments are committed, and the build copies them to `dist/`. That keeps the offline-build rule, and fixes the Gutenberg texts, which can change under us.
@@ -59,6 +59,10 @@ Tags answer "something funny" or "something spooky". Length isn't a tag, because
 Left out on purpose: Poe's *The Gold-Bug* (slurs throughout) and Doyle's *The Dancing Men* (can't be followed without its pictures).
 
 Cut early on 2 Jan 2027 after Gemini Neon's review, with KO's OK: *The Young Immigrunts*, *How the Camel Got His Hump*, *The Celestial Omnibus*, *Project Mastodon*, and four long poems (*The Forsaken Merman*, *A Song About Myself*, *The King's Breakfast*, *The Wreck of the Hesperus*). Neon also suggested Hughes Mearns's *Antigonish*, but Gutenberg doesn't have it.
+
+Science fiction added on 2 Jan 2027, eight stories, after reading 26 in full. The magazine ones are free because nobody renewed them: Gutenberg and Standard Ebooks check that. Printer's errors in the magazine stay ("sixth months" in *The Big Trip Up Yonder*, "winding lamp" for "ramp" in *The Holes Around Mars*). Left out: Vonnegut's *2 B R 0 2 B* (murder and suicide), Leiber's *A Bad Day for Sales* (burnt bodies after a nuclear strike), Laumer's *Doorstep* (an alien child is killed), MacLean's *The Carnivore* (good, but 13+), and several that were only slight.
+
+Four more the same day for teenagers who like *The Hunger Games* and *Stranger Things*, after reading 13: *The Hanging Stranger* (`mature`, 14+, for its violence), *The Night Wire*, *From Beyond* and *Tony and the Beetles*. H. F. Arnold's `died` is `null` on purpose: the 1963 date found online belongs to another Henry Arnold, and [the blog that made the match has withdrawn it](https://tellersofweirdtales.blogspot.com/2018/12/hf-arnold-1902-1963.html). "partly turned, away" in *The Hanging Stranger* is as Standard Ebooks has it. Good but left out: *Second Variety* (long, bloody, 14+). Hugo Gernsback has only a novel on Gutenberg.
 
 ## blurbs
 

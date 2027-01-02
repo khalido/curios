@@ -287,20 +287,20 @@
     }
   },
   "story": {
-    "total_entries": 157,
-    "total_words": 802128,
+    "total_entries": 169,
+    "total_words": 848683,
     "rating_breakdown": {
-      "family": 137,
-      "kids": 17,
-      "mature": 3
+      "family": 147,
+      "kids": 18,
+      "mature": 4
     },
     "category_breakdown": {
       "comedy": 52,
+      "scifi": 30,
       "mystery": 30,
       "drama": 21,
-      "scifi": 19,
       "fantasy": 18,
-      "spooky": 10,
+      "spooky": 11,
       "adventure": 7
     }
   },
