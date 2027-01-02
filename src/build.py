@@ -10,6 +10,8 @@ Each dataset has its own pipeline:
   - puzzle      → dist/puzzles.json        (flat, src/flat.py)
   - fact        → dist/facts.json          (flat, src/flat.py)
   - idea        → dist/ideas.json          (flat, src/flat.py)
+  - story       → dist/stories.json        (flat index + dist/story/*.xhtml, src/reading.py)
+  - poem        → dist/poems.json          (flat index + dist/poem/*.xhtml, src/reading.py)
 
 `dist/stats.json` aggregates coverage and counts for every type.
 
@@ -26,10 +28,11 @@ import sys
 import clock
 import flat
 import on_this_day
+import reading
 from common import DIST_DIR, write_json
 
 FLAT_TYPES = list(flat.TYPES)  # tv, movie, book, comic, puzzle, fact, idea
-ALL_TYPES = ["clock", "on-this-day", *FLAT_TYPES]
+ALL_TYPES = ["clock", "on-this-day", *FLAT_TYPES, *reading.KINDS]
 
 RAW_BASE = "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/"
 
@@ -59,6 +62,14 @@ CATALOG = {
         "shape": "flat",
         "description": "Foundational math and cross-domain polymath ideas, with Socratic prompts and curated explainers.",
     },
+    "story": {
+        "shape": "flat",
+        "description": "Short stories with age, content notes and a blurb. Free in the US or Pakistan: see `free_in`. Full text in story/<slug>.xhtml, styles in reading.css.",
+    },
+    "poem": {
+        "shape": "flat",
+        "description": "Public-domain poems with a short note. Plain text in the index, typeset in poem/<slug>.xhtml, styles in reading.css.",
+    },
 }
 
 
@@ -83,6 +94,9 @@ def build_index(all_stats: dict) -> dict:
                 on_this_day.REQUIRED,
                 on_this_day.TEXT_FIELD,
             )
+        elif t in reading.KINDS:
+            cfg = reading.KINDS[t]
+            filename, required, text = cfg["output"], cfg["required"], cfg["text"]
         else:
             cfg = flat.TYPES[t]
             filename, required, text = cfg["output"], cfg["required"], cfg["text"]
@@ -161,6 +175,8 @@ def main() -> None:
                 clock.verify()
             elif t == "on-this-day":
                 on_this_day.verify()
+            elif t in reading.KINDS:
+                reading.verify(t)
             else:
                 flat.verify(t)
         return
@@ -174,6 +190,10 @@ def main() -> None:
             st = on_this_day.build()
             if st is not None:
                 all_stats["on-this-day"] = st
+        elif t in reading.KINDS:
+            st = reading.build(t)
+            if st is not None:
+                all_stats[t] = st
         else:
             st = flat.build(t)
             if st is not None:

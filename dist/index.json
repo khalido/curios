@@ -238,6 +238,91 @@
         ],
         "text": "summary"
       }
+    },
+    "story": {
+      "file": "stories.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/stories.json",
+      "shape": "flat",
+      "description": "Short stories with age, content notes and a blurb. Free in the US or Pakistan: see `free_in`. Full text in story/<slug>.xhtml, styles in reading.css.",
+      "total_entries": 157,
+      "rating_breakdown": {
+        "family": 137,
+        "kids": 17,
+        "mature": 3
+      },
+      "category_breakdown": {
+        "comedy": 52,
+        "mystery": 30,
+        "drama": 21,
+        "scifi": 19,
+        "fantasy": 18,
+        "spooky": 10,
+        "adventure": 7
+      },
+      "fields": {
+        "required": [
+          "slug",
+          "title",
+          "author",
+          "category",
+          "tags",
+          "rating",
+          "age_from",
+          "content_notes",
+          "hook",
+          "words",
+          "lang",
+          "source",
+          "source_url",
+          "free_in",
+          "path",
+          "blurb"
+        ],
+        "text": "path"
+      }
+    },
+    "poem": {
+      "file": "poems.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/poems.json",
+      "shape": "flat",
+      "description": "Public-domain poems with a short note. Plain text in the index, typeset in poem/<slug>.xhtml, styles in reading.css.",
+      "total_entries": 139,
+      "rating_breakdown": {
+        "kids": 77,
+        "family": 60,
+        "mature": 2
+      },
+      "category_breakdown": {
+        "ideas": 50,
+        "story": 21,
+        "nature": 18,
+        "funny": 14,
+        "loss": 13,
+        "love": 13,
+        "spooky": 10
+      },
+      "fields": {
+        "required": [
+          "slug",
+          "title",
+          "author",
+          "category",
+          "tags",
+          "rating",
+          "age_from",
+          "content_notes",
+          "hook",
+          "words",
+          "lang",
+          "source",
+          "source_url",
+          "free_in",
+          "path",
+          "lines",
+          "text"
+        ],
+        "text": "text"
+      }
     }
   },
   "companions": {

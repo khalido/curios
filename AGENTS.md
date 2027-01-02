@@ -4,7 +4,7 @@
 
 A curated library of content datasets for dashboards, kiosks, and daily briefs. Each dataset is a plain JSON file in `dist/` — anyone can grab one and wire it in. No accounts, no API.
 
-Eight datasets are built today: `clock`, `on-this-day`, `tv`, `book`, `comic`, `puzzle`, `fact`, and `idea`. Only `movie` is still unsourced. The clock dataset is the original and most mature.
+Ten datasets are built today: `clock`, `on-this-day`, `tv`, `book`, `comic`, `puzzle`, `fact`, `idea`, `story`, and `poem`. Only `movie` is still unsourced. The clock dataset is the original and most mature.
 
 ## the datasets
 
@@ -19,6 +19,8 @@ Eight datasets are built today: `clock`, `on-this-day`, `tv`, `book`, `comic`, `
 | puzzle | `dist/puzzles.json` | `[entry]` flat array | 164 entries (51 Gutenberg + 88 classics + 25 Fermi; 6 categories, all with Socratic `hint`, `answer`, `source_url`) |
 | fact | `dist/facts.json` | `[entry]` flat array | 152 entries across 10 topics, all ≤140 chars with verified `source_url` |
 | idea | `dist/ideas.json` | `[entry]` flat array | 90 foundational polymath ideas (`math`, `physics`, `computing`, `systems`, `biology`, `economics`), all ≤140-char `summary` + `shows_up_in`, `socratic_prompt`, `try_it`, and verified explainer `source_url` |
+| story | `dist/stories.json` + `dist/story/*.xhtml` | `[entry]` index, one XHTML file per story | 157 short stories with full text, a blurb, age and content notes; 5 in our own translation |
+| poem | `dist/poems.json` + `dist/poem/*.xhtml` | `[entry]` index, one XHTML file per poem | 139 poems with full text, each with a short note to print after it |
 
 `book` is general, non-time-keyed book quotes — distinct from `clock`, which is literary quotes that happen to mention a time. `dist/books.json` is separate again: Open Library *metadata* enriching the clock dataset, not a quote set.
 
@@ -33,11 +35,20 @@ src/
   clock.py        the clock pipeline (minute-keyed, its own shape)
   on_this_day.py  the on-this-day pipeline (calendar-keyed MM-DD → [entries])
   flat.py         the flat-array pipeline (tv, comic, movie, book, puzzle, fact, idea)
+  reading.py      the stories and poems pipeline (index + one XHTML file per piece)
   common.py       shared helpers — clean_text, ratings, write_json, paths
   enrich_books.py Open Library + Wikipedia enrichment for the clock dataset (`dist/books.json`)
   enrich_authors.py Open Library + Wikipedia enrichment for clock authors (`dist/authors.json`)
   judge.py        Jev decision-model triage wrapper around `ko decide`
   check_urls.py   out-of-band HTTP link checker for `dist/*.json`
+  fetch_texts.py  fetches the picked short stories and poems as clean XHTML (out of band)
+  reading_tools.py what the next four scripts share: the `ko` call, prompt hashes, plain text
+  rate_texts.py   rates them for age and content with two models via `ko` (out of band)
+  tag_texts.py    suggests a category and up to three tags for each, with Jev (out of band)
+  blurb_stories.py writes the short blurb printed before a story, checked for spoilers (out of band)
+  note_poems.py   writes the short note printed after a poem, checked against its source (out of band)
+  translations.py lists our own translations and flags stale ones
+  reading.css     styles for the fragments, for whoever builds the book
   wayback.py      scraper helper — fetch a page via the Wayback Machine
   fetch_*.py      one-off scrapers (fetch_bluey, fetch_calvin_hobbes, fetch_on_this_day, fetch_gutenberg, ...) —
                   each fetches + parses a source into a sources/<type>/
@@ -52,11 +63,13 @@ sources/
   puzzle/         one file per canonical category + fermi.jsonl
   fact/           one file per canonical topic (space, animals, ocean, body,
                   science, inventions, history, words, australia, ai)
+  story/, poem/   picks.json (by hand), text/*.xhtml + texts.json, ratings.json, tags.json, blurbs.json / notes.json (docs/reading.md)
+                  story/<author>/ holds the originals beside our translations
   idea/           one file per domain (math, physics, computing, systems, biology, economics)
                   (movie/ gets created when first sourced)
 decisions/        Jev question configs (`<type>.json`) and stored probability logs (`<type>-judgments.jsonl`)
-prompts/          checked-in generation prompts (`book-popover.md`, `author-popover.md`, `on-this-day.md`, `puzzle-hint.md`, `idea.md`)
-web/              zero-build static viewer (`index.html`), deployed to GitHub Pages with `dist/*.json`
+prompts/          checked-in generation prompts (`book-popover.md`, `author-popover.md`, `on-this-day.md`, `puzzle-hint.md`, `idea.md`, `reading-rating.md`, `story-blurb.md`, `poem-note.md`, `translate.md`, `translate-urdu.md`, `translate-japanese.md`)
+web/              zero-build static viewer (`index.html`), deployed to GitHub Pages with `dist/`
 .github/workflows/ verify.yml (build verify + determinism + monthly link check; no ruff on GH), pages.yml (GH Pages deploy)
 dist/             all outputs, plus a README.md documenting each file's schema
 docs/             internal design notes, not user-facing
@@ -101,6 +114,8 @@ Every entry, every dataset, carries `rating`, `lang`, `source`. Quote datasets (
 
 **puzzle / fact / idea** — flat, same machinery. puzzle requires `question, category, difficulty, rating, source, source_url` (`hint`, `answer`, and `tags` optional — all 164 current entries ship both a Socratic `hint` and an `answer`; `max_length: 600`, `receipt_limit: 320`). `category` is one of six canonical buckets (`logic, math, science, spatial, riddle, wordplay`); the finer label goes in `tags`. `difficulty` is `easy`/`medium`/`hard` (`DIFFICULTY_ORDER` in `common.py`) — orthogonal to `rating`. fact requires `fact, category, rating, source, source_url` (`category` validated against `FACT_CATEGORIES`; `max_length: 200`, `receipt_limit: 140`). idea requires `name, summary, shows_up_in, socratic_prompt, explainer_title, explainer_type, category, difficulty, rating, source, source_url` (`try_it` optional; `category` validated against `IDEA_CATEGORIES`; `explainer_type` in `interactive|video|article`; `max_length: 200`, `receipt_limit: 140`).
 
+**story / poem** — a flat index, with the text in one XHTML file per piece at `path`. Required fields are `KINDS` in `reading.py`. Stories carry a `blurb` to print before them, poems their plain `text`, `lines` and, where there is a good one, a `note` to print after. Slugs are permanent. See [`docs/reading.md`](docs/reading.md).
+
 Entries are flat — no `{meta, payload}` envelope. The shared fields and type-specific fields sit at the same level, which keeps parsing trivial on constrained consumers (Pi Pico etc.); the envelope's only real win — a uniform `type` discriminator — is moot when each `dist/` file is type-homogeneous. Per-type config (required fields, primary text field, output filename, sort key) is the `TYPES` dict in `flat.py`. The full per-file schema with examples is [`dist/README.md`](dist/README.md) — keep that in sync when a schema changes.
 
 ## build commands
@@ -139,7 +154,7 @@ Scrapers may use dependencies the build can't — they live in the `scrape` depe
 
 ## conventions
 
-- The build core (`build.py`, `clock.py`, `on_this_day.py`, `flat.py`, `common.py`) is stdlib-only — it reads committed snapshots, never the network for flat or calendar datasets. The clock fetch uses `urllib`. Scrapers and `enrich_books.py` may take deps; add via `uv add` (`--group scrape` for scrapers).
+- The build core (`build.py`, `clock.py`, `on_this_day.py`, `flat.py`, `reading.py`, `common.py`) is stdlib-only — it reads committed snapshots, never the network for flat or calendar datasets. The clock fetch uses `urllib`. Scrapers and `enrich_books.py` may take deps; add via `uv add` (`--group scrape` for scrapers).
 - Out-of-band curation and judging can use the local `ko` CLI (`ko fetch`, `ko llm`, `ko decide`). Keep `ko` calls out of the build core.
 - Snapshots in `sources/` are committed so the build reproduces offline.
 - Outputs stay deterministic and sorted.
@@ -166,4 +181,5 @@ Don't bake selection (by-minute / by-day) into any dataset — that's a consumer
 - [`docs/enrichment.md`](docs/enrichment.md) — Open Library book enrichment, design decisions.
 - [`docs/themed-quotes.md`](docs/themed-quotes.md) — original design draft for the non-clock datasets; mostly superseded now that the flat pipeline is built.
 - [`docs/book-quotes.md`](docs/book-quotes.md) — "guess the book" book-quotes design note (ideation/parked): public-domain sourcing, the `sources/book/sources.json` registry, and the cheap LLM-proposes-human-curates workflow.
+- [`docs/reading.md`](docs/reading.md) — short stories and poems for the Kindle: sources, copyright, ratings, blurbs, notes, our translations.
 - [`sources/README.md`](sources/README.md) — what's in `sources/` and where each snapshot comes from.

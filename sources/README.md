@@ -50,6 +50,20 @@ The build picks up every `*.jsonl` in `tv/` automatically. A `movie/` and `book/
 | [`wodehouse.jsonl`](book/wodehouse.jsonl) | 49 | ✅ | Verbatim quotes from 6 pre-1928 P.G. Wodehouse Jeeves, Psmith, and Blandings books, verified against Gutenberg plain text and vetted by Jev (`decisions/book.json`). |
 | [`classics.jsonl`](book/classics.jsonl) | 52 | ✅ | Verbatim quotes from 7 public-domain classics (*Alice*, *Wind in the Willows*, *Treasure Island*, *Sherlock Holmes*, *Pride and Prejudice*, *Importance of Being Earnest*, *Around the World in Eighty Days*). |
 
+## story/ and poem/
+
+| File | Rows | Used by build? | Description |
+| --- | ---: | --- | --- |
+| [`story/picks.json`](story/picks.json), [`poem/picks.json`](poem/picks.json) | 157, 139 | ✅ | Where each piece's text lives: [Standard Ebooks](https://standardebooks.org/)' git repos at a pinned commit, Project Gutenberg, Wikisource at a pinned revision, or our own translation. Kept by hand. |
+| `*/text/*.xhtml`, `*/texts.json` | one per pick | ✅ | The texts themselves, from `src/fetch_texts.py`. |
+| `*/ratings.json` | one per pick | ✅ | Age, content notes and a one-line hook, from `src/rate_texts.py`. |
+| `*/tags.json` | one per pick | ✅ | Jev's probability for every category and tag, from `src/tag_texts.py`. |
+| `story/blurbs.json` | one per story | ✅ | The blurb printed before a story, from `src/blurb_stories.py`. |
+| `poem/notes.json` | one per poem | ✅ | The note printed after a poem, with the quote behind each fact, from `src/note_poems.py`. |
+| [`story/manto/`](story/manto/), [`story/chughtai/`](story/chughtai/), [`story/miyazawa/`](story/miyazawa/) | 5 stories | via `text/` | Originals (`.ur.md`, `.ja.md`) from Urdu Wikisource and Aozora Bunko, our English (`.en.md`) and another model's check of it (`.check.md`). Listed by `src/translations.py`. |
+
+Design and copyright notes: [`docs/reading.md`](../docs/reading.md).
+
 ## puzzle/
 
 One file per canonical `category`. The build globs every `*.jsonl` here regardless of filename, validates `category` against `PUZZLE_CATEGORIES`, enforces `source_url` and `max_length: 600`, and records receipt-fit counts (≤320 chars) in `dist/stats.json`.

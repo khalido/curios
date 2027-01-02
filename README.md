@@ -23,6 +23,8 @@ Swap the filename for any built file in the table below.
 | puzzle | [`dist/puzzles.json`](dist/puzzles.json) | `[entry, ...]` | 164 puzzles, riddles, and 25 Fermi estimations across six categories, each with a `difficulty`, non-spoiler `hint`, `answer`, and `source_url`. |
 | fact | [`dist/facts.json`](dist/facts.json) | `[entry, ...]` | 152 short verified facts across ten topics, each under 140 characters with a primary `source_url`. |
 | idea | [`dist/ideas.json`](dist/ideas.json) | `[entry, ...]` | 90 foundational math and cross-domain polymath ideas (`math`, `physics`, `computing`, `systems`, `biology`, `economics`), each with cross-domain bridges, a Socratic prompt, a mini experiment, and a curated explainer URL. |
+| story | [`dist/stories.json`](dist/stories.json) | `[entry, ...]` | 157 short stories in full, each with a blurb, an age, content notes and tags. The text is in `dist/story/<slug>.xhtml`, ready to drop into an EPUB. Five are in our own translation from Urdu and Japanese. |
+| poem | [`dist/poems.json`](dist/poems.json) | `[entry, ...]` | 139 poems in full, each with a short note to read after it. |
 
 Discover everything programmatically from [`dist/index.json`](dist/index.json) — a machine-readable catalog of the built datasets (filename, fetch URL, shape, fields, counts, `schema_version`). Per-dataset build metrics (coverage, per-source breakdowns) live in [`dist/stats.json`](dist/stats.json); the full per-file schema with examples is in [`dist/README.md`](dist/README.md).
 
@@ -270,10 +272,10 @@ Each dataset is built from snapshots committed under [`sources/`](sources/), so 
 
 ## static preview (github pages)
 
-[`web/index.html`](web/index.html) is a zero-build static browser for every dataset in `dist/` (live literary clock with book/author popovers, On This Day, Puzzles with progressive hints, Ideas, Guess the Book, Facts, and Catalog). Preview locally with `uv run python -m http.server` and open `http://localhost:8000/web/`. `.github/workflows/pages.yml` deploys `web/` + `dist/*.json` automatically to GitHub Pages on push to `main`.
+[`web/index.html`](web/index.html) is a zero-build static browser for every dataset in `dist/` (live literary clock with book/author popovers, On This Day, Puzzles with progressive hints, Ideas, Guess the Book, Facts, and Catalog). Preview locally with `uv run python -m http.server` and open `http://localhost:8000/web/`. `.github/workflows/pages.yml` deploys `web/` + `dist/` automatically to GitHub Pages on push to `main`.
 
 Full provenance and how to add a source: [`sources/README.md`](sources/README.md), [`docs/sources.md`](docs/sources.md), [`docs/build-notes.md`](docs/build-notes.md).
 
 ## license
 
-Code is MIT. Quote excerpts are short fragments of copyrighted works used as dataset annotations — see each upstream source for its own sourcing context.
+Code is MIT. Stories and poems are full texts that are in the US public domain (`free_in: "US"`), or free in Pakistan with an unclear US status (`"PK"`, four stories): check your own country's rules. Quote excerpts are short fragments of copyrighted works used as dataset annotations — see each upstream source for its own sourcing context.

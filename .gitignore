@@ -10,3 +10,6 @@ __pycache__/
 # Working artifact — list of books we couldn't enrich on the latest run.
 # Reproducible from a fresh sweep; not a committed output.
 dist/books_misses.txt
+
+# Pages fetched by src/fetch_texts.py
+.cache/

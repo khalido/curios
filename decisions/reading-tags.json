@@ -1,0 +1,100 @@
+{
+  "type": "reading-tags",
+  "model": "jev",
+  "max_tags": 3,
+  "tag_at_or_above": 0.7,
+  "category": {
+    "story": {
+      "question": "Which shelf would a bookshop put this story on?",
+      "options": {
+        "comedy": "written mainly to be funny",
+        "mystery": "a crime or puzzle that someone works out",
+        "scifi": "an invention or science or the future or another world drives the plot",
+        "spooky": "written mainly to scare or unsettle: a ghost or curse or haunting or creeping horror",
+        "fantasy": "magic or talking animals or impossible things treated as real and not scary",
+        "adventure": "danger and action in the real world",
+        "drama": "ordinary life and feelings in the real world"
+      }
+    },
+    "poem": {
+      "question": "Which one best describes this poem?",
+      "options": {
+        "funny": "written mainly to be funny or nonsense",
+        "story": "tells a serious or exciting story with events in order",
+        "nature": "mainly about weather or seasons or animals or a landscape",
+        "love": "mainly about loving someone",
+        "loss": "mainly about death or grief or war dead",
+        "spooky": "mainly eerie or ghostly",
+        "ideas": "mainly about how to live or what life means or who the speaker is"
+      }
+    }
+  },
+  "tags": {
+    "question": "Is this a main part of the piece, so a reader would mention it when describing the piece to a friend?",
+    "options": {
+      "animals": "a real or talking animal is a main character or the actual subject; not a comparison or a brief mention",
+      "childhood": "a child is the main character or childhood is the subject",
+      "family": "parents and children or brothers and sisters matter most",
+      "friendship": "a friendship is at the centre",
+      "love": "romantic love drives it",
+      "school": "set at a school or about teachers and pupils",
+      "crime": "a theft or murder or swindle is at the centre",
+      "clever-trick": "someone wins by outwitting another person",
+      "magic": "spells or wishes or enchanted things",
+      "space": "other planets or space travel or aliens",
+      "machines": "an invention or robot or vehicle is at the centre",
+      "sea": "ships or sailors or the sea",
+      "war": "soldiers or battle or its aftermath",
+      "sport": "a game or race or contest",
+      "money": "being rich or poor or chasing money",
+      "nature": "weather or seasons or wild places are the actual subject; not only the setting or a comparison",
+      "courage": "someone is brave when it is hard",
+      "freedom": "slavery or empire or injustice and wanting to be free",
+      "twist": "famous for a last-minute surprise that changes the meaning of the whole story; not just a solved case or a neat ending",
+      "sad": "likely to leave a reader sad",
+      "wonder": "amazement at the world or the universe",
+      "home": "a loved place or being homesick",
+      "death": "someone dies or death itself is the subject",
+      "funny": "witty or comic enough to make a reader laugh",
+      "spooky": "supernatural or creepy and meant to give a shiver; not war or grief or real-life misery",
+      "grim": "real cruelty or despair with little comfort; war horror or suicide or murder told seriously",
+      "growing-old": "ageing or how quickly a life goes by"
+    }
+  },
+  "skip_for": {
+    "poem": [
+      "twist",
+      "school",
+      "space"
+    ]
+  },
+  "implied_by_category": {
+    "mystery": [
+      "crime"
+    ],
+    "comedy": [
+      "funny"
+    ],
+    "funny": [
+      "funny"
+    ],
+    "spooky": [
+      "spooky"
+    ],
+    "nature": [
+      "nature"
+    ],
+    "love": [
+      "love"
+    ],
+    "loss": [
+      "death",
+      "sad"
+    ]
+  },
+  "tag_fallback_at": 0.5,
+  "close_call_under": 0.15,
+  "cutoff_for": {
+    "twist": 0.9
+  }
+}

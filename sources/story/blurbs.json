@@ -1,0 +1,1735 @@
+{
+  "a-chameleon": {
+    "blurb": "In the market square, a goldsmith is holding up his bitten finger like “a flag of victory” and demanding damages. The accused is a trembling white puppy. Police Superintendent Otchumyelov, wearing his new overcoat, will not let this pass.",
+    "jev": {
+      "spoils": 0.1,
+      "true": 0.93
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "cc838b3d271b"
+  },
+  "a-martian-odyssey": {
+    "blurb": "After ten days missing on Mars, Jarvis is back aboard ship with a frostbitten nose and some explaining to do. His crewmates would especially like to hear about the “lunatic ant-heap” where they found him, and his pal, the freak ostrich.",
+    "jev": {
+      "spoils": 0.26,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "ed88594dbbde"
+  },
+  "a-pail-of-air": {
+    "blurb": "Pa only sent him out to scoop up another pail of air. Everyone on Earth is dead except the boy, Pa, Ma and little Sis, so there shouldn’t be a light moving from window to window in the building across the way.",
+    "jev": {
+      "spoils": 0.18,
+      "true": 0.67
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "12f526970fff"
+  },
+  "a-retrieved-reformation": {
+    "blurb": "Jimmy Valentine has served ten months of a four-year sentence, about seven more than he expected. The warden advises him to stop cracking safes. “Me?” says Jimmy, who has a lovely set of burglar’s tools waiting behind a wall panel.",
+    "jev": {
+      "spoils": 0.19,
+      "true": 0.72
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "16ee94a59510"
+  },
+  "a-scandal-in-bohemia": {
+    "blurb": "An unsigned note on pink paper warns Sherlock Holmes not to mind “if your visitor wear a mask.” Soon there are heavy steps on the stairs, and in walks a man about six and a half feet tall, in fur-trimmed boots, wearing one.",
+    "jev": {
+      "spoils": 0.04,
+      "true": 0.94
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "24515aebf1bf"
+  },
+  "a-school-story": {
+    "blurb": "Two men in a smoking-room are swapping schoolboy ghost stories: a square-toed footmark on the stairs, a thin voice among the bed-curtains saying, “Now we’re shut in.” Then one of them remembers something from his own school that he still can’t explain.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.93
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "72869c986b1b"
+  },
+  "a-tigers-skin": {
+    "blurb": "A circus tiger is loose, and a ragged tramp is hammering at the door of the Cauliflower, begging to be let in. The landlord, safely behind the bolt, would prefer him to run up the road and “draw it off.”",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.82
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "71531f5b15be"
+  },
+  "a-white-heron": {
+    "blurb": "The old cow has learned that if she stands perfectly still, her bell won’t ring. So Sylvia, a little girl who’s “afraid of folks,” is still out in the darkening woods one June evening when she hears a whistle. It isn’t a bird.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "d440e24546c6"
+  },
+  "after-twenty-years": {
+    "blurb": "The restaurant was torn down five years ago. That hasn’t stopped a man from out West waiting in the hardware store doorway that replaced it, on a wet New York night, for a friend he arranged to meet there twenty years ago.",
+    "jev": {
+      "spoils": 0.05,
+      "true": 0.96
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "c9d496303225"
+  },
+  "an-occurrence-at-owl-creek-bridge": {
+    "blurb": "A planter stands on a railroad bridge in northern Alabama with a rope around his neck. All that keeps his plank from tipping is the weight of one Yankee sergeant. Below, a piece of driftwood floats past, ever so slowly.",
+    "jev": {
+      "spoils": 0.15,
+      "true": 0.78
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "498a49d15fcd"
+  },
+  "arsene-lupin-in-prison": {
+    "blurb": "Baron Cahorn is politely asked to pack up his best paintings and furniture and send them, postage paid, to Arsène Lupin, who’ll otherwise collect them himself on 27 September. The Baron lives in a barred castle on a rock in the Seine. Lupin currently lives in prison.",
+    "jev": {
+      "spoils": 0.15,
+      "true": 0.83
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "eb4177147d2f"
+  },
+  "ask-a-foolish-question": {
+    "blurb": "Answerer knows everything and is eager to tell, provided he’s asked a legitimate question. On his little planet, he waits. An old biologist with a weak heart is on the way with two, and so is someone whose life’s work is gathering purple.",
+    "jev": {
+      "spoils": 0.13,
+      "true": 0.75
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "ea3ba9ef5af2"
+  },
+  "bertie-changes-his-mind": {
+    "blurb": "Mr. Wooster has decided that his life is empty, and that what it needs is three little nieces and the patter of tiny feet. Jeeves, his valet, who likes things exactly as they are, suggests a few days at Brighton.",
+    "jev": {
+      "spoils": 0.24,
+      "true": 0.85
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "7e08c2581a08"
+  },
+  "beyond-lies-the-wub": {
+    "blurb": "Peterson paid a native fifty cents for a wub, a huge, dirty, “very respected” pig. Now the spaceship is under way, Captain Franco is sending for the cook, and the wub suggests that they “talk of other matters.”",
+    "jev": {
+      "spoils": 0.15,
+      "true": 0.91
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "ea501cdafb5f"
+  },
+  "boys": {
+    "blurb": "Volodya is home for Christmas to shrieks, hugs and a barking dog. He has brought a school friend, Lentilov, who never smiles. Now Volodya, usually so merry, hardly speaks, except to inform his little sisters what people drink in California.",
+    "jev": {
+      "spoils": 0.18,
+      "true": 0.77
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "a4dbd326666d"
+  },
+  "chughtai-shatir-ki-biwi": {
+    "blurb": "Looking for betel nut for his paan, Mirza finds his rook in the saucer, chopped into three pieces. His wife, Khanum, bursts out laughing. His chess partner has been warning him about her for quite some time.",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "ee298ee3a61e"
+  },
+  "comrade-bingo": {
+    "blurb": "Bertie Wooster, happily home from New York, stops in Hyde Park to enjoy the Sunday speeches. Then a bearded revolutionary points at him, calls him a bloodsucker and bets he still hasn’t paid for his trousers.",
+    "jev": {
+      "spoils": 0.1,
+      "true": 0.85
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "23e9c7db97ff"
+  },
+  "cost-of-living": {
+    "blurb": "Avignon Electric’s finance man is at the door, and Carrin has just remembered the Automatic Bartender he bought from another company. It needs hiding. Carrin would also like to stop thinking about his neighbor Miller, who had every luxury going.",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.81
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "6957536ee8f1"
+  },
+  "gentlemen-and-players": {
+    "blurb": "Raffles is a brilliant slow bowler who would burn his bats if cricket weren’t such good cover for burglary. Now he has lied his friend Bunny, no cricketer at all, into a week of matches at a very grand house.",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "50dfeb8e5781"
+  },
+  "gertrude-the-governess-or-simple-seventeen": {
+    "blurb": "Wanted: a governess with Russian, Roumanian and mining engineering. Gertrude, an orphan whose father left her a book on mines, seems just the person. Meanwhile young Lord Ronald, ordered to marry a girl he has never seen, has leapt on his horse and “rode madly off in all directions.”",
+    "jev": {
+      "spoils": 0.16,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "bfa5e3b5aba1"
+  },
+  "he-walked-around-the-horses": {
+    "blurb": "Prussia, 1809. An English diplomat walks around his horses to look at the other side. Now his coach is a farm wagon with a wheel off, and the innkeeper is a different man, who swears he has never seen him before.",
+    "jev": {
+      "spoils": 0.14,
+      "true": 0.86
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "23f18d2305fe"
+  },
+  "hearts-and-hands": {
+    "blurb": "The only empty seat on the train out of Denver faces an elegant young woman. Two men take it, handcuffed together. One is rough and glum. The other, she notices with delight, is an old friend.",
+    "jev": {
+      "spoils": 0.2,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "4ea659b9dc90"
+  },
+  "honeysuckle-cottage": {
+    "blurb": "James Rodman writes murder mysteries and never, ever lets a girl into them. Then he moves into the cottage where his aunt produced nine million words of gooey romance, and a girl with a “dainty forefinger” appears in his chapter.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "a2afa0c8ffca"
+  },
+  "how-fear-departed-from-the-long-gallery": {
+    "blurb": "At Church-Peveril, ghosts turn up about as often as the post, and Flo the dachshund is happy to make friends with the Blue Lady. Nobody minds a bit. But no one, ever, stays in the long gallery after sunset.",
+    "jev": {
+      "spoils": 0.14,
+      "true": 0.74
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "b9818a948855"
+  },
+  "how-much-land-does-a-man-need": {
+    "blurb": "Two sisters are bickering over tea while Pahóm, a peasant, lies on top of the oven, thinking that if he only had enough land, he wouldn’t fear the Devil himself. Behind that same oven sits the Devil, listening.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.91
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "239a4300f024"
+  },
+  "in-which-eeyore-has-a-birthday-and-gets-two-presents": {
+    "blurb": "Eeyore has checked his reflection from both sides of the stream, and it’s no better from either. It’s also his birthday, with no cake, no candles and no presents. Pooh hurries home to see about a small jar of honey.",
+    "jev": {
+      "spoils": 0.22,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "80d5f4f6d19d"
+  },
+  "in-which-piglet-meets-a-heffalump": {
+    "blurb": "Pooh has decided to catch a Heffalump. He isn’t at all sure what one looks like, and Piglet only thinks he may have seen one, but what they clearly need is a Cunning Trap.",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "65c05397d716"
+  },
+  "in-which-pooh-goes-visiting-and-gets-into-a-tight-place": {
+    "blurb": "Pooh has a new hum, a hole in a sandy bank, and high hopes of being offered food. “Is anybody at home?” he calls. “No!” says a voice.",
+    "jev": {
+      "spoils": 0.06,
+      "true": 0.93
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "88335cd10522"
+  },
+  "jeeves-and-the-hard-boiled-egg": {
+    "blurb": "Jeeves can’t stand Bertie Wooster’s new moustache, and things at the flat are frosty. Then Bertie’s hard-up pal Bicky arrives in a flap. His uncle, a very careful duke, lands in New York tomorrow, expecting to stay in Bicky’s stylish home. Bicky lives in a boardinghouse.",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.78
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "b27c60496844"
+  },
+  "jeeves-and-the-impending-doom": {
+    "blurb": "Aunt Agatha, who would gladly drop something on Bertie Wooster from a high window, insists that he come and stay for three whole weeks. Then an unsigned telegram arrives at breakfast: “absolutely vital meet perfect strangers.”",
+    "jev": {
+      "spoils": 0.05,
+      "true": 0.79
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "f4b220402143"
+  },
+  "jeeves-and-the-kid-clementina": {
+    "blurb": "Bertie Wooster arrives at Bingley-on-Sea with violently bright golfing trousers, which Jeeves can’t stand, and one firm plan: his aunt’s friend Miss Mapleton, headmistress of the local girls’ school, must never know he’s here. Then someone familiar waves from the pier.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.85
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "18bb09f2eedc"
+  },
+  "jeeves-and-the-love-that-purifies": {
+    "blurb": "Aunt Dahlia has bet her superb French cook against a friend’s kitchenmaid on which of two boys will behave better. Unfortunately young Thomas, “England’s premier fiend in human shape,” has turned angelic. Bertie Wooster feels sure he can fix this without Jeeves.",
+    "jev": {
+      "spoils": 0.12,
+      "true": 0.69
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "7e776e4eaf37"
+  },
+  "jeeves-and-the-old-school-chum": {
+    "blurb": "The dinner gong still sounds at Bingo Little’s house, though there’s hardly much point. His wife’s old school friend has come to stay, she has views on parsnips, and Bertie Wooster has just arrived, looking forward to a cocktail.",
+    "jev": {
+      "spoils": 0.05,
+      "true": 0.82
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "2b42a8b08064"
+  },
+  "jeeves-and-the-song-of-songs": {
+    "blurb": "Bertie Wooster has spent months dreaming of “a hideous vengeance” on Tuppy Glossop. Now Tuppy turns up at bath time, breaks a vase, and asks Bertie to assure his opera-singing almost-fiancée that the practical joke at the Drones’ Club never happened.",
+    "jev": {
+      "spoils": 0.06,
+      "true": 0.77
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "835f1f4176c1"
+  },
+  "jeeves-takes-charge": {
+    "blurb": "Bertie Wooster’s fiancée is improving his mind with a book called Types of Ethical Theory. She also wants him to pinch his uncle’s memoirs before they reach the publisher. Luckily, or possibly not, Bertie has just hired a new valet called Jeeves.",
+    "jev": {
+      "spoils": 0.13,
+      "true": 0.85
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "763c2a16d489"
+  },
+  "kashtanka": {
+    "blurb": "Kashtanka, a young dog with a face like a fox, has lost her carpenter somewhere after his latest tavern. A plump stranger in a top hat takes her home, gives her half a pie, and says that perhaps she will “be of use for something.”",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.85
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "9834addefee9"
+  },
+  "keep-your-shape": {
+    "blurb": "Twenty Grom expeditions have set out to prepare the green planet for invasion, and not one has sent back a word. Pid the Pilot, leading the twenty-first, also has trouble on board: his Radioman keeps going shapeless.",
+    "jev": {
+      "spoils": 0.16,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "3faaef830f66"
+  },
+  "lord-emsworth-acts-for-the-best": {
+    "blurb": "After eighteen years at Blandings Castle, Beach the butler has decided to resign over Lord Emsworth’s new beard, which resembles “some sort of fungus.” His lordship, away in London, has other worries: greenfly, a sick cow, and a son who’s supposed to be in America.",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "dcd5c12ccf71"
+  },
+  "manto-naya-qanoon": {
+    "blurb": "Mangu the tonga driver has never seen the inside of a school, but ask anyone at his stand: he knows everything. Now two passengers say a new law is coming on the first of April, and Mangu can’t wait to see it.",
+    "jev": {
+      "spoils": 0.05,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "5cd262127aa6"
+  },
+  "manto-titwal-ka-kutta": {
+    "blurb": "The soldiers dug in on two hills at Titwal are so bored they could recite poetry at each other. Then a stray dog wanders into the Indian camp, and before he can have a biscuit, he’s asked whether he’s Pakistani.",
+    "jev": {
+      "spoils": 0.06,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "e7e2e6e4296a"
+  },
+  "manto-toba-tek-singh": {
+    "blurb": "Two or three years after dividing the country, India and Pakistan decide to swap lunatics too. In the Lahore madhouse, a man who has read the newspaper daily for twelve years is asked what Pakistan is. “It’s a place in India,” he decides, “where they make razors.”",
+    "jev": {
+      "spoils": 0.1,
+      "true": 0.87
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "48d472a8646b"
+  },
+  "miyazawa-chumon-no-oi-ryoriten": {
+    "blurb": "Two young gentlemen, dressed up to look just like British soldiers, are lost in the mountains with nothing shot and nothing to eat. Luckily, here is a handsome restaurant called Wildcat House. “Please don’t hold back,” says the door.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.79
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "35a13c0b328a"
+  },
+  "mrs-packletides-tiger": {
+    "blurb": "Loona Bimberton has been flown eleven miles in an aeroplane and talks of nothing else. The only possible reply, Mrs. Packletide decides, is a tiger skin. She will shoot the tiger herself, provided it isn’t too much trouble.",
+    "jev": {
+      "spoils": 0.13,
+      "true": 0.89
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "1a74e089511c"
+  },
+  "mulliners-buck-u-uppo": {
+    "blurb": "Augustine Mulliner, a very pale curate with cold feet, is secretly in love with the daughter of a vicar who used to be a heavyweight boxer. Then an aunt posts him an untried tonic that tastes like “old boot-soles beaten up in sherry.”",
+    "jev": {
+      "spoils": 0.04,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "a047b1960097"
+  },
+  "my-financial-career": {
+    "blurb": "Banks rattle him, and so do clerks and the sight of money. But his salary is now fifty dollars a month, so in he shambles, clutching fifty-six dollars in a crumpled ball, and asks to see the manager “alone.”",
+    "jev": {
+      "spoils": 0.1,
+      "true": 0.93
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "1616f04143b0"
+  },
+  "oh-whistle-and-ill-come-to-you-my-lad": {
+    "blurb": "Professor Parkins does not believe in ghosts and won’t have jokes about them. Off to the coast to improve his golf, he gets a room with one bed too many, pokes about in some old ruins and pockets a bronze whistle.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.91
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "25ad54bfbc3e"
+  },
+  "omnilingual": {
+    "blurb": "Martha Dane can pronounce more than three thousand Martian words. She can’t tell you what any of them means, and the Martians have been dead for fifty thousand years. Her fellow archaeologists think it’s time she did some real work.",
+    "jev": {
+      "spoils": 0.12,
+      "true": 0.83
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "88f48e1570c2"
+  },
+  "rikki-tikki-tavi": {
+    "blurb": "A half-drowned mongoose moves into a family’s bungalow in India and promptly sticks his nose in the ink, then burns it on a cigar. The garden looks like splendid hunting. But the tailorbirds are crying, because of someone called Nag.",
+    "jev": {
+      "spoils": 0.04,
+      "true": 0.95
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "48e8b806f818"
+  },
+  "rip-van-winkle": {
+    "blurb": "Rip Van Winkle will gladly help build a neighbor’s fence, while his own fall to pieces. One evening, high in the Catskills and in no hurry to face his wife, he hears his name called. A short, bearded stranger is lugging a keg up the rocks.",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.93
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "cb2311562970"
+  },
+  "rocket-summer": {
+    "blurb": "Vendors are already selling Rocket soap and Rocket teethers for tomorrow’s launch to the Moon. Up in his office tower, company president William Stanley has decided it shouldn’t go. His head mechanic has heard, and he’s brought a wrench.",
+    "jev": {
+      "spoils": 0.1,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "9a67610ee0a6"
+  },
+  "silver-blaze": {
+    "blurb": "Someone put opium in the stable lad’s curried mutton. By morning the favourite for the Wessex Cup was missing, his trainer lay dead on Dartmoor, and all England was talking about it except Sherlock Holmes, who wasn’t saying a word.",
+    "jev": {
+      "spoils": 0.12,
+      "true": 0.48
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "accepted": [
+      "may not be true (0.48)"
+    ],
+    "text": "e454924de392"
+  },
+  "sredni-vashtar": {
+    "blurb": "Ten-year-old Conradin keeps two animals in a forgotten tool-shed, out of reach of his fussy guardian, Mrs. de Ropp. The hen, he has decided, is an Anabaptist. The large, sharp-fanged ferret is a god, and must sometimes be offered stolen nutmeg.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "a4805afc6e4b"
+  },
+  "the-1-000-000-bank-note": {
+    "blurb": "A starving young American is trying to sneak a muddy, once-bitten pear out of a London gutter when two old gentlemen call him indoors and hand him an envelope. Inside is a single banknote for a million pounds. He’d better ask for change.",
+    "jev": {
+      "spoils": 0.14,
+      "true": 0.8
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "4836ab02a4aa"
+  },
+  "the-absence-of-mr-glass": {
+    "blurb": "Dr. Hood once dealt with a plot to poison the French President. Now a small priest, struggling with his hat and umbrella, brings him something important: Maggie wants to marry the lodger, but people have heard two voices in his locked room.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.87
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "80e40e0d9204"
+  },
+  "the-adventure-of-the-blue-carbuncle": {
+    "blurb": "A stranger ran off on Christmas morning, leaving behind a fat goose and a battered hat. The goose is for eating. The hat goes to Sherlock Holmes, who takes one look and announces that the owner’s wife has stopped loving him.",
+    "jev": {
+      "spoils": 0.14,
+      "true": 0.78
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "eb40b006624c"
+  },
+  "the-adventure-of-the-cheap-flat": {
+    "blurb": "A smart flat just off Knightsbridge, beautifully furnished, for only eighty pounds a year. Young Mrs. Robinson can’t believe her luck, especially as a friend on the stairs had just told her it was taken. Captain Hastings finds this amusing. Hercule Poirot reaches for his hat.",
+    "jev": {
+      "spoils": 0.12,
+      "true": 0.8
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "117032b3bc2f"
+  },
+  "the-adventure-of-the-egyptian-tomb": {
+    "blurb": "Three men are dead since an Egyptian king’s tomb was opened, and the newspapers are blaming a curse. Lady Willard’s son is still out there digging. So she asks Hercule Poirot, that neat little detective, for his views on the supernatural.",
+    "jev": {
+      "spoils": 0.04,
+      "true": 0.86
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "2402e3019425"
+  },
+  "the-adventure-of-the-italian-nobleman": {
+    "blurb": "Dr. Hawker is at Poirot’s, comfortably chatting about arsenic poisoning, when his housekeeper bursts in. A voice on the telephone has begged for a doctor. “They’ve killed me!” it said, and then it sort of tailed away.",
+    "jev": {
+      "spoils": 0.04,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "f58ef23aa13f"
+  },
+  "the-adventure-of-the-six-napoleons": {
+    "blurb": "Someone in London has a grudge against plaster heads of Napoleon. He has even broken into a doctor’s house at night, taken nothing but the Emperor, and smashed him against the garden wall. Inspector Lestrade suspects madness. Sherlock Holmes sits up.",
+    "jev": {
+      "spoils": 0.05,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "689c0b66f764"
+  },
+  "the-adventure-of-the-speckled-band": {
+    "blurb": "Sherlock Holmes likes to sleep late, but at a quarter past seven a woman in black is waiting, shivering with fear. Two years ago, on the night her sister died, that sister asked her an odd question: had she ever heard anyone whistle in the dead of night?",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "56a1b080568a"
+  },
+  "the-arrest-of-arsene-lupin": {
+    "blurb": "Blond, first class, wounded right forearm, name beginning with R. That’s as far as the wireless message gets before a storm cuts it off, five hundred miles out to sea. Somewhere on board is Arsène Lupin, burglar.",
+    "jev": {
+      "spoils": 0.1,
+      "true": 0.87
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "f06c5777fdca"
+  },
+  "the-babus-of-nayanjore": {
+    "blurb": "Kailas Babu’s family could once spend thousands of rupees on a kitten’s wedding. Now he irons his own shirts in a poky Calcutta lodging and talks as grandly as ever. The neighbours find this delightful, all except one very self-satisfied young man.",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.87
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "b51e7c82941e"
+  },
+  "the-bet": {
+    "blurb": "A banker bets two million that a young lawyer can’t stand being shut up alone. The lawyer says he’ll do fifteen years, in a lodge in the banker’s garden. He can have books, wine, a piano, anything he likes, except another human being.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "fcc8bd37263e"
+  },
+  "the-blue-cross": {
+    "blurb": "The head of the Paris police has come to London to catch a giant of a thief. So far he has found salt in the sugar basin, sugar in the saltcellars and, up the wall, soup thrown by a clergyman.",
+    "jev": {
+      "spoils": 0.18,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "db56bb393930"
+  },
+  "the-book-of-beasts": {
+    "blurb": "Lionel is building a Palace out of bricks when two gentlemen in coronets arrive to take him away to be King. The job comes with plummy cake and a library left by his great-great-great-great-great-grandfather, whose books Lionel really shouldn’t touch.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.89
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "a42aee5be03d"
+  },
+  "the-cabuliwallah": {
+    "blurb": "Five-year-old Mini can’t stop chattering, even while her father is trying to finish chapter seventeen. One morning she yells down to a tall pedlar in the street, then runs for her life. His bag, she believes, may have two or three children in it.",
+    "jev": {
+      "spoils": 0.05,
+      "true": 0.93
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "8841b9243bb0"
+  },
+  "the-canterville-ghost": {
+    "blurb": "Mr. Otis, an American, has bought an English mansion, ghost included. He doesn’t believe in it, even when the housekeeper shows him a centuries-old bloodstain. Then clanking chains wake him at one in the morning, and he steps out to offer their owner a bottle of oil.",
+    "jev": {
+      "spoils": 0.05,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "e1c0700854c1"
+  },
+  "the-case-of-the-missing-will": {
+    "blurb": "Old Andrew Marsh thought girls should learn dairy work and leave books alone. His will gives his college-educated niece one year in his Devonshire farmhouse to “prove her wits”, or the fortune goes to charity. She takes the problem to Hercule Poirot.",
+    "jev": {
+      "spoils": 0.06,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "20d0d62ded81"
+  },
+  "the-cask-of-amontillado": {
+    "blurb": "Fortunato has insulted the wrong man. Now, in the middle of carnival, that man mentions a cask of expensive wine he has doubts about. He wouldn’t dream of troubling his dear friend for an opinion, especially with that nasty cold.",
+    "jev": {
+      "spoils": 0.43,
+      "true": 0.59
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "97821ff4158a"
+  },
+  "the-cat-that-walked-by-himself": {
+    "blurb": "The Woman has a dry Cave, a good fire and a magic mutton bone. One by one, the wild animals come to see about that lovely smell. The Cat says he isn’t coming. Then he slips along behind, very softly, to listen.",
+    "jev": {
+      "spoils": 0.16,
+      "true": 0.93
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "2b0981487558"
+  },
+  "the-clicking-of-cuthbert": {
+    "blurb": "Cuthbert Banks has sliced his ball through an open window and into a literary lecture. Apologetically but firmly, he insists on playing it where it lies. It’s while hopping down from the table that he notices the beautiful girl.",
+    "jev": {
+      "spoils": 0.13,
+      "true": 0.86
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "e94333fd9acf"
+  },
+  "the-cop-and-the-anthem": {
+    "blurb": "Three Sunday newspapers couldn’t keep Soapy warm on his park bench last night, so it’s time for his winter plans. Other New Yorkers have Palm Beach. Soapy likes the jail on Blackwell’s Island, with free bed and meals. He just has to get arrested.",
+    "jev": {
+      "spoils": 0.21,
+      "true": 0.87
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "afb76b3698bf"
+  },
+  "the-country-of-the-blind": {
+    "blurb": "The houses in the hidden valley have no windows, and their plaster is a wild patchwork of greys and browns. Nunez, a mountain guide who has just survived a very long fall in the Andes, remembers an old saying about one-eyed men. He likes his chances.",
+    "jev": {
+      "spoils": 0.16,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "ab3825f22e47"
+  },
+  "the-crime-of-the-brigadier": {
+    "blurb": "Wellington’s army can forgive a Frenchman for plundering, gambling or duelling. What Brigadier Gerard of the Hussars did is so much worse that English country gentlemen turn crimson just hearing of it. Gerard, who never noticed any crime, is delighted to tell you all about it.",
+    "jev": {
+      "spoils": 0.34,
+      "true": 0.76
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "3b1ca042b6cd"
+  },
+  "the-crystal-egg": {
+    "blurb": "Mr. Cave’s grimy shop near Seven Dials offers stuffed monkeys, tiger skulls and a box of eyes. But when two customers seem ready to pay five whole pounds for the crystal egg in the window, poor Mr. Cave turns white and starts inventing reasons not to sell.",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.91
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "d6ac5935158a"
+  },
+  "the-devoted-friend": {
+    "blurb": "The rich Miller is so devoted to little Hans that he never passes Hans’s garden without filling his pockets with plums. “Real friends should have everything in common,” he says. The Miller has a hundred sacks of flour. In winter, Hans often has dried pears for supper.",
+    "jev": {
+      "spoils": 0.12,
+      "true": 0.87
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "301ace0a0d23"
+  },
+  "the-disappearance-of-mr-davenheim": {
+    "blurb": "Mr. Davenheim, a very rich banker, strolled off to post some letters and vanished. Over tea, Hercule Poirot bets an inspector from Scotland Yard five pounds that he can say where the man is without even leaving his chair.",
+    "jev": {
+      "spoils": 0.15,
+      "true": 0.83
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "e93595ab61d8"
+  },
+  "the-dolls-house": {
+    "blurb": "The Burnell children have been sent a doll’s house so big it has to stay in the courtyard, where Aunt Beryl says the smell of paint could make someone seriously ill. Kezia doesn’t care. On the tiny dining-room table there’s a lamp.",
+    "jev": {
+      "spoils": 0.2,
+      "true": 0.89
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "8af475315029"
+  },
+  "the-door-in-the-wall": {
+    "blurb": "At five, Lionel Wallace slipped through a green door in a West Kensington street and found a garden where two great panthers were playing with a ball. One of them purred at him. Now nearly forty and very successful, he says he is haunted.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.89
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "29f4c13fbb21"
+  },
+  "the-drovers-wife": {
+    "blurb": "The snake went under the house, and it won’t come out for milk. With a storm coming and her husband away droving, a bushwoman beds her four children down on the kitchen table, lays a club beside her and sits up to watch.",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "527985b8eedc"
+  },
+  "the-elephants-child": {
+    "blurb": "His tall aunt the Ostrich has spanked him for asking questions. So has his hairy uncle the Baboon. Now the Elephant’s Child, who has only a bulgy nose “as big as a boot”, wants to know what the Crocodile has for dinner.",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.93
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "4ea2730a8f01"
+  },
+  "the-eyes-have-it": {
+    "blurb": "A paperback left on a bus has tipped off one man to an invasion from another planet. He has written to the Government. The Government has sent him a pamphlet on the repair and maintenance of frame houses.",
+    "jev": {
+      "spoils": 0.6,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "accepted": [
+      "may give it away (0.6)"
+    ],
+    "text": "e373996a69f4"
+  },
+  "the-final-problem": {
+    "blurb": "Sherlock Holmes slips into Watson’s consulting room, bolts the shutters and admits he is afraid of airguns. His knuckles are bleeding. Presently he would like to leave over the back garden wall, and could Watson possibly come abroad for a week? Anywhere will do.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "67e65a4178e3"
+  },
+  "the-flowering-of-the-strange-orchid": {
+    "blurb": "Nothing ever happens to Winter Wedderburn: no accidents, no romance, not even a broken bone. Then he buys a shrivelled, nameless orchid root that looks, says his housekeeper, “like a spider shamming dead.” The man who collected it was found lying in a swamp.",
+    "jev": {
+      "spoils": 0.22,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "0ce33903051a"
+  },
+  "the-flying-stars": {
+    "blurb": "Sir Leopold’s Christmas present to his goddaughter is three diamonds called “The Flying Stars”, because they’ve been stolen so often. The young man from next door, who arrived over the garden wall, says he wouldn’t blame anyone for taking them.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "7404a976c9eb"
+  },
+  "the-giant-tortoises-golden-rule": {
+    "blurb": "A man sent to the Andes for his health sleeps in a bag under the stars and keeps live snakes in a giant gourd. One day, running low on food, he finds a badly hurt tortoise weighing nearly two hundred pounds. Turtle soup would be very nice.",
+    "jev": {
+      "spoils": 0.13,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "57e49ebe330f"
+  },
+  "the-gift-of-the-magi": {
+    "blurb": "Della has counted it three times: one dollar and eighty-seven cents, sixty of it in pennies. Tomorrow is Christmas, and Jim deserves something fine. There’s clearly nothing to do but flop down on the shabby little couch and howl.",
+    "jev": {
+      "spoils": 0.04,
+      "true": 0.94
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "bd6ae5654537"
+  },
+  "the-great-sermon-handicap": {
+    "blurb": "The letter from Bertie Wooster’s dreadful twin cousins promises easy money. On the back is a list of runners, with betting odds and head starts, and every runner is a country clergyman. London is boiling anyway, so Bertie sends Jeeves for train tickets.",
+    "jev": {
+      "spoils": 0.03,
+      "true": 0.82
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "053858ce69e0"
+  },
+  "the-griffin-and-the-minor-canon": {
+    "blurb": "The Griffin has never seen his own face. Now he’s heard there’s a stone likeness of it on a church far away, and he’s flown in to look. The townspeople, shut in their houses, would like someone else to show him the way.",
+    "jev": {
+      "spoils": 0.06,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "2978fab5c406"
+  },
+  "the-happy-prince": {
+    "blurb": "Six weeks behind his friends, thanks to a romance with a Reed, a Swallow on his way to Egypt beds down between the feet of a golden statue. There isn’t a cloud in the sky. Something keeps dripping on him.",
+    "jev": {
+      "spoils": 0.1,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "3d627b78a41b"
+  },
+  "the-hoard-of-the-gibbelins": {
+    "blurb": "The Gibbelins have a separate cellar for emeralds, a separate cellar for sapphires, and no use for either except to bring dinner to their door. Dinner is people. Alderic, a careful knight, has thought about that treasure so long that he considers it his.",
+    "jev": {
+      "spoils": 0.17,
+      "true": 0.89
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "6a415dca59e7"
+  },
+  "the-interlopers": {
+    "blurb": "Two families have spent three generations fighting over a steep strip of forest that isn’t even much good for hunting. Tonight, in a howling winter wind, Ulrich von Gradwitz is out there with a rifle, looking for his neighbour.",
+    "jev": {
+      "spoils": 0.06,
+      "true": 0.87
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "bd0968f078aa"
+  },
+  "the-invisible-man": {
+    "blurb": "A young man walks into a Camden Town sweet shop, orders a halfpenny bun and a black coffee, and asks the girl serving to marry him. First, she says, he’d better hear about the last two who asked.",
+    "jev": {
+      "spoils": 0.1,
+      "true": 0.87
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "16810e80afbb"
+  },
+  "the-jewel-robbery-at-the-grand-metropolitan": {
+    "blurb": "Mrs. Opalsen has popped upstairs to fetch her pearls and show them to Hercule Poirot, who is in Brighton strictly for a rest. The minutes pass. Poirot tidies the empty coffee cups into a row. “They will not come back,” he says.",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "18e09ff48d06"
+  },
+  "the-kidnapped-prime-minister": {
+    "blurb": "Hercule Poirot is busy sponging a spot of grease off his trousers when two Cabinet ministers call. The Prime Minister has been kidnapped, and in twenty-four hours he must be at a vital wartime conference. Twenty-four hours “and a quarter,” says Poirot.",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "acc0b2826a80"
+  },
+  "the-lady-of-the-barge": {
+    "blurb": "Ted has invited his young woman for a trip on the barge Arabella, and mentions it to the skipper just as she arrives. The skipper, who is married to Ted’s sister, asks what Louisa will say. “That’s your look out,” says Ted cheerfully.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "45d34e293fcb"
+  },
+  "the-lady-or-the-tiger": {
+    "blurb": "This king has his own idea of a fair trial: two doors, exactly alike. The accused picks one. Behind one is a very hungry tiger. Behind the other is a bride, and he marries her on the spot, even if he already has a wife.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.94
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "245620c348f7"
+  },
+  "the-last-leaf": {
+    "blurb": "Sick in bed in a Greenwich Village studio, Johnsy gazes out at a blank brick wall and counts backward. “Twelve,” she says, and a little later, “eleven.” Her friend Sue looks out to see what there could possibly be to count.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "c94f76401ef0"
+  },
+  "the-learned-adventure-of-the-dragons-head": {
+    "blurb": "Measles at school has landed Lord Peter Wimsey with his ten-year-old nephew, who spends five shillings of pocket money on a battered old book with excellent pictures of monsters and cannibals. Next day a stranger calls, terribly anxious to have it.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.89
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "75018dad724d"
+  },
+  "the-leech": {
+    "blurb": "Professor Micheals has one firm rule: the first week of summer is for doing absolutely nothing. He’s busy obeying it when the hired man apologizes for bothering him, but there’s a rock in the ditch that has melted two inches off his spade.",
+    "jev": {
+      "spoils": 0.06,
+      "true": 0.89
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "5d3309c2ec8c"
+  },
+  "the-legend-of-sleepy-hollow": {
+    "blurb": "Schoolmaster Ichabod Crane is all arms and legs, eats like an anaconda and believes every ghost story he hears. This is unfortunate. He walks home after dark in Sleepy Hollow, where the local favorite concerns a horseman with no head.",
+    "jev": {
+      "spoils": 0.17,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "b5c517cdd59f"
+  },
+  "the-loaded-dog": {
+    "blurb": "The fish have stopped biting, so Dave Regan suggests blowing them up. Andy sews a bomb, very carefully. Watching with great interest is their big, silly retriever, who’ll fetch anything, including a cat that’s been dead a week.",
+    "jev": {
+      "spoils": 0.25,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "2c6828804868"
+  },
+  "the-long-hole": {
+    "blurb": "The hole starts on the first tee and ends in the doorway of the Majestic Hotel, about sixteen miles away. Ralph Bingham and Arthur Jukes, equally good at golf and equally unpleasant, are playing it to decide which of them must leave town for good.",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "45760f988464"
+  },
+  "the-lumber-room": {
+    "blurb": "The grown-ups told Nicholas there couldn’t possibly be a frog in his bread-and-milk. There was. He had put it there himself. Now the other children are off to the sands as a treat, and Nicholas, in disgrace, is left at home with the aunt.",
+    "jev": {
+      "spoils": 0.13,
+      "true": 0.94
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "17c23a5f7051"
+  },
+  "the-machine-stops": {
+    "blurb": "Underground, Vashti has a button for everything: food, music, hot baths, thousands of friends. Then her son calls from the other side of the earth with a most unreasonable request. He wants her to visit. In person.",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "4343ee35e815"
+  },
+  "the-magic-plus-fours": {
+    "blurb": "Wallace Chesney is rich, handsome, engaged and one of the worst golfers in his club. Then three brothers in a secondhand clothes shop slip him into a pair of vivid pink plus fours, checked with white, yellow, violet and green. He rather likes them.",
+    "jev": {
+      "spoils": 0.1,
+      "true": 0.91
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "8cf6f2b641f3"
+  },
+  "the-magic-shop": {
+    "blurb": "Gip only meant to point at the window, but he has tugged his father through the door of a Regent Street magic shop. The man behind the counter has one ear larger than the other, and is taking glass balls out of his own head.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "6203e1161cd2"
+  },
+  "the-man-who-could-work-miracles": {
+    "blurb": "Mr. Fotheringay, a small clerk with very upright red hair, does not believe in miracles. He is proving they can’t happen, in the bar of the Long Dragon, when the lamp he’s using as an example does exactly what he says.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "7ef6509fcd8a"
+  },
+  "the-medal-of-brigadier-gerard": {
+    "blurb": "Brigadier Gerard believes Napoleon would look better with a fine pair of whiskers, like Gerard’s own. Still, when the Emperor offers him a chance at a medal for carrying a letter to Paris, between two enemy armies, he is delighted. He is, after all, an excellent soldier.",
+    "jev": {
+      "spoils": 0.14,
+      "true": 0.76
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "d3c74d911886"
+  },
+  "the-million-dollar-bond-robbery": {
+    "blurb": "A million dollars in bonds has vanished from a locked trunk on a liner bound for New York. The man guarding them is nearly frantic, so his fiancée calls on Hercule Poirot, who is prone to seasickness and cannot leave a stray crumb lying.",
+    "jev": {
+      "spoils": 0.06,
+      "true": 0.91
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "17b1b13b576f"
+  },
+  "the-monkeys-paw": {
+    "blurb": "Sergeant-Major Morris has had his three wishes from the dried monkey’s paw, so he throws the thing on the fire. His old friend Mr. White, cosy in his parlour on a wild, wet night, snatches it out.",
+    "jev": {
+      "spoils": 0.05,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "ec852e5b0b20"
+  },
+  "the-most-dangerous-game": {
+    "blurb": "Rainsford, a big-game hunter, says nobody cares how a jaguar feels. That night he falls off a yacht near a place sailors dread, called Ship-Trap Island. Ashore he finds a giant with a revolver, and a perfectly polite host who has read his book.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.93
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "6c08447d50bb"
+  },
+  "the-musgrave-ritual": {
+    "blurb": "Asked to tidy up, Sherlock Holmes drags out a tin box instead. In it are a brass key, a peg with a ball of string and three rusty old disks, all he has left from the business of a butler who couldn’t stop snooping.",
+    "jev": {
+      "spoils": 0.16,
+      "true": 0.86
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "a5c0dcd411c2"
+  },
+  "the-necklace": {
+    "blurb": "Mathilde Loisel dreams of tapestries, gleaming silver and delicate pink trout. Her husband, a little clerk, gets excited about Scotch broth. Then he proudly brings home an invitation to a very grand party, and she flings it across the table.",
+    "jev": {
+      "spoils": 0.03,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "5111f8909ed8"
+  },
+  "the-new-accelerator": {
+    "blurb": "Professor Gibberne of Folkestone is working on a tonic to make tired people go twice as fast. His neighbour thinks this an interesting idea. Then, one hot August day, the neighbour sets out for a haircut and meets the professor rushing down the hill, extremely pleased and slightly scared.",
+    "jev": {
+      "spoils": 0.13,
+      "true": 0.83
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "32151cbc3132"
+  },
+  "the-notorious-jumping-frog-of-calaveras-county": {
+    "blurb": "Ask old Simon Wheeler one polite question about a minister named Smiley, and he’ll trap you in a corner with his chair. Then he’ll start on a different Smiley, a man who would bet on which of two birds would leave a fence first.",
+    "jev": {
+      "spoils": 0.05,
+      "true": 0.89
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "6595390ad7b7"
+  },
+  "the-open-window": {
+    "blurb": "Framton Nuttel is in the country to rest his nerves, which apparently means calling on total strangers. At Mrs. Sappleton’s, her “very self-possessed” niece, aged fifteen, entertains him in a room where a large window stands wide open, in October.",
+    "jev": {
+      "spoils": 0.13,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "59d1c963b62c"
+  },
+  "the-purity-of-the-turf": {
+    "blurb": "Bets are being taken on the village school sports, right down to the Mothers’ Sack Race, and Bertie Wooster wants in. Jeeves has a tip: the pageboy, though “practically circular,” is very fast. Jeeves found this out while chasing him.",
+    "jev": {
+      "spoils": 0.1,
+      "true": 0.86
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "388af3d4fa05"
+  },
+  "the-purloined-letter": {
+    "blurb": "The police know who stole the letter. A very important lady watched him do it and couldn’t say a word. Now the Prefect of Paris police has turned up at Dupin’s smoky little library with a problem he calls “so excessively odd.”",
+    "jev": {
+      "spoils": 0.12,
+      "true": 0.86
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "837b92d292c9"
+  },
+  "the-queens-necklace": {
+    "blurb": "The Count de Dreux-Soubise keeps a necklace once meant for Marie-Antoinette on a shelf among the hatboxes. The only door to that little room is at the foot of his bed, and he is a very light sleeper. By morning, the necklace has gone.",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.91
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "da09fc3a18d6"
+  },
+  "the-queer-feet": {
+    "blurb": "Hidden in a back room of London’s fussiest hotel, a muddy little priest hears one pair of boots creaking up and down the passage: quick pattering steps, then a slow swagger, then patter again. Meanwhile, twelve very grand gentlemen are getting out their pearl-handled fish knives.",
+    "jev": {
+      "spoils": 0.25,
+      "true": 0.81
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "bd2f7b57a9a6"
+  },
+  "the-ransom-of-red-chief": {
+    "blurb": "Offered a bag of candy and a nice ride, the boy hits Bill in the eye with a piece of brick. By nightfall the two kidnappers have him safe in their cave, where he’s having a wonderful time and Bill is due to be scalped at daybreak.",
+    "jev": {
+      "spoils": 0.15,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "c71ee8c7e6fa"
+  },
+  "the-redheaded-league": {
+    "blurb": "A stout London pawnbroker with fiery red hair has brought Sherlock Holmes a dirty, wrinkled newspaper. In it, something called the Redheaded League announces a vacancy: four pounds a week for “purely nominal services”. Redheads only.",
+    "jev": {
+      "spoils": 0.05,
+      "true": 0.93
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "f2009ff006e3"
+  },
+  "the-redhill-sisterhood": {
+    "blurb": "Wherever the nuns of Paved Court take their old donkey to beg for scraps, burglars seem to follow. Loveday Brooke, lady detective, is sent to watch them from a room over a draper’s shop, posing as a governess in search of work.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.81
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "b44d61f23a7b"
+  },
+  "the-reigate-puzzle": {
+    "blurb": "Sherlock Holmes is worn out and under orders to rest at a quiet house in Surrey. Unfortunately, local burglars have just broken into a library and made off with two candlesticks, a barometer, a ball of twine and one odd volume of Homer.",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.74
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "5d050714ad43"
+  },
+  "the-remarkable-rocket": {
+    "blurb": "At the bottom of the King’s garden, the wedding fireworks are chatting while they wait for midnight. One tall Rocket coughs for attention and points out how very lucky the Prince is, getting married on the same day that the Rocket is to be let off.",
+    "jev": {
+      "spoils": 0.05,
+      "true": 0.86
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "c85a44c117c1"
+  },
+  "the-reverent-wooing-of-archibald": {
+    "blurb": "Archibald Mulliner has plenty of money, the finest collection of socks in London and one real talent: imitating a hen laying an egg. Then he sees Aurelia Cammarleigh, who looks like a Greek goddess and has an aunt with views on Shakespeare.",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "664b1d024a32"
+  },
+  "the-schartz-metterklume-method": {
+    "blurb": "Lady Carlotta once calmly painted a watercolour while an angry boar-pig kept an acquaintance stuck up a tree. Now she has missed her train, and a very bossy stranger has decided that she’s the new governess. Very well, thinks Lady Carlotta, “if I must I must.”",
+    "jev": {
+      "spoils": 0.15,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "550d61f27a2b"
+  },
+  "the-selfish-giant": {
+    "blurb": "It took a Giant seven years to tell his friend the Cornish ogre everything he had to say. Now he’s home, there are children playing in his lovely garden, and he has views on that.",
+    "jev": {
+      "spoils": 0.04,
+      "true": 0.86
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "27d0f0891914"
+  },
+  "the-signal-man": {
+    "blurb": "“Halloa! Below there!” A stranger calls from the top of a deep railway cutting to the signal-man far beneath. The man hears him. But instead of looking up, he turns and looks down the line.",
+    "jev": {
+      "spoils": 0.21,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "e67896afcc7f"
+  },
+  "the-spiders-thread": {
+    "blurb": "Far below the lotus pond in Paradise lies Hell, and one morning the Buddha looks down through the water. There squirms Kandata, a great robber with exactly one good deed to his name: he once decided not to step on a spider.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.94
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "9e1a2cf3de0a"
+  },
+  "the-star": {
+    "blurb": "Neptune is behaving oddly, which bothers hardly anyone, since most people have never heard of it. Then one winter dawn, policemen, milkmen and poachers slinking home look up at a great white star that has no business being there.",
+    "jev": {
+      "spoils": 0.13,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "61c69b72e712"
+  },
+  "the-stolen-bacillus": {
+    "blurb": "The Bacteriologist has been told that making speeches is his weakness. This afternoon he has a pale, eager visitor who hangs on every word, and a little sealed tube of what he calls “Bottled cholera” to show off.",
+    "jev": {
+      "spoils": 0.17,
+      "true": 0.66
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "6e2c55101fe9"
+  },
+  "the-stolen-white-elephant": {
+    "blurb": "A royal white elephant, on its way to the Queen as a present, has been stolen in Jersey City. The celebrated Inspector Blunt stays perfectly calm. He just needs a few details: Are the elephant’s parents living? And how many Bibles does it eat per meal?",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.89
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "6a905044fe68"
+  },
+  "the-story-of-ali-cogia": {
+    "blurb": "Before setting off for Mecca, Ali Cogia hides a thousand gold pieces in a vase, fills it up with olives and leaves it with a friend. He mentions only the olives. Seven years later, the friend’s wife says she rather fancies some.",
+    "jev": {
+      "spoils": 0.2,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "b0018474aced"
+  },
+  "the-storyteller": {
+    "blurb": "Nearly an hour to the next stop, and the aunt still can’t explain why the grass is better in the other field. One niece has started on the same line of poetry, over and over. The bachelor in the corner has said nothing. Out loud.",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "3d56dbff2cd2"
+  },
+  "the-street-that-wasnt-there": {
+    "blurb": "For twenty years Mr. Chambers has taken the same evening walk, bought the same cigar without a word, and reached home at 7:45 exactly. Tonight he checks his heavy gold watch on the doorstep. It says 7:30. And where’s his cigar?",
+    "jev": {
+      "spoils": 0.15,
+      "true": 0.91
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "3642af6e00cf"
+  },
+  "the-taoist-priest-of-lao-shan": {
+    "blurb": "Mr. Wang, a seventh son from an old family, has climbed a mountain to learn the mysteries of the Immortals. The long-haired priest he finds there thinks him too “delicately-nurtured” to cope. “Try me,” says Wang, and is handed a hatchet.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.91
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "ef71bdcb920d"
+  },
+  "the-tell-tale-heart": {
+    "blurb": "First, understand that the narrator is not mad. He loves the old man and wants none of his gold. It’s just that eye, pale blue with a film over it, which is why, every night at midnight, he opens the old man’s door, very, very slowly.",
+    "jev": {
+      "spoils": 0.19,
+      "true": 0.82
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "7dcb3588e99b"
+  },
+  "the-toys-of-peace": {
+    "blurb": "Eric and Bertie, promised “the newest thing in toys” for Easter, are hoping for Albanian soldiers or possibly a Somali camel-corps. Their mother, however, has been reading about peace, and Uncle Harvey has had his instructions.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "5ea591bd685b"
+  },
+  "the-tremendous-adventures-of-major-brown": {
+    "blurb": "Major Brown has retired from war to a life of pansies and weak tea. Then a man with a flower barrow talks him into climbing a stranger’s wall, where a huge bed of pansies spells out “Death to Major Brown”.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.93
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "12c9b62b628a"
+  },
+  "the-truth-about-george": {
+    "blurb": "George Mulliner can tackle the trickiest crossword clue, but his stammer won’t let him tell the vicar’s daughter he loves her. A London specialist prescribes a cure: speak to three perfect strangers every day. George has a train home to catch.",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.79
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "d9f57cb99760"
+  },
+  "the-truth-about-pyecraft": {
+    "blurb": "Across the club smoking-room, over a round of hot buttered teacake, Pyecraft is giving that look again: please don’t tell. Mr. Formalyn hasn’t told. But really, Pyecraft would keep pestering him about his great-grandmother’s peculiar recipes.",
+    "jev": {
+      "spoils": 0.18,
+      "true": 0.83
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "7a3bb6ce9ad5"
+  },
+  "the-tunnel-under-the-world": {
+    "blurb": "Guy Burckhardt wakes up screaming from a dream about an explosion. Downtown, not a brick is out of place. But a stranger is running the cigar stand, and in the elevator a woman’s recorded voice is sobbing, “I wish I had a Feckle Freezer!”",
+    "jev": {
+      "spoils": 0.08,
+      "true": 0.84
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "d15983d9be1a"
+  },
+  "three-questions": {
+    "blurb": "A king decides he’ll never fail at anything if he can learn the answers to three questions. He offers a great reward, and the learned men line up, some recommending magicians. None of them agree. There’s still a hermit in the woods, but he only sees common folk.",
+    "jev": {
+      "spoils": 0.07,
+      "true": 0.87
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "2375fc9602c7"
+  },
+  "to-build-a-fire": {
+    "blurb": "It is so cold on the Yukon that a man’s spit crackles before it hits the snow. He has bacon biscuits tucked against his bare skin, a husky at his heels, and every intention of reaching camp by six. The husky thinks this is no day for walking.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.91
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "ba9cf150224d"
+  },
+  "tobermory": {
+    "blurb": "Lady Blemley invited Mr. Appin to stay because someone said he was “clever”, and so far there has been no sign of it. Now, over tea, he announces that he has taught Tobermory, the family cat, to talk.",
+    "jev": {
+      "spoils": 0.06,
+      "true": 0.92
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "192ed7c456cb"
+  },
+  "toomai-of-the-elephants": {
+    "blurb": "Ten-year-old Little Toomai can call a huge old elephant a “fat old pig” and get away with it. But when may he help catch wild ones? Only after he has seen the elephants dance, says the chief catcher, which is a grown-up joke for never.",
+    "jev": {
+      "spoils": 0.17,
+      "true": 0.89
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "5bbfb039096a"
+  },
+  "ukridges-accident-syndicate": {
+    "blurb": "A weekly paper has paid a man five pounds for spraining his ankle. Ukridge, broke as usual, sees the possibilities at once: he and his friends will subscribe to every such paper going, draw lots, and send one lucky fellow out to break his leg.",
+    "jev": {
+      "spoils": 0.09,
+      "true": 0.79
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "964c88e9f255"
+  },
+  "ukridges-dog-college": {
+    "blurb": "There are six Pekingese in his friend’s sitting room, all barking. Ukridge, in a bright yellow mackintosh, plans to teach them tricks, sell them to the music-halls and make thousands. He’ll also be needing some of his friend’s socks.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.85
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "01ab2d7af75d"
+  },
+  "unpleasantness-at-bludleigh-court": {
+    "blurb": "Aubrey’s impulse, on meeting a rabbit, is to offer it lettuce. His family prefers to shoot it. Now Charlotte, a dreamy young poet, is going to stay with them, and Aubrey insists on coming too, because he says the house casts a spell on people.",
+    "jev": {
+      "spoils": 0.13,
+      "true": 0.89
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "287d4d638923"
+  },
+  "vasilisa-the-fair": {
+    "blurb": "Vasilísa’s dying mother left her a doll, with instructions: show it to nobody, feed it, and ask it for advice. Now her stepmother has moved house, right beside the forest where Bába Yagá eats people “as though they were poultry.”",
+    "jev": {
+      "spoils": 0.04,
+      "true": 0.89
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "f9470938a713"
+  },
+  "watchbird": {
+    "blurb": "A pound of metal, crystal and plastic, flying over your town, can stop a murderer before he strikes. Gelsen’s factory is all set to turn them out. He just wishes they hadn’t been built to learn.",
+    "jev": {
+      "spoils": 0.27,
+      "true": 0.9
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "dd637e347d5d"
+  },
+  "whats-he-doing-in-there": {
+    "blurb": "The first visitor from Mars has wisely gone straight to a professor of anthropology, before any scientist or government can get to him. He has learned English from television, borrowed the Professor’s pinstriped suit and asked the way to the bathroom. That was quite a while ago.",
+    "jev": {
+      "spoils": 0.24,
+      "true": 0.77
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "6484cff17ac2"
+  },
+  "youth": {
+    "blurb": "Red has found his ticket into the circus: two small, “sort of disgusting-looking” animals, now hanging in a cage in the barn. His new friend Slim wants in. There’s just the question of what they eat, and that burned hole in the cover.",
+    "jev": {
+      "spoils": 0.13,
+      "true": 0.88
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "788afcaca3fe"
+  },
+  "yuki-onna": {
+    "blurb": "A snowstorm traps two woodcutters in a ferryman’s tiny hut with no fire, no window and only their straw raincoats for covers. In the night, eighteen-year-old Minokichi wakes with snow blowing in his face. The door has been forced open.",
+    "jev": {
+      "spoils": 0.11,
+      "true": 0.86
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "5ec78a594e51"
+  },
+  "zero-hour": {
+    "blurb": "Seven-year-old Mink may borrow the kitchen things for her new game, Invasion, as long as she doesn’t dent them. All down the street, little children are collecting forks and old stove pipes. Big kids can’t play. Mink is busy asking the rosebush a question.",
+    "jev": {
+      "spoils": 0.18,
+      "true": 0.91
+    },
+    "problems": [],
+    "model": "vercel:anthropic/claude-sonnet-5.6",
+    "prompt": "ac848f58d31c",
+    "text": "3897204d77b3"
+  }
+}

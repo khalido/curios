@@ -21,9 +21,13 @@ import httpx
 import clock
 import flat
 import on_this_day
+import reading
 from common import DIST_DIR
 
-ALL_TYPES = ["clock", "on-this-day", *flat.TYPES]
+INDEXES = flat.TYPES | reading.KINDS
+# Asks bots to stay off its site, and answers 429. fetch_texts.py reads its git repos instead.
+SKIP_HOST = "https://standardebooks.org/"
+ALL_TYPES = ["clock", "on-this-day", *INDEXES]
 
 BOT_HEADERS = {
     "User-Agent": "curios-verifier/1.0 (+https://github.com/khalido/curios)",
@@ -50,14 +54,14 @@ def collect_urls(types: list[str]) -> dict[str, list[str]]:
             keyed = json.loads(path.read_text(encoding="utf-8"))
             entries = [e for qs in keyed.values() for e in qs]
         else:
-            path = DIST_DIR / flat.TYPES[t]["output"]
+            path = DIST_DIR / INDEXES[t]["output"]
             if not path.exists():
                 continue
             entries = json.loads(path.read_text(encoding="utf-8"))
         seen_in_type: set[str] = set()
         for entry in entries:
             u = entry.get("source_url")
-            if u and u not in seen_in_type:
+            if u and u not in seen_in_type and not u.startswith(SKIP_HOST):
                 seen_in_type.add(u)
                 url_to_types[u].append(t)
     return dict(url_to_types)

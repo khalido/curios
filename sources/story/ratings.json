@@ -1,0 +1,3400 @@
+{
+  "a-chameleon": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "threats of animal cruelty",
+      "mention of animal abuse"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When a goldsmith is bitten by a puppy, a police officer's verdict flips back and forth depending on who owns the dog.",
+    "jev": {
+      "frightening": 0.14,
+      "insulting": 0.03,
+      "ten_can_follow": 0.65
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "cc838b3d271b"
+  },
+  "a-martian-odyssey": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "alien violence",
+      "bizarre alien self-destruction",
+      "dated racial generalizations",
+      "mild profanity"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "depiction of Negrito peoples as primitive and intellectually limited",
+      "exaggerated phonetic accents for French and German crewmates"
+    ],
+    "hook": "Stranded on Mars, an explorer treks eight hundred miles across the desert alongside an intelligent native creature.",
+    "jev": {
+      "frightening": 0.66,
+      "insulting": 0.46,
+      "ten_can_follow": 0.52
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "ed88594dbbde"
+  },
+  "a-pail-of-air": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "easy",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "Mass death mentioned",
+      "Frozen corpses seen"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A family huddles around a fire on an Earth torn from the Sun, surviving by scooping up buckets of frozen air.",
+    "jev": {
+      "frightening": 0.71,
+      "insulting": 0.01,
+      "ten_can_follow": 0.66
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "12f526970fff"
+  },
+  "a-retrieved-reformation": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "child trapped in a vault"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A skilled safecracker goes straight after falling in love, but a relentless detective is hot on his trail.",
+    "jev": {
+      "frightening": 0.39,
+      "insulting": 0.01,
+      "ten_can_follow": 0.66
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "16ee94a59510"
+  },
+  "a-scandal-in-bohemia": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "recreational drug use mentioned",
+      "past affair and blackmail",
+      "staged street violence"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A masked king hires Sherlock Holmes to retrieve a compromising photograph from an American opera singer.",
+    "jev": {
+      "frightening": 0.22,
+      "insulting": 0.07,
+      "ten_can_follow": 0.41
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "24515aebf1bf"
+  },
+  "a-school-story": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "ghostly apparition",
+      "unexplained disappearance",
+      "skeletons found in a well"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A boarding school master is rattled when mysterious Latin sentences appear to foretell a sinister visitor at his window.",
+    "jev": {
+      "frightening": 0.67,
+      "insulting": 0.01,
+      "ten_can_follow": 0.31
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "72869c986b1b"
+  },
+  "a-tigers-skin": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "slapstick violence",
+      "livestock theft"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Reports of an escaped circus tiger send an English village into panic as their pigs and chickens begin to vanish.",
+    "jev": {
+      "frightening": 0.52,
+      "insulting": 0.01,
+      "ten_can_follow": 0.69
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "71531f5b15be"
+  },
+  "a-white-heron": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "hunting of birds",
+      "perilous tree climbing"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A shy country girl must decide whether to help a visiting hunter locate the nest of a rare white heron.",
+    "jev": {
+      "frightening": 0.32,
+      "insulting": 0.01,
+      "ten_can_follow": 0.61
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "d440e24546c6"
+  },
+  "after-twenty-years": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A man waits in a dark doorway on a chilly night to keep a promise made to his best friend twenty years ago.",
+    "jev": {
+      "frightening": 0.37,
+      "insulting": 0.01,
+      "ten_can_follow": 0.6
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "c9d496303225"
+  },
+  "an-occurrence-at-owl-creek-bridge": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "hard",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "execution by hanging",
+      "vivid pain and suffocation",
+      "wartime shooting and cannon fire",
+      "protagonist is a slave owner"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Bound on an Alabama railroad bridge, a Southern planter awaits hanging while eyeing the rushing water below.",
+    "jev": {
+      "frightening": 0.84,
+      "insulting": 0.13,
+      "ten_can_follow": 0.24
+    },
+    "model": "google:gemini-helium",
+    "text": "498a49d15fcd"
+  },
+  "arsene-lupin-in-prison": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "characters drugged"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "From inside a prison cell, a master thief warns a wealthy collector of the exact night he will rob his fortress.",
+    "jev": {
+      "frightening": 0.32,
+      "insulting": 0.01,
+      "ten_can_follow": 0.46
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "eb4177147d2f"
+  },
+  "ask-a-foolish-question": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "character death from illness"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "dated depiction of bushmen as ignorant primitives"
+    ],
+    "hook": "Travelers from across the galaxy seek out an ancient machine that knows the answer to everything in the universe.",
+    "jev": {
+      "frightening": 0.31,
+      "insulting": 0.08,
+      "ten_can_follow": 0.27
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "ea3ba9ef5af2"
+  },
+  "bertie-changes-his-mind": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "alcohol use",
+      "smoking",
+      "mild profanity"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When Bertie Wooster decides he wants to adopt a child, his alarmed valet Jeeves takes matters into his own hands.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.01,
+      "ten_can_follow": 0.5
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "7e08c2581a08"
+  },
+  "beyond-lies-the-wub": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "slaughter and eating of an intelligent creature",
+      "body snatching"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A spaceship crew buys a massive alien beast for food, only to find that it can talk and loves philosophy.",
+    "jev": {
+      "frightening": 0.66,
+      "insulting": 0.05,
+      "ten_can_follow": 0.49
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "ea501cdafb5f"
+  },
+  "boys": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "running away from home",
+      "mentions of weapons"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "Stereotyped Native American tropes from adventure fiction"
+    ],
+    "hook": "Two schoolboys home for the Christmas holidays secretly prepare to run away and seek their fortune in America.",
+    "jev": {
+      "frightening": 0.28,
+      "insulting": 0.06,
+      "ten_can_follow": 0.76
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "a4dbd326666d"
+  },
+  "chughtai-shatir-ki-biwi": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "Hitting a child with a cane",
+      "Sexist jokes about wives",
+      "Chewing tobacco (paan)",
+      "Baby swallows a chess piece",
+      "Casual talk of divorce",
+      "Flippant suggestion to drown oneself",
+      "Brief reference to a corpse in Ali Baba"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "After finding a chess rook chopped up with the betel nuts, a devoted player wages domestic war to keep playing.",
+    "jev": {
+      "frightening": 0.28,
+      "insulting": 0.06,
+      "ten_can_follow": 0.44
+    },
+    "model": "google:gemini-helium",
+    "text": "ee298ee3a61e"
+  },
+  "comrade-bingo": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "Gambling on horse races"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "To impress a revolutionary girl, Bingo Little wears a fake beard and publicly denounces his own wealthy uncle.",
+    "jev": {
+      "frightening": 0.14,
+      "insulting": 0.03,
+      "ten_can_follow": 0.34
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "23e9c7db97ff"
+  },
+  "cost-of-living": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "easy",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "suicide mentioned",
+      "dystopian themes"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Surrounded by automated luxuries, a family man must mortgage his son's future earnings just to keep up with his debts.",
+    "jev": {
+      "frightening": 0.43,
+      "insulting": 0.01,
+      "ten_can_follow": 0.43
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "6957536ee8f1"
+  },
+  "gentlemen-and-players": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "burglary and jewel theft",
+      "character shot and wounded",
+      "brief mention of Jack the Ripper"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Gentleman thief Raffles attends an elite country cricket week, plotting a jewel heist right under a detective's nose.",
+    "jev": {
+      "frightening": 0.4,
+      "insulting": 0.05,
+      "ten_can_follow": 0.24
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "50dfeb8e5781"
+  },
+  "gertrude-the-governess-or-simple-seventeen": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "slapstick violence",
+      "dark comedy",
+      "comic alcohol use"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A penniless governess arrives at an eccentric manor where the young heir refuses his father's arranged marriage.",
+    "jev": {
+      "frightening": 0.36,
+      "insulting": 0.1,
+      "ten_can_follow": 0.54
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "bfa5e3b5aba1"
+  },
+  "he-walked-around-the-horses": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "fatal shooting",
+      "alcohol use"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An English diplomat steps into a Prussian inn yard and suddenly finds himself in an unrecognizable Europe.",
+    "jev": {
+      "frightening": 0.52,
+      "insulting": 0.03,
+      "ten_can_follow": 0.31
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "23f18d2305fe"
+  },
+  "hearts-and-hands": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "mentions prison and counterfeiting",
+      "references wanting a drink and tobacco"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "On a train out of Denver, a young woman greets an old friend who is sitting handcuffed to a stranger.",
+    "jev": {
+      "frightening": 0.32,
+      "insulting": 0.01,
+      "ten_can_follow": 0.55
+    },
+    "model": "google:gemini-helium",
+    "text": "4ea659b9dc90"
+  },
+  "honeysuckle-cottage": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "comedic gun threat",
+      "minor car accident"
+    ],
+    "slurs": [
+      "Chinamen"
+    ],
+    "stereotypes": [],
+    "hook": "To keep an inheritance, a mystery writer must live in a cottage that seems to infect everyone with romance.",
+    "jev": {
+      "frightening": 0.19,
+      "insulting": 0.09,
+      "ten_can_follow": 0.41
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "a2afa0c8ffca"
+  },
+  "how-fear-departed-from-the-long-gallery": {
+    "rating": "mature",
+    "age_from": 13,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "graphic infant murder",
+      "body horror and disfiguring fatal disease",
+      "brief mentions of throat-cutting and suicide"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Recovering from an injury, a woman dozes off in a haunted gallery that is strictly forbidden after dark.",
+    "jev": {
+      "frightening": 0.73,
+      "insulting": 0.01,
+      "ten_can_follow": 0.44
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "b9818a948855"
+  },
+  "how-much-land-does-a-man-need": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "death from exhaustion",
+      "demonic bargain theme"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "Bashkirs portrayed as lazy, ignorant, and easily manipulated simpletons"
+    ],
+    "hook": "A peasant is offered all the land he can walk around in a single day, provided he returns before sunset.",
+    "jev": {
+      "frightening": 0.62,
+      "insulting": 0.59,
+      "ten_can_follow": 0.6
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "239a4300f024"
+  },
+  "in-which-eeyore-has-a-birthday-and-gets-two-presents": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When Pooh learns it is Eeyore's birthday and no one has noticed, he and Piglet set out to find gifts for him.",
+    "jev": {
+      "frightening": 0.08,
+      "insulting": 0.0,
+      "ten_can_follow": 0.87
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "80d5f4f6d19d"
+  },
+  "in-which-piglet-meets-a-heffalump": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Pooh and Piglet set a pit trap with a jar of honey to catch an elusive Heffalump.",
+    "jev": {
+      "frightening": 0.14,
+      "insulting": 0.03,
+      "ten_can_follow": 0.91
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "65c05397d716"
+  },
+  "in-which-pooh-goes-visiting-and-gets-into-a-tight-place": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "After eating too much honey at Rabbit's house, Winnie-the-Pooh gets wedged tight in the front door.",
+    "jev": {
+      "frightening": 0.12,
+      "insulting": 0.01,
+      "ten_can_follow": 0.91
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "88335cd10522"
+  },
+  "jeeves-and-the-hard-boiled-egg": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "drinking"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Bertie and Jeeves help a broke friend pretend to be a wealthy businessman to keep his uncle's allowance.",
+    "jev": {
+      "frightening": 0.1,
+      "insulting": 0.01,
+      "ten_can_follow": 0.47
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "b27c60496844"
+  },
+  "jeeves-and-the-impending-doom": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "gambling mentioned"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Bertie Wooster must impress a stern politician at his aunt's estate while keeping a friend from being fired.",
+    "jev": {
+      "frightening": 0.19,
+      "insulting": 0.01,
+      "ten_can_follow": 0.51
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "f4b220402143"
+  },
+  "jeeves-and-the-kid-clementina": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Bertie Wooster finds himself stuck up a tree in the dark while trying to sneak a runaway schoolgirl back into her dorm.",
+    "jev": {
+      "frightening": 0.18,
+      "insulting": 0.01,
+      "ten_can_follow": 0.43
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "18bb09f2eedc"
+  },
+  "jeeves-and-the-love-that-purifies": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "mild comic violence"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "To save his aunt's prize French cook, Bertie Wooster must find a way to make a notoriously wicked schoolboy misbehave.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.5,
+      "ten_can_follow": 0.42
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "7e776e4eaf37"
+  },
+  "jeeves-and-the-old-school-chum": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Bingo Little's happy marriage is threatened when his wife's old school friend arrives and enforces a strict diet.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.01,
+      "ten_can_follow": 0.38
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "2b42a8b08064"
+  },
+  "jeeves-and-the-song-of-songs": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "comic violence",
+      "alcohol use"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Bertie Wooster is bullied into singing on stage in the East End to help ruin a friend's disastrous new engagement.",
+    "jev": {
+      "frightening": 0.15,
+      "insulting": 0.02,
+      "ten_can_follow": 0.45
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "835f1f4176c1"
+  },
+  "jeeves-takes-charge": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "hangover reference",
+      "mild drinking references"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Bertie Wooster hires a clever new valet just as his fiancée orders him to steal his uncle's scandalous memoirs.",
+    "jev": {
+      "frightening": 0.16,
+      "insulting": 0.03,
+      "ten_can_follow": 0.37
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "763c2a16d489"
+  },
+  "kashtanka": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "animal death",
+      "recalled animal cruelty",
+      "drunkenness",
+      "brief mention of suicide"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Lost on a snowy evening, a carpenter's dog is taken in by a gentle stranger with a troupe of performing animals.",
+    "jev": {
+      "frightening": 0.36,
+      "insulting": 0.02,
+      "ten_can_follow": 0.76
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "9834addefee9"
+  },
+  "keep-your-shape": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Three shapeshifting aliens land near a guarded atomic plant on Earth to prepare for a planetary invasion.",
+    "jev": {
+      "frightening": 0.34,
+      "insulting": 0.03,
+      "ten_can_follow": 0.63
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "3faaef830f66"
+  },
+  "lord-emsworth-acts-for-the-best": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "comedic gun threat",
+      "marital separation"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Lord Emsworth rushes to London to save his son's marriage and prevent him from moving back home to Blandings.",
+    "jev": {
+      "frightening": 0.19,
+      "insulting": 0.09,
+      "ten_can_follow": 0.57
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "dcd5c12ccf71"
+  },
+  "manto-naya-qanoon": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "Fistfight and beating",
+      "Anti-colonial anger and insults",
+      "Mentions of riots and war",
+      "Thrashing a horse mentioned",
+      "Yelling at pregnant wife",
+      "Smoking and drunken soldier",
+      "Censored profanity"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "British mocked as rotting white rats",
+      "Marwaris called parasitic bedbugs"
+    ],
+    "hook": "A fiery Lahore carriage driver who hates British rule drives out on April first to see India's new law.",
+    "jev": {
+      "frightening": 0.29,
+      "insulting": 0.98,
+      "ten_can_follow": 0.63
+    },
+    "model": "google:gemini-helium",
+    "text": "5cd262127aa6"
+  },
+  "manto-titwal-ka-kutta": {
+    "rating": "mature",
+    "age_from": 14,
+    "reading": "medium",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "cruelty to a dog",
+      "dog shot, wounded, and killed",
+      "war and gunfire",
+      "religious and ethnic hostility",
+      "mild profanity and implied curses"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Bored soldiers on a quiet mountain front take in a wandering stray dog and decide he needs a nationality.",
+    "jev": {
+      "frightening": 0.58,
+      "insulting": 0.13,
+      "ten_can_follow": 0.75
+    },
+    "model": "google:gemini-helium",
+    "text": "e7e2e6e4296a"
+  },
+  "manto-toba-tek-singh": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "dated language for mental illness",
+      "brief non-sexual nudity",
+      "mild swearing",
+      "mentions of murder and chains",
+      "historical Partition violence referenced",
+      "implied death at the end"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When India and Pakistan swap their asylum patients, one man tries to find out which country now owns his hometown.",
+    "jev": {
+      "frightening": 0.55,
+      "insulting": 0.63,
+      "ten_can_follow": 0.38
+    },
+    "model": "google:gemini-helium",
+    "text": "48d472a8646b"
+  },
+  "miyazawa-chumon-no-oi-ryoriten": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "Talk of shooting deer",
+      "Dogs foam and die (later return)",
+      "Threat of being eaten",
+      "Locked-room peril"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Two lost hunters find a grand mountain restaurant where every door has a strange new order to follow.",
+    "jev": {
+      "frightening": 0.78,
+      "insulting": 0.02,
+      "ten_can_follow": 0.87
+    },
+    "model": "google:gemini-helium",
+    "text": "35a13c0b328a"
+  },
+  "mrs-packletides-tiger": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "animal death",
+      "blackmail"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Determined to outshine a rival, a wealthy Englishwoman travels to India to shoot an elderly, harmless tiger.",
+    "jev": {
+      "frightening": 0.23,
+      "insulting": 0.05,
+      "ten_can_follow": 0.73
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "1a74e089511c"
+  },
+  "mulliners-buck-u-uppo": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "After drinking an experimental tonic, a meek young curate finds himself brimming with unstoppable confidence.",
+    "jev": {
+      "frightening": 0.15,
+      "insulting": 0.02,
+      "ten_can_follow": 0.59
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "a047b1960097"
+  },
+  "my-financial-career": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "Mild oath (\"God knows\")",
+      "Mild language (\"devil\", \"idiot\")"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Banks rattle a nervous man, yet a raise sends him to the manager to open an account with fifty-six dollars.",
+    "jev": {
+      "frightening": 0.18,
+      "insulting": 0.0,
+      "ten_can_follow": 0.72
+    },
+    "model": "google:gemini-helium",
+    "text": "1616f04143b0"
+  },
+  "oh-whistle-and-ill-come-to-you-my-lad": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 3,
+    "death": "none",
+    "content_notes": [
+      "frightening ghost",
+      "anti-Catholic remarks"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "While on a seaside golfing trip, a skeptical professor digs up an old bronze whistle and decides to blow it.",
+    "jev": {
+      "frightening": 0.72,
+      "insulting": 0.01,
+      "ten_can_follow": 0.42
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "25ad54bfbc3e"
+  },
+  "omnilingual": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "ancient corpses",
+      "past mass suicide mentioned",
+      "smoking and alcohol"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An archaeological team on Mars struggles to decipher the written language of a long-dead alien civilization.",
+    "jev": {
+      "frightening": 0.43,
+      "insulting": 0.1,
+      "ten_can_follow": 0.19
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "88f48e1570c2"
+  },
+  "rikki-tikki-tavi": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "animal violence",
+      "threat of snakebite to a child"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Adopted by a family in India, a brave young mongoose must defend his new home from a pair of deadly cobras.",
+    "jev": {
+      "frightening": 0.54,
+      "insulting": 0.05,
+      "ten_can_follow": 0.85
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "48e8b806f818"
+  },
+  "rip-van-winkle": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "alcohol consumption",
+      "marital conflict",
+      "dated racial language"
+    ],
+    "slurs": [
+      "squaw"
+    ],
+    "stereotypes": [],
+    "hook": "Escaping his nagging wife, an idle villager climbs into the mountains and shares a drink with strange, silent men.",
+    "jev": {
+      "frightening": 0.49,
+      "insulting": 0.14,
+      "ten_can_follow": 0.56
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "cb2311562970"
+  },
+  "rocket-summer": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "threats of violence",
+      "grotesque imagery",
+      "mob stampede"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Convinced humanity is unready for space, a company president tries to halt the launch of the first Moon rocket.",
+    "jev": {
+      "frightening": 0.72,
+      "insulting": 0.03,
+      "ten_can_follow": 0.24
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "9a67610ee0a6"
+  },
+  "silver-blaze": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "murder investigation",
+      "blunt-force head injury described",
+      "drugging of a stable boy",
+      "attempted maiming of a horse"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "generalizations about traveling gypsies being shifty and evasive of police"
+    ],
+    "hook": "When a championship racehorse vanishes and its trainer is found murdered, Sherlock Holmes travels to Dartmoor.",
+    "jev": {
+      "frightening": 0.44,
+      "insulting": 0.11,
+      "ten_can_follow": 0.38
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "e454924de392"
+  },
+  "sredni-vashtar": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "fatal animal attack off-page",
+      "emotional child abuse",
+      "macabre tone"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A sickly boy living under the thumb of a strict guardian secretly worships a caged ferret as a vengeful god.",
+    "jev": {
+      "frightening": 0.61,
+      "insulting": 0.01,
+      "ten_can_follow": 0.61
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "a4805afc6e4b"
+  },
+  "the-1-000-000-bank-note": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "alcohol use",
+      "gambling references"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A penniless American stranded in London is given a million-pound bank note as an experiment by two wealthy brothers.",
+    "jev": {
+      "frightening": 0.19,
+      "insulting": 0.02,
+      "ten_can_follow": 0.5
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "4836ab02a4aa"
+  },
+  "the-absence-of-mr-glass": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "Theories of racial determinism",
+      "False suspicion of murder"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "Celts portrayed as superstitious and unworldly"
+    ],
+    "hook": "An expert criminologist and a quiet priest investigate a locked room where a young lodger is found bound and gagged.",
+    "jev": {
+      "frightening": 0.35,
+      "insulting": 0.82,
+      "ten_can_follow": 0.53
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "80e40e0d9204"
+  },
+  "the-adventure-of-the-blue-carbuncle": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "Mentions of past murders and a suicide"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When a stolen jewel is found inside a Christmas goose, Sherlock Holmes sets out to trace the bird across London.",
+    "jev": {
+      "frightening": 0.24,
+      "insulting": 0.03,
+      "ten_can_follow": 0.48
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "eb40b006624c"
+  },
+  "the-adventure-of-the-cheap-flat": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "break-in",
+      "off-page murder",
+      "gun and knife threat"
+    ],
+    "slurs": [
+      "Jap"
+    ],
+    "stereotypes": [
+      "stereotyped Italian gangster dialect"
+    ],
+    "hook": "Poirot investigates why a luxury London flat is being rented out for an impossibly low price.",
+    "jev": {
+      "frightening": 0.56,
+      "insulting": 0.14,
+      "ten_can_follow": 0.44
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "117032b3bc2f"
+  },
+  "the-adventure-of-the-egyptian-tomb": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "suicide on the page",
+      "murders by poison discussed"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When archaeologists opening an ancient Egyptian tomb die in rapid succession, Hercule Poirot investigates the curse.",
+    "jev": {
+      "frightening": 0.53,
+      "insulting": 0.11,
+      "ten_can_follow": 0.42
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "2402e3019425"
+  },
+  "the-adventure-of-the-italian-nobleman": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "murder",
+      "mildly graphic description of a corpse"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "casual stereotyping of Italians by the police"
+    ],
+    "hook": "A frantic phone call sends Hercule Poirot to a luxury flat, where a dinner for three has ended in murder.",
+    "jev": {
+      "frightening": 0.5,
+      "insulting": 0.15,
+      "ten_can_follow": 0.43
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "f58ef23aa13f"
+  },
+  "the-adventure-of-the-six-napoleons": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "murder",
+      "description of a bloody corpse"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "Italians portrayed as hot-tempered criminals and mafiosi"
+    ],
+    "hook": "Sherlock Holmes investigates a series of bizarre burglaries where the thief steals and smashes cheap busts of Napoleon.",
+    "jev": {
+      "frightening": 0.64,
+      "insulting": 0.58,
+      "ten_can_follow": 0.48
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "689c0b66f764"
+  },
+  "the-adventure-of-the-speckled-band": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "murder by venomous snake",
+      "threat of domestic violence"
+    ],
+    "slurs": [
+      "gipsies"
+    ],
+    "stereotypes": [
+      "Romani people depicted as vagrants and suspected criminals",
+      "colonial tropes about the tropics causing violent madness"
+    ],
+    "hook": "A terrified woman turns to Sherlock Holmes after hearing the same mysterious whistle that signaled her sister's murder.",
+    "jev": {
+      "frightening": 0.68,
+      "insulting": 0.21,
+      "ten_can_follow": 0.37
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "56a1b080568a"
+  },
+  "the-arrest-of-arsene-lupin": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "theft"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A telegram warns transatlantic passengers that the elusive thief Arsène Lupin is aboard in disguise.",
+    "jev": {
+      "frightening": 0.33,
+      "insulting": 0.01,
+      "ten_can_follow": 0.4
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "f06c5777fdca"
+  },
+  "the-babus-of-nayanjore": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Annoyed by an impoverished nobleman's relentless family pride, an arrogant young man plays a cruel trick on him.",
+    "jev": {
+      "frightening": 0.16,
+      "insulting": 0.1,
+      "ten_can_follow": 0.44
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "b51e7c82941e"
+  },
+  "the-bet": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "discussion of capital punishment",
+      "solitary confinement and depression",
+      "contemplated murder",
+      "alcohol and tobacco mentioned",
+      "bleak philosophical themes"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A wealthy banker bets a young lawyer two million that he cannot spend fifteen years in solitary confinement.",
+    "jev": {
+      "frightening": 0.64,
+      "insulting": 0.01,
+      "ten_can_follow": 0.21
+    },
+    "model": "google:gemini-helium",
+    "text": "fcc8bd37263e"
+  },
+  "the-blue-cross": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A French detective tracks a master criminal across London by following a trail of bizarre and nonsensical incidents.",
+    "jev": {
+      "frightening": 0.23,
+      "insulting": 0.05,
+      "ten_can_follow": 0.42
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "db56bb393930"
+  },
+  "the-book-of-beasts": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "cartoonish peril",
+      "people swallowed whole"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A newly crowned boy king opens a forbidden magical volume and accidentally unleashes a rampaging red dragon.",
+    "jev": {
+      "frightening": 0.39,
+      "insulting": 0.01,
+      "ten_can_follow": 0.85
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "a42aee5be03d"
+  },
+  "the-cabuliwallah": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "off-page stabbing",
+      "imprisonment"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An Afghan fruit pedlar in Calcutta forms an unlikely bond with a writer's talkative five-year-old daughter.",
+    "jev": {
+      "frightening": 0.26,
+      "insulting": 0.11,
+      "ten_can_follow": 0.67
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "8841b9243bb0"
+  },
+  "the-canterville-ghost": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "past murder and starvation",
+      "mentions of suicide",
+      "mild macabre imagery",
+      "kidnapping suspicion"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "Romani people suspected of child theft"
+    ],
+    "hook": "A modern American family moves into an ancient English manor, completely unimpressed by the resident ghost.",
+    "jev": {
+      "frightening": 0.51,
+      "insulting": 0.03,
+      "ten_can_follow": 0.58
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "e1c0700854c1"
+  },
+  "the-case-of-the-missing-will": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An eccentric uncle hides his true will and gives his educated niece one year to outsmart him and claim her inheritance.",
+    "jev": {
+      "frightening": 0.22,
+      "insulting": 0.01,
+      "ten_can_follow": 0.35
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "20d0d62ded81"
+  },
+  "the-cask-of-amontillado": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 3,
+    "death": "happens",
+    "content_notes": [
+      "premeditated revenge murder",
+      "victim walled up alive",
+      "heavy drinking and intoxication",
+      "catacombs lined with human bones",
+      "claustrophobic horror"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "Italians portrayed as insincere quacks"
+    ],
+    "hook": "During carnival, a man bent on revenge lures a drunken rival into his catacombs to judge a rare wine.",
+    "jev": {
+      "frightening": 0.81,
+      "insulting": 0.51,
+      "ten_can_follow": 0.4
+    },
+    "model": "google:gemini-helium",
+    "text": "97821ff4158a"
+  },
+  "the-cat-that-walked-by-himself": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When the first humans tame the wild beasts, an independent cat tries to win food and warmth on his own terms.",
+    "jev": {
+      "frightening": 0.21,
+      "insulting": 0.03,
+      "ten_can_follow": 0.86
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "2b0981487558"
+  },
+  "the-clicking-of-cuthbert": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "comic references to assassinations and executions",
+      "infrequent mild profanity (dammit, dam)"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "comic caricature of Russians"
+    ],
+    "hook": "To win a cultured woman's heart, a golf champion joins a pretentious literary society and endures grueling lectures.",
+    "jev": {
+      "frightening": 0.16,
+      "insulting": 0.09,
+      "ten_can_follow": 0.35
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "e94333fd9acf"
+  },
+  "the-cop-and-the-anthem": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Facing a freezing winter in New York, a homeless man tries everything he can think of to get arrested.",
+    "jev": {
+      "frightening": 0.22,
+      "insulting": 0.02,
+      "ten_can_follow": 0.52
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "afb76b3698bf"
+  },
+  "the-country-of-the-blind": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "threat of forced surgical blinding",
+      "mob violence and physical struggle",
+      "whipping mentioned"
+    ],
+    "slurs": [
+      "half-breeds"
+    ],
+    "stereotypes": [],
+    "hook": "A mountaineer falls into an isolated Andean valley whose sightless inhabitants treat his vision as a disease.",
+    "jev": {
+      "frightening": 0.42,
+      "insulting": 0.11,
+      "ten_can_follow": 0.35
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "ab3825f22e47"
+  },
+  "the-crime-of-the-brigadier": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "horse shot and killed",
+      "fox killed with a sword",
+      "wartime gunfire"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Trapped behind English lines, a French cavalry officer steals an enemy horse and is swept into a wild fox hunt.",
+    "jev": {
+      "frightening": 0.29,
+      "insulting": 0.04,
+      "ten_can_follow": 0.61
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "3b1ca042b6cd"
+  },
+  "the-crystal-egg": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "domestic unhappiness",
+      "character death from illness",
+      "references to alcohol"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An unhappy London shopkeeper peers into a strange glass egg and glimpses an alien landscape.",
+    "jev": {
+      "frightening": 0.39,
+      "insulting": 0.21,
+      "ten_can_follow": 0.31
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "d6ac5935158a"
+  },
+  "the-devoted-friend": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "accidental drowning",
+      "emotional manipulation"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A rich miller constantly takes advantage of a gentle gardener while claiming to be his most devoted friend.",
+    "jev": {
+      "frightening": 0.46,
+      "insulting": 0.0,
+      "ten_can_follow": 0.65
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "301ace0a0d23"
+  },
+  "the-disappearance-of-mr-davenheim": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Hercule Poirot wagers he can solve the disappearance of a wealthy banker without leaving his armchair.",
+    "jev": {
+      "frightening": 0.29,
+      "insulting": 0.04,
+      "ten_can_follow": 0.41
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "e93595ab61d8"
+  },
+  "the-dolls-house": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "class prejudice",
+      "childhood bullying"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When the Burnell girls get an exquisite doll's house, two outcast schoolmates are forbidden to see it.",
+    "jev": {
+      "frightening": 0.24,
+      "insulting": 0.04,
+      "ten_can_follow": 0.73
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "8af475315029"
+  },
+  "the-door-in-the-wall": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "fatal fall",
+      "childhood physical punishment",
+      "school bullying"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A politician confides that his life has been haunted by memories of an enchanted garden behind a hidden door.",
+    "jev": {
+      "frightening": 0.48,
+      "insulting": 0.01,
+      "ten_can_follow": 0.25
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "29f4c13fbb21"
+  },
+  "the-drovers-wife": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "past child death mentioned",
+      "colonial racial attitudes",
+      "peril with a venomous snake"
+    ],
+    "slurs": [
+      "gin"
+    ],
+    "stereotypes": [
+      "Aboriginal Australian depicted as deceitful and untrustworthy"
+    ],
+    "hook": "Alone with her children in an isolated bush cabin, a mother sits up through the night watching for a venomous snake.",
+    "jev": {
+      "frightening": 0.7,
+      "insulting": 0.84,
+      "ten_can_follow": 0.62
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "527985b8eedc"
+  },
+  "the-elephants-child": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "cartoonish violence",
+      "spanking"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A curious young elephant journeys to the Limpopo River to find out what the crocodile eats for dinner.",
+    "jev": {
+      "frightening": 0.35,
+      "insulting": 0.07,
+      "ten_can_follow": 0.85
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "4ea2730a8f01"
+  },
+  "the-eyes-have-it": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A man reading an ordinary paperback becomes convinced that aliens who can detach their body parts are among us.",
+    "jev": {
+      "frightening": 0.55,
+      "insulting": 0.0,
+      "ten_can_follow": 0.7
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "e373996a69f4"
+  },
+  "the-final-problem": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "assassination attempts",
+      "firearm drawn",
+      "arson",
+      "characters fall to their deaths",
+      "cigarette smoking",
+      "mentions of murder and hanging"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Targeted by London's hidden criminal mastermind, Sherlock Holmes and Watson flee across Europe to stay alive.",
+    "jev": {
+      "frightening": 0.61,
+      "insulting": 0.02,
+      "ten_can_follow": 0.38
+    },
+    "model": "google:gemini-helium",
+    "text": "67e65a4178e3"
+  },
+  "the-flowering-of-the-strange-orchid": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "creepy plant attack with blood loss",
+      "period colonial racism"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "disparaging colonial remarks about indigenous Andaman Islanders"
+    ],
+    "hook": "A quiet man buys an unidentified dried orchid root found beside the body of a dead collector.",
+    "jev": {
+      "frightening": 0.77,
+      "insulting": 0.9,
+      "ten_can_follow": 0.62
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "0ce33903051a"
+  },
+  "the-flying-stars": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "drugging",
+      "antisemitic remark"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "antisemitic stereotype"
+    ],
+    "hook": "During an amateur Christmas pantomime, three priceless diamonds vanish from a wealthy guest's pocket.",
+    "jev": {
+      "frightening": 0.21,
+      "insulting": 0.28,
+      "ten_can_follow": 0.39
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "7404a976c9eb"
+  },
+  "the-giant-tortoises-golden-rule": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "Dead parents mentioned",
+      "Hunting and skinning animals",
+      "Panther shot dead",
+      "Severely wounded tortoise",
+      "Severe fever and delirium"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A sick man hunting in the Andes spares a wounded giant tortoise, not knowing he will soon need her help himself.",
+    "jev": {
+      "frightening": 0.33,
+      "insulting": 0.01,
+      "ten_can_follow": 0.86
+    },
+    "model": "google:gemini-helium",
+    "text": "57e49ebe330f"
+  },
+  "the-gift-of-the-magi": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "With only $1.87 on Christmas Eve, Della searches for a way to buy her husband a worthy present.",
+    "jev": {
+      "frightening": 0.18,
+      "insulting": 0.01,
+      "ten_can_follow": 0.7
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "bd6ae5654537"
+  },
+  "the-great-sermon-handicap": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "gambling"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Bertie Wooster and his friends pool their money to bet on which local vicar will preach the longest Sunday sermon.",
+    "jev": {
+      "frightening": 0.09,
+      "insulting": 0.01,
+      "ten_can_follow": 0.29
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "053858ce69e0"
+  },
+  "the-griffin-and-the-minor-canon": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "creature death"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "The last living griffin visits a quiet town to admire a stone carving of himself on the church door.",
+    "jev": {
+      "frightening": 0.44,
+      "insulting": 0.01,
+      "ten_can_follow": 0.77
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "2978fab5c406"
+  },
+  "the-happy-prince": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "death of an animal",
+      "extreme poverty",
+      "threatened child abuse"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "stereotypical portrayal of Jewish moneylenders"
+    ],
+    "hook": "A gilded statue weeping over the city's poverty enlists a migrating swallow to give away all his precious jewels.",
+    "jev": {
+      "frightening": 0.45,
+      "insulting": 0.11,
+      "ten_can_follow": 0.77
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "3d627b78a41b"
+  },
+  "the-hoard-of-the-gibbelins": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "man-eating creatures",
+      "character hanged"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A knight devises an unusual plan to cross the edge of the world and rob the man-eating Gibbelins of their hoard.",
+    "jev": {
+      "frightening": 0.7,
+      "insulting": 0.01,
+      "ten_can_follow": 0.62
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "6a415dca59e7"
+  },
+  "the-interlopers": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "threats of murder",
+      "mild swearing (damned, damnation)",
+      "injuries and blood from falling tree",
+      "wine drinking",
+      "dark cliffhanger ending"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Two bitter rivals meet in a stormy forest to settle a family feud, then a falling tree traps them side by side.",
+    "jev": {
+      "frightening": 0.68,
+      "insulting": 0.01,
+      "ten_can_follow": 0.62
+    },
+    "model": "google:gemini-helium",
+    "text": "bd0968f078aa"
+  },
+  "the-invisible-man": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "murder",
+      "stalking"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A wealthy inventor receives death threats from an unseen stalker who seems able to enter locked rooms unnoticed.",
+    "jev": {
+      "frightening": 0.53,
+      "insulting": 0.03,
+      "ten_can_follow": 0.33
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "16810e80afbb"
+  },
+  "the-jewel-robbery-at-the-grand-metropolitan": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When a guest's pearl necklace vanishes from her seaside hotel room, Poirot steps in to uncover how it was stolen.",
+    "jev": {
+      "frightening": 0.17,
+      "insulting": 0.09,
+      "ten_can_follow": 0.5
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "18e09ff48d06"
+  },
+  "the-kidnapped-prime-minister": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "attempted assassination",
+      "kidnapping"
+    ],
+    "slurs": [
+      "Boches"
+    ],
+    "stereotypes": [],
+    "hook": "After the British Prime Minister is kidnapped on his way to France, Hercule Poirot has twenty-four hours to find him.",
+    "jev": {
+      "frightening": 0.33,
+      "insulting": 0.23,
+      "ten_can_follow": 0.42
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "acc0b2826a80"
+  },
+  "the-lady-of-the-barge": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A barge mate brings his girl on a river trip, but a petty feud leads to trouble when the captain's wife meets the boat.",
+    "jev": {
+      "frightening": 0.24,
+      "insulting": 0.01,
+      "ten_can_follow": 0.54
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "45d34e293fcb"
+  },
+  "the-lady-or-the-tiger": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "execution by wild animal mentioned"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A young man on trial in a king's arena must open one of two doors, facing either a ravenous tiger or a bride.",
+    "jev": {
+      "frightening": 0.63,
+      "insulting": 0.03,
+      "ten_can_follow": 0.44
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "245620c348f7"
+  },
+  "the-last-leaf": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "severe illness",
+      "loss of the will to live",
+      "death of a friend"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A sick young artist in Greenwich Village becomes convinced she will die when the last leaf falls from a vine outside.",
+    "jev": {
+      "frightening": 0.46,
+      "insulting": 0.37,
+      "ten_can_follow": 0.54
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "c94f76401ef0"
+  },
+  "the-learned-adventure-of-the-dragons-head": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "burglary",
+      "brief mention of cannibalism"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A ten-year-old boy buys a cheap old book that immediately attracts suspicious offers and midnight burglars.",
+    "jev": {
+      "frightening": 0.35,
+      "insulting": 0.02,
+      "ten_can_follow": 0.55
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "75018dad724d"
+  },
+  "the-leech": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "mild profanity",
+      "mass casualties mentioned"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A strange rock found in a roadside ditch begins absorbing everything that touches it and growing relentlessly.",
+    "jev": {
+      "frightening": 0.64,
+      "insulting": 0.01,
+      "ten_can_follow": 0.5
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "5d3309c2ec8c"
+  },
+  "the-legend-of-sleepy-hollow": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "hard",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "corporal punishment of schoolchildren",
+      "racial caricatures"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "caricatured portrayal of Black people"
+    ],
+    "hook": "A superstitious schoolmaster in a quiet Hudson Valley village competes for an heiress and dreads a local ghost.",
+    "jev": {
+      "frightening": 0.69,
+      "insulting": 0.78,
+      "ten_can_follow": 0.48
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "b5c517cdd59f"
+  },
+  "the-loaded-dog": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "animal death from an explosion",
+      "mild swearing and minced oaths",
+      "dated racial language",
+      "comic peril"
+    ],
+    "slurs": [
+      "half-caste"
+    ],
+    "stereotypes": [],
+    "hook": "Three gold miners make a bomb to catch fish, but their playful dog grabs the explosive just as the fuse is lit.",
+    "jev": {
+      "frightening": 0.34,
+      "insulting": 0.55,
+      "ten_can_follow": 0.81
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "2c6828804868"
+  },
+  "the-long-hole": {
+    "rating": "kids",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Two rival golfers play a single sixteen-mile hole across the countryside to decide who gets to propose to a newcomer.",
+    "jev": {
+      "frightening": 0.09,
+      "insulting": 0.01,
+      "ten_can_follow": 0.41
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "45760f988464"
+  },
+  "the-lumber-room": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Left behind in disgrace while his cousins go to the beach, Nicholas uses the quiet afternoon to explore a locked room.",
+    "jev": {
+      "frightening": 0.19,
+      "insulting": 0.01,
+      "ten_can_follow": 0.81
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "17c23a5f7051"
+  },
+  "the-machine-stops": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "apocalyptic mass death",
+      "mentions of infanticide and euthanasia",
+      "claustrophobic distress"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Living alone in an underground cell run by the Machine, a woman receives an urgent plea to visit her rebellious son.",
+    "jev": {
+      "frightening": 0.75,
+      "insulting": 0.04,
+      "ten_can_follow": 0.19
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "4343ee35e815"
+  },
+  "the-magic-plus-fours": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "dated Jewish merchant caricature",
+      "outdated language for physical disability"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "pushy Jewish secondhand clothiers"
+    ],
+    "hook": "A terrible golfer buys an eye-watering pair of secondhand plus fours that somehow turns him into an arrogant champion.",
+    "jev": {
+      "frightening": 0.12,
+      "insulting": 0.04,
+      "ten_can_follow": 0.5
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "8cf6f2b641f3"
+  },
+  "the-magic-shop": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A father takes his young son into an elusive London magic shop where the illusions seem entirely too real.",
+    "jev": {
+      "frightening": 0.63,
+      "insulting": 0.02,
+      "ten_can_follow": 0.68
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "6203e1161cd2"
+  },
+  "the-man-who-could-work-miracles": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "comic apocalyptic destruction",
+      "alcohol references"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "While arguing in a pub, an ordinary clerk finds he can perform actual miracles simply by willing them.",
+    "jev": {
+      "frightening": 0.56,
+      "insulting": 0.01,
+      "ten_can_follow": 0.48
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "7ef6509fcd8a"
+  },
+  "the-medal-of-brigadier-gerard": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "wartime violence",
+      "combat deaths"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "Cossacks portrayed as grotesque and bloodthirsty savages"
+    ],
+    "hook": "Napoleon entrusts a vain French hussar with an urgent dispatch to carry straight through enemy-held territory.",
+    "jev": {
+      "frightening": 0.49,
+      "insulting": 0.38,
+      "ten_can_follow": 0.58
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "d3c74d911886"
+  },
+  "the-million-dollar-bond-robbery": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When a million dollars in bonds vanishes from a locked trunk aboard an ocean liner, Hercule Poirot takes the case.",
+    "jev": {
+      "frightening": 0.16,
+      "insulting": 0.01,
+      "ten_can_follow": 0.37
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "17b1b13b576f"
+  },
+  "the-monkeys-paw": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 3,
+    "death": "happens",
+    "content_notes": [
+      "fatal industrial accident",
+      "mutilation mentioned",
+      "grief",
+      "intense dread"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An old couple takes a mummified paw that grants three wishes, despite warnings that tampering with fate brings ruin.",
+    "jev": {
+      "frightening": 0.76,
+      "insulting": 0.06,
+      "ten_can_follow": 0.47
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "ec852e5b0b20"
+  },
+  "the-most-dangerous-game": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 3,
+    "death": "happens",
+    "content_notes": [
+      "hunting humans for sport",
+      "violence and implied murder",
+      "dog killed in stake trap",
+      "threat of torture",
+      "shipwrecks and drowning peril",
+      "racist dehumanization by villain",
+      "alcohol and smoking",
+      "dated language for disability"
+    ],
+    "slurs": [
+      "mongrels"
+    ],
+    "stereotypes": [
+      "Cossacks called inherently savage",
+      "racist dehumanization of shipwrecked sailors",
+      "deaf-mute servant portrayed as simple and brutish"
+    ],
+    "hook": "A hunter falls overboard near Ship-Trap Island and finds shelter with a cultured general who plays a deadly game.",
+    "jev": {
+      "frightening": 0.85,
+      "insulting": 0.82,
+      "ten_can_follow": 0.31
+    },
+    "model": "google:gemini-helium",
+    "text": "6c08447d50bb"
+  },
+  "the-musgrave-ritual": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "discovery of a suffocated corpse",
+      "entombment",
+      "implied murder and revenge"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "fiery, vengeful Welsh stereotype"
+    ],
+    "hook": "Sherlock Holmes decodes an enigmatic family catechism to find a missing butler on an ancient Sussex estate.",
+    "jev": {
+      "frightening": 0.64,
+      "insulting": 0.05,
+      "ten_can_follow": 0.32
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "a5c0dcd411c2"
+  },
+  "the-necklace": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "crushing debt",
+      "poverty"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "After borrowing a glittering diamond necklace for a high-society ball, a clerk's wife realizes it has vanished.",
+    "jev": {
+      "frightening": 0.23,
+      "insulting": 0.01,
+      "ten_can_follow": 0.41
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "5111f8909ed8"
+  },
+  "the-new-accelerator": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "untested drug experimentation",
+      "mistreatment of a pet dog",
+      "period racial generalizations"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "claim that Jews and Orientals mature faster and think more quickly"
+    ],
+    "hook": "A professor invents an elixir that speeds up the body so much that the rest of the world appears entirely frozen.",
+    "jev": {
+      "frightening": 0.38,
+      "insulting": 0.67,
+      "ten_can_follow": 0.51
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "32151cbc3132"
+  },
+  "the-notorious-jumping-frog-of-calaveras-county": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "happens",
+    "content_notes": [
+      "gambling",
+      "animal fighting",
+      "animal cruelty"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An old-timer corners a visitor to spin tales about a compulsive gambler who trained a champion jumping frog.",
+    "jev": {
+      "frightening": 0.12,
+      "insulting": 0.02,
+      "ten_can_follow": 0.62
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "6595390ad7b7"
+  },
+  "the-open-window": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A nervous man seeking a quiet rest cure is told a chilling family tragedy while waiting to meet his hostess.",
+    "jev": {
+      "frightening": 0.57,
+      "insulting": 0.07,
+      "ten_can_follow": 0.64
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "59d1c963b62c"
+  },
+  "the-purity-of-the-turf": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "gambling on village sports",
+      "mild trickery"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Bertie and his friends form a betting syndicate to wager on the races at an English village school treat.",
+    "jev": {
+      "frightening": 0.18,
+      "insulting": 0.01,
+      "ten_can_follow": 0.48
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "388af3d4fa05"
+  },
+  "the-purloined-letter": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "political blackmail",
+      "tobacco smoking"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "Neapolitan servants described as easily made drunk"
+    ],
+    "hook": "A stolen royal letter is used for blackmail, but the Parisian police cannot find it anywhere in the thief's house.",
+    "jev": {
+      "frightening": 0.23,
+      "insulting": 0.07,
+      "ten_can_follow": 0.24
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "837b92d292c9"
+  },
+  "the-queens-necklace": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A famous diamond necklace vanishes overnight from a bolted bedroom, baffling the police for years.",
+    "jev": {
+      "frightening": 0.3,
+      "insulting": 0.01,
+      "ten_can_follow": 0.46
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "da09fc3a18d6"
+  },
+  "the-queer-feet": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "off-page death of a servant",
+      "period stereotyping of a Jewish character"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "stereotyped Jewish hotel proprietor"
+    ],
+    "hook": "While waiting in an exclusive London hotel, Father Brown deduces a daring theft from footsteps in the corridor.",
+    "jev": {
+      "frightening": 0.28,
+      "insulting": 0.12,
+      "ten_can_follow": 0.36
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "bd2f7b57a9a6"
+  },
+  "the-ransom-of-red-chief": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "racial slurs",
+      "comic violence",
+      "kidnapping"
+    ],
+    "slurs": [
+      "niggerhead",
+      "redskin"
+    ],
+    "stereotypes": [
+      "stereotypical depictions of Native Americans"
+    ],
+    "hook": "Two con men kidnap a wealthy Alabama man's ten-year-old son, only to find the wild boy impossible to handle.",
+    "jev": {
+      "frightening": 0.27,
+      "insulting": 0.69,
+      "ten_can_follow": 0.73
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "c71ee8c7e6fa"
+  },
+  "the-redheaded-league": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "mild peril",
+      "tobacco use"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A pawnbroker is paid a fortune just to copy the encyclopedia, then his bizarre employers vanish without a trace.",
+    "jev": {
+      "frightening": 0.39,
+      "insulting": 0.03,
+      "ten_can_follow": 0.54
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "f2009ff006e3"
+  },
+  "the-redhill-sisterhood": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "burglary"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Detective Loveday Brooke investigates an unusual sisterhood whose travels are followed by country-house burglaries.",
+    "jev": {
+      "frightening": 0.38,
+      "insulting": 0.01,
+      "ten_can_follow": 0.34
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "b44d61f23a7b"
+  },
+  "the-reigate-puzzle": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "murder investigation",
+      "physical assault"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "While resting in Surrey, Holmes investigates a country-house burglary that ended in the murder of a coachman.",
+    "jev": {
+      "frightening": 0.5,
+      "insulting": 0.01,
+      "ten_can_follow": 0.42
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "5d050714ad43"
+  },
+  "the-remarkable-rocket": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "At a royal wedding, an extraordinarily vain firework boasts to all his companions of his supreme importance.",
+    "jev": {
+      "frightening": 0.15,
+      "insulting": 0.01,
+      "ten_can_follow": 0.78
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "c85a44c117c1"
+  },
+  "the-reverent-wooing-of-archibald": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "comic references to violence",
+      "alcohol and smoking"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Archibald tries to woo a haughty heiress by pretending to love complex literature instead of his beloved hen impressions.",
+    "jev": {
+      "frightening": 0.25,
+      "insulting": 0.01,
+      "ten_can_follow": 0.42
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "664b1d024a32"
+  },
+  "the-schartz-metterklume-method": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "comic reference to domestic violence"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Mistaken for a newly hired governess at a country station, an outspoken aristocrat decides to play along.",
+    "jev": {
+      "frightening": 0.2,
+      "insulting": 0.01,
+      "ten_can_follow": 0.67
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "550d61f27a2b"
+  },
+  "the-selfish-giant": {
+    "rating": "kids",
+    "age_from": 7,
+    "reading": "easy",
+    "scary": 0,
+    "death": "happens",
+    "content_notes": [
+      "peaceful death from old age",
+      "Christian allegory with stigmata"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "After a giant bans children from his beautiful garden, winter sets in and refuses to leave.",
+    "jev": {
+      "frightening": 0.37,
+      "insulting": 0.01,
+      "ten_can_follow": 0.84
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "27d0f0891914"
+  },
+  "the-signal-man": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 3,
+    "death": "happens",
+    "content_notes": [
+      "Ghostly apparitions and premonitions",
+      "Past train fatalities mentioned",
+      "Character killed by train off-page",
+      "Eerie, suspenseful atmosphere"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A curious traveler visits a lonely railway signal-man haunted by a mysterious figure at the tunnel mouth.",
+    "jev": {
+      "frightening": 0.74,
+      "insulting": 0.01,
+      "ten_can_follow": 0.4
+    },
+    "model": "google:gemini-helium",
+    "text": "e67896afcc7f"
+  },
+  "the-spiders-thread": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "Imagery of Hell",
+      "Pond of Blood",
+      "Mention of torture",
+      "Mention of murder and arson"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "The Buddha lowers a single spider's thread into Hell to give a condemned robber one chance to escape.",
+    "jev": {
+      "frightening": 0.63,
+      "insulting": 0.01,
+      "ten_can_follow": 0.78
+    },
+    "model": "google:gemini-helium",
+    "text": "9e1a2cf3de0a"
+  },
+  "the-star": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "mass casualties",
+      "global cataclysm",
+      "dated racial language"
+    ],
+    "slurs": [
+      "Hottentots"
+    ],
+    "stereotypes": [
+      "primitive portrayal of Africans"
+    ],
+    "hook": "When a rogue star collides with Neptune and veers toward Earth, astronomers realize a global disaster is coming.",
+    "jev": {
+      "frightening": 0.76,
+      "insulting": 0.52,
+      "ten_can_follow": 0.42
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "61c69b72e712"
+  },
+  "the-stolen-bacillus": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "threat of mass poisoning"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A visitor steals a tube of deadly cholera bacteria from a London laboratory, sparking a frantic cab chase.",
+    "jev": {
+      "frightening": 0.44,
+      "insulting": 0.3,
+      "ten_can_follow": 0.56
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "6e2c55101fe9"
+  },
+  "the-stolen-white-elephant": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "Comic violence and mass deaths",
+      "Gruesome details played for laughs",
+      "Animal is shot and dies",
+      "Rotting elephant carcass",
+      "Alcohol references",
+      "Mild name-calling (\"fool\", \"Ass\")",
+      "Dated reference to minstrel shows"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "Exaggerated dialect in Irish women's notes",
+      "Broad generalization of \"Oriental ideas\""
+    ],
+    "hook": "When a sacred white elephant vanishes in Jersey City, the chief detective launches a sprawling, chaotic hunt.",
+    "jev": {
+      "frightening": 0.52,
+      "insulting": 0.13,
+      "ten_can_follow": 0.59
+    },
+    "model": "google:gemini-helium",
+    "text": "6a905044fe68"
+  },
+  "the-story-of-ali-cogia": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "execution by hanging",
+      "theft and betrayal",
+      "false oath in court",
+      "brief mention of eunuchs"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Before leaving on a pilgrimage, a merchant hides his gold under a jar of olives in a friend's shop.",
+    "jev": {
+      "frightening": 0.35,
+      "insulting": 0.02,
+      "ten_can_follow": 0.74
+    },
+    "model": "google:gemini-helium",
+    "text": "b0018474aced"
+  },
+  "the-storyteller": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "dark humor",
+      "child eaten by a wolf in a fairy tale"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "To quiet three restless children on a train, a bachelor tells them an unconventional tale about a terribly good girl.",
+    "jev": {
+      "frightening": 0.63,
+      "insulting": 0.0,
+      "ten_can_follow": 0.84
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "3d56dbff2cd2"
+  },
+  "the-street-that-wasnt-there": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "global plague and mass casualties mentioned",
+      "existential dread"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An eccentric recluse notices that a city block on his daily walking route has vanished into thin air.",
+    "jev": {
+      "frightening": 0.73,
+      "insulting": 0.01,
+      "ten_can_follow": 0.34
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "3642af6e00cf"
+  },
+  "the-taoist-priest-of-lao-shan": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "Wine drinking",
+      "Mild slapstick injury"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A pampered man climbs a mountain seeking Taoist magic, only to spend his days chopping firewood.",
+    "jev": {
+      "frightening": 0.26,
+      "insulting": 0.01,
+      "ten_can_follow": 0.72
+    },
+    "model": "google:gemini-helium",
+    "text": "ef71bdcb920d"
+  },
+  "the-tell-tale-heart": {
+    "rating": "mature",
+    "age_from": 13,
+    "reading": "medium",
+    "scary": 3,
+    "death": "happens",
+    "content_notes": [
+      "premeditated murder",
+      "suffocation of an elderly man",
+      "dismemberment of a corpse",
+      "brief blood reference",
+      "madness and paranoia",
+      "intense psychological horror",
+      "mild profanity (damned, Oh God)"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A nervous man insists he is sane while recounting his nightly plan to rid himself of an old man's clouded eye.",
+    "jev": {
+      "frightening": 0.85,
+      "insulting": 0.0,
+      "ten_can_follow": 0.37
+    },
+    "model": "google:gemini-helium",
+    "text": "7dcb3588e99b"
+  },
+  "the-toys-of-peace": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An uncle tries to curb his nephews' obsession with war by giving them a set of wholesome civilian toys.",
+    "jev": {
+      "frightening": 0.22,
+      "insulting": 0.03,
+      "ten_can_follow": 0.75
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "5ea591bd685b"
+  },
+  "the-tremendous-adventures-of-major-brown": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "mild peril",
+      "brief scuffle"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A retired soldier's quiet life is upended when he finds a death threat spelled out in a bed of yellow pansies.",
+    "jev": {
+      "frightening": 0.58,
+      "insulting": 0.02,
+      "ten_can_follow": 0.32
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "12c9b62b628a"
+  },
+  "the-truth-about-george": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "stammering played for comedy",
+      "escaped asylum patient"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "To cure his stammer and propose to the vicar's daughter, a shy young man must strike up conversations with strangers.",
+    "jev": {
+      "frightening": 0.36,
+      "insulting": 0.17,
+      "ten_can_follow": 0.6
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "d9f57cb99760"
+  },
+  "the-truth-about-pyecraft": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "Mockery of fatness",
+      "Alcohol and tobacco use"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Desperate to slim down, an immensely fat London clubman begs an acquaintance for a mysterious ancestral potion.",
+    "jev": {
+      "frightening": 0.33,
+      "insulting": 0.31,
+      "ten_can_follow": 0.57
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "7a3bb6ce9ad5"
+  },
+  "the-tunnel-under-the-world": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "gun violence",
+      "homophobic slur",
+      "existential dread"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Guy Burckhardt wakes from a violent nightmare to find his town reliving the exact same day over and over.",
+    "jev": {
+      "frightening": 0.7,
+      "insulting": 0.02,
+      "ten_can_follow": 0.26
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "d15983d9be1a"
+  },
+  "three-questions": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "bloody injury",
+      "mention of past execution"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A king visits a wise hermit in the woods to learn the secret of never failing at anything.",
+    "jev": {
+      "frightening": 0.34,
+      "insulting": 0.0,
+      "ten_can_follow": 0.76
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "2375fc9602c7"
+  },
+  "to-build-a-fire": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "freezing to death",
+      "severe frostbite",
+      "attempt to kill a dog for warmth"
+    ],
+    "slurs": [
+      "nigger-heads"
+    ],
+    "stereotypes": [],
+    "hook": "A lone traveler and his dog face seventy-five below zero in the Yukon wilderness, where one mistake can be fatal.",
+    "jev": {
+      "frightening": 0.71,
+      "insulting": 0.45,
+      "ten_can_follow": 0.43
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "ba9cf150224d"
+  },
+  "tobermory": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "animal deaths",
+      "plans to poison a pet",
+      "mild innuendo"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When a guest teaches a pet cat to speak, the animal immediately begins revealing everyone's embarrassing secrets.",
+    "jev": {
+      "frightening": 0.28,
+      "insulting": 0.04,
+      "ten_can_follow": 0.56
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "192ed7c456cb"
+  },
+  "toomai-of-the-elephants": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "Elephant capture and captive animal labor",
+      "Colonial-era remarks about native children",
+      "Ritual use of bird blood"
+    ],
+    "slurs": [],
+    "stereotypes": [
+      "Colonial generalization that native children lack nervous sensitivity",
+      "Disparaging remarks against Assamese hill people by plains drivers"
+    ],
+    "hook": "A young mahout's son slips into the midnight jungle on his elephant to find the legendary, secret elephant dance.",
+    "jev": {
+      "frightening": 0.46,
+      "insulting": 0.29,
+      "ten_can_follow": 0.74
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "5bbfb039096a"
+  },
+  "ukridges-accident-syndicate": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "drunkenness",
+      "mild comic injury"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Ukridge schemes to strike it rich by taking out accident insurance on a friend and trying to get him injured.",
+    "jev": {
+      "frightening": 0.2,
+      "insulting": 0.02,
+      "ten_can_follow": 0.44
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "964c88e9f255"
+  },
+  "ukridges-dog-college": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "Comic fraud",
+      "Brief mention of a dead cat used as a lure"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Stanley Ukridge plans to make a fortune training six dogs for the stage, but his unpaid debts quickly catch up to him.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.01,
+      "ten_can_follow": 0.52
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "01ab2d7af75d"
+  },
+  "unpleasantness-at-bludleigh-court": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "hunting references",
+      "comic violence"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A gentle poet visits a country estate where an uncanny influence turns committed animal lovers bloodthirsty.",
+    "jev": {
+      "frightening": 0.2,
+      "insulting": 0.11,
+      "ten_can_follow": 0.52
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "287d4d638923"
+  },
+  "vasilisa-the-fair": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "threat of cannibalism",
+      "macabre imagery",
+      "burned to cinders",
+      "child mistreatment"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Sent into the woods to fetch fire from the witch Baba Yaga, an abused maiden relies on a magic doll to survive.",
+    "jev": {
+      "frightening": 0.78,
+      "insulting": 0.03,
+      "ten_can_follow": 0.73
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "f9470938a713"
+  },
+  "watchbird": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "fatal robot attacks",
+      "patient dies during surgery",
+      "grim dystopian themes"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Autonomous winged drones are deployed across the country to detect and stop violent crimes before they happen.",
+    "jev": {
+      "frightening": 0.59,
+      "insulting": 0.02,
+      "ten_can_follow": 0.49
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "dd637e347d5d"
+  },
+  "whats-he-doing-in-there": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A professor's family panics when Earth's first Martian visitor locks himself in their upstairs bathroom for hours.",
+    "jev": {
+      "frightening": 0.24,
+      "insulting": 0.05,
+      "ten_can_follow": 0.68
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "6484cff17ac2"
+  },
+  "youth": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "dead spaceship crew mentioned",
+      "past planetary atomic warfare mentioned"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Two boys capture strange miniature animals in a barn, hoping to use them to join a visiting circus.",
+    "jev": {
+      "frightening": 0.43,
+      "insulting": 0.03,
+      "ten_can_follow": 0.56
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "788afcaca3fe"
+  },
+  "yuki-onna": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "easy",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "supernatural death",
+      "freezing"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Trapped in a blizzard, a young woodcutter is spared by a ghostly woman on the condition that he never speak of her.",
+    "jev": {
+      "frightening": 0.81,
+      "insulting": 0.01,
+      "ten_can_follow": 0.66
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "5ec78a594e51"
+  },
+  "zero-hour": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "ethnic slur",
+      "mild profanity",
+      "chilling suspense"
+    ],
+    "slurs": [
+      "Japs"
+    ],
+    "stereotypes": [],
+    "hook": "Parents smile as neighborhood children play an elaborate game called Invasion, until it starts to seem too real.",
+    "jev": {
+      "frightening": 0.69,
+      "insulting": 0.13,
+      "ten_can_follow": 0.61
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "3897204d77b3"
+  }
+}

@@ -1,0 +1,1701 @@
+[
+  {
+    "slug": "stevenson-from-a-railway-carriage",
+    "title": "From a Railway Carriage",
+    "author": "Robert Louis Stevenson",
+    "died": 1894,
+    "published": 1885,
+    "repo": "robert-louis-stevenson_poetry",
+    "commit": "ae51be26d7404139008aa24fa55ca16eedc87a0f",
+    "file": "poetry.xhtml",
+    "id": "from-a-railway-carriage",
+    "wiki": "From a Railway Carriage"
+  },
+  {
+    "slug": "stevenson-windy-nights",
+    "title": "Windy Nights",
+    "author": "Robert Louis Stevenson",
+    "died": 1894,
+    "published": 1885,
+    "repo": "robert-louis-stevenson_poetry",
+    "commit": "ae51be26d7404139008aa24fa55ca16eedc87a0f",
+    "file": "poetry.xhtml",
+    "id": "windy-nights",
+    "wiki": "A Child's Garden of Verses"
+  },
+  {
+    "slug": "stevenson-the-land-of-counterpane",
+    "title": "The Land of Counterpane",
+    "author": "Robert Louis Stevenson",
+    "died": 1894,
+    "published": 1885,
+    "repo": "robert-louis-stevenson_poetry",
+    "commit": "ae51be26d7404139008aa24fa55ca16eedc87a0f",
+    "file": "poetry.xhtml",
+    "id": "the-land-of-counterpane",
+    "category": "ideas",
+    "wiki": "A Child's Garden of Verses"
+  },
+  {
+    "slug": "stevenson-my-shadow",
+    "title": "My Shadow",
+    "author": "Robert Louis Stevenson",
+    "died": 1894,
+    "published": 1885,
+    "repo": "robert-louis-stevenson_poetry",
+    "commit": "ae51be26d7404139008aa24fa55ca16eedc87a0f",
+    "file": "poetry.xhtml",
+    "id": "my-shadow",
+    "wiki": "My Shadow (poem)"
+  },
+  {
+    "slug": "lear-the-owl-and-the-pussycat",
+    "title": "The Owl and the Pussycat",
+    "author": "Edward Lear",
+    "died": 1888,
+    "published": 1870,
+    "repo": "edward-lear_nonsense-books",
+    "commit": "c00107d724fb1240b25a2c55d9d160b390219a3c",
+    "file": "nonsense-songs-stories-botany-and-alphabets.xhtml",
+    "id": "the-owl-and-the-pussycat",
+    "wiki": "The Owl and the Pussy-Cat"
+  },
+  {
+    "slug": "lear-the-pobble-who-has-no-toes",
+    "title": "The Pobble Who Has No Toes",
+    "author": "Edward Lear",
+    "died": 1888,
+    "published": 1877,
+    "repo": "edward-lear_nonsense-books",
+    "commit": "c00107d724fb1240b25a2c55d9d160b390219a3c",
+    "file": "laughable-lyrics.xhtml",
+    "id": "the-pobble-who-has-no-toes"
+  },
+  {
+    "slug": "lear-the-quangle-wangles-hat",
+    "title": "The Quangle Wangle’s Hat",
+    "author": "Edward Lear",
+    "died": 1888,
+    "published": 1877,
+    "repo": "edward-lear_nonsense-books",
+    "commit": "c00107d724fb1240b25a2c55d9d160b390219a3c",
+    "file": "laughable-lyrics.xhtml",
+    "id": "the-quangle-wangles-hat"
+  },
+  {
+    "slug": "milne-disobedience",
+    "title": "Disobedience",
+    "author": "A. A. Milne",
+    "died": 1956,
+    "published": 1924,
+    "repo": "a-a-milne_when-we-were-very-young",
+    "commit": "3a0f58135584ad1d23f130612306dd556a90c91c",
+    "file": "poetry.xhtml",
+    "id": "disobedience",
+    "wiki": "When We Were Very Young"
+  },
+  {
+    "slug": "milne-halfway-down",
+    "title": "Halfway Down",
+    "author": "A. A. Milne",
+    "died": 1956,
+    "published": 1924,
+    "repo": "a-a-milne_when-we-were-very-young",
+    "commit": "3a0f58135584ad1d23f130612306dd556a90c91c",
+    "file": "poetry.xhtml",
+    "id": "halfway-down",
+    "wiki": "Halfway Down (poem)"
+  },
+  {
+    "slug": "yeats-the-lake-isle-of-innisfree",
+    "title": "The Lake Isle of Innisfree",
+    "author": "W. B. Yeats",
+    "died": 1939,
+    "published": 1890,
+    "repo": "w-b-yeats_poetry",
+    "commit": "d040e3216d21dbc7f585961e3c1dd257b3647be5",
+    "file": "poetry.xhtml",
+    "id": "the-rose-the-lake-isle-of-innisfree",
+    "wiki": "The Lake Isle of Innisfree"
+  },
+  {
+    "slug": "yeats-the-song-of-wandering-aengus",
+    "title": "The Song of Wandering Aengus",
+    "author": "W. B. Yeats",
+    "died": 1939,
+    "published": 1897,
+    "repo": "w-b-yeats_poetry",
+    "commit": "d040e3216d21dbc7f585961e3c1dd257b3647be5",
+    "file": "poetry.xhtml",
+    "id": "the-wind-among-the-reeds-the-song-of-wandering-aengus",
+    "wiki": "The Song of Wandering Aengus"
+  },
+  {
+    "slug": "yeats-the-stolen-child",
+    "title": "The Stolen Child",
+    "author": "W. B. Yeats",
+    "died": 1939,
+    "published": 1886,
+    "repo": "w-b-yeats_poetry",
+    "commit": "d040e3216d21dbc7f585961e3c1dd257b3647be5",
+    "file": "poetry.xhtml",
+    "id": "crossways-the-stolen-child",
+    "wiki": "The Stolen Child"
+  },
+  {
+    "slug": "yeats-he-wishes-for-the-cloths-of-heaven",
+    "title": "He Wishes for the Cloths of Heaven",
+    "author": "W. B. Yeats",
+    "died": 1939,
+    "published": 1899,
+    "repo": "w-b-yeats_poetry",
+    "commit": "d040e3216d21dbc7f585961e3c1dd257b3647be5",
+    "file": "poetry.xhtml",
+    "id": "the-wind-among-the-reeds-he-wishes-for-the-cloths-of-heaven",
+    "wiki": "Aedh Wishes for the Cloths of Heaven"
+  },
+  {
+    "slug": "keats-to-autumn",
+    "title": "To Autumn",
+    "author": "John Keats",
+    "died": 1821,
+    "published": 1820,
+    "repo": "john-keats_poetry",
+    "commit": "13e8f8e1c570f4b0aee54cf256e2ef1363ab82d7",
+    "file": "poetry.xhtml",
+    "id": "to-autumn",
+    "wiki": "To Autumn"
+  },
+  {
+    "slug": "thomas-adlestrop",
+    "title": "Adlestrop",
+    "author": "Edward Thomas",
+    "died": 1917,
+    "published": 1917,
+    "repo": "edward-thomas_poetry",
+    "commit": "0c6e9f9fcbea170c71a654347bc829922942b7db",
+    "file": "poetry.xhtml",
+    "id": "adelstrop",
+    "wiki": "Adlestrop (poem)"
+  },
+  {
+    "slug": "owen-dulce-et-decorum-est",
+    "title": "Dulce Et Decorum Est",
+    "author": "Wilfred Owen",
+    "died": 1918,
+    "published": 1920,
+    "repo": "wilfred-owen_poetry",
+    "commit": "00cbe37becb6504e677de6c33766a566f6eeec2a",
+    "file": "poetry.xhtml",
+    "id": "dulce-et-decorum-est",
+    "wiki": "Dulce et Decorum est"
+  },
+  {
+    "slug": "owen-anthem-for-doomed-youth",
+    "title": "Anthem for Doomed Youth",
+    "author": "Wilfred Owen",
+    "died": 1918,
+    "published": 1920,
+    "repo": "wilfred-owen_poetry",
+    "commit": "00cbe37becb6504e677de6c33766a566f6eeec2a",
+    "file": "poetry.xhtml",
+    "id": "anthem-for-doomed-youth",
+    "wiki": "Anthem for Doomed Youth"
+  },
+  {
+    "slug": "poe-the-raven",
+    "title": "The Raven",
+    "author": "Edgar Allan Poe",
+    "died": 1849,
+    "published": 1845,
+    "repo": "edgar-allan-poe_poetry",
+    "commit": "7c0374f7e0d89844d4f56646a277c422579669eb",
+    "file": "poetry.xhtml",
+    "id": "the-raven",
+    "category": "spooky",
+    "wiki": "The Raven"
+  },
+  {
+    "slug": "poe-annabel-lee",
+    "title": "Annabel Lee",
+    "author": "Edgar Allan Poe",
+    "died": 1849,
+    "published": 1849,
+    "repo": "edgar-allan-poe_poetry",
+    "commit": "7c0374f7e0d89844d4f56646a277c422579669eb",
+    "file": "poetry.xhtml",
+    "id": "annabel-lee",
+    "category": "loss",
+    "wiki": "Annabel Lee"
+  },
+  {
+    "slug": "poe-eldorado",
+    "title": "Eldorado",
+    "author": "Edgar Allan Poe",
+    "died": 1849,
+    "published": 1849,
+    "repo": "edgar-allan-poe_poetry",
+    "commit": "7c0374f7e0d89844d4f56646a277c422579669eb",
+    "file": "poetry.xhtml",
+    "id": "eldorado",
+    "wiki": "Eldorado (poem)"
+  },
+  {
+    "slug": "johnson-the-creation",
+    "title": "The Creation",
+    "author": "James Weldon Johnson",
+    "died": 1938,
+    "published": 1920,
+    "repo": "james-weldon-johnson_poetry",
+    "commit": "152dc9437c74197b2b800a00568db8dd9b990dda",
+    "file": "poetry.xhtml",
+    "id": "the-creation",
+    "wiki": "God's Trombones"
+  },
+  {
+    "slug": "service-the-cremation-of-sam-mcgee",
+    "title": "The Cremation of Sam McGee",
+    "author": "Robert W. Service",
+    "died": 1958,
+    "published": 1907,
+    "repo": "robert-w-service_songs-of-a-sourdough",
+    "commit": "b86e88bdc0c77435899d8191ecdbc38a35d9937a",
+    "file": "poetry.xhtml",
+    "id": "the-cremation-of-sam-mcgee",
+    "category": "funny",
+    "wiki": "The Cremation of Sam McGee"
+  },
+  {
+    "slug": "hughes-dreams",
+    "title": "Dreams",
+    "author": "Langston Hughes",
+    "died": 1967,
+    "published": 1923,
+    "repo": "langston-hughes_poetry",
+    "commit": "6dda8295f4946fe07306d1529fa767e514abe6de",
+    "file": "poetry.xhtml",
+    "id": "dreams",
+    "remark": "An early printing. The better-known version drops “my son” and “O boy”."
+  },
+  {
+    "slug": "hughes-mother-to-son",
+    "title": "Mother to Son",
+    "author": "Langston Hughes",
+    "died": 1967,
+    "published": 1922,
+    "repo": "langston-hughes_poetry",
+    "commit": "6dda8295f4946fe07306d1529fa767e514abe6de",
+    "file": "poetry.xhtml",
+    "id": "mother-to-son",
+    "wiki": "Mother to Son"
+  },
+  {
+    "slug": "hughes-the-negro-speaks-of-rivers",
+    "title": "The Negro Speaks of Rivers",
+    "author": "Langston Hughes",
+    "died": 1967,
+    "published": 1921,
+    "repo": "langston-hughes_poetry",
+    "commit": "6dda8295f4946fe07306d1529fa767e514abe6de",
+    "file": "poetry.xhtml",
+    "id": "the-negro-speaks-of-rivers",
+    "wiki": "The Negro Speaks of Rivers"
+  },
+  {
+    "slug": "hughes-an-april-rain-song",
+    "title": "An April Rain Song",
+    "author": "Langston Hughes",
+    "died": 1967,
+    "published": 1921,
+    "repo": "langston-hughes_poetry",
+    "commit": "6dda8295f4946fe07306d1529fa767e514abe6de",
+    "file": "poetry.xhtml",
+    "id": "an-april-rain-song"
+  },
+  {
+    "slug": "shakespeare-sonnet-18",
+    "title": "Sonnet 18",
+    "author": "William Shakespeare",
+    "died": 1616,
+    "published": 1609,
+    "repo": "william-shakespeare_poetry",
+    "commit": "0f50face8b99754e9cf6301dfb11747da14dac75",
+    "file": "sonnets.xhtml",
+    "id": "sonnet-18",
+    "wiki": "Sonnet 18"
+  },
+  {
+    "slug": "carroll-jabberwocky",
+    "title": "Jabberwocky",
+    "author": "Lewis Carroll",
+    "died": 1898,
+    "published": 1871,
+    "repo": "lewis-carroll_through-the-looking-glass_john-tenniel",
+    "commit": "9a3cdfa780f3fb806df38414a2691f1ee8ba2458",
+    "file": "chapter-1.xhtml",
+    "parts": [
+      "’Twas brillig, and the slithy toves"
+    ],
+    "wiki": "Jabberwocky"
+  },
+  {
+    "slug": "carroll-the-walrus-and-the-carpenter",
+    "title": "The Walrus and the Carpenter",
+    "author": "Lewis Carroll",
+    "died": 1898,
+    "published": 1871,
+    "repo": "lewis-carroll_through-the-looking-glass_john-tenniel",
+    "commit": "9a3cdfa780f3fb806df38414a2691f1ee8ba2458",
+    "file": "chapter-4.xhtml",
+    "parts": [
+      "“The sun was shining on the sea,",
+      "‘If seven maids with seven mops",
+      "Four other Oysters followed them,",
+      "‘O Oysters,’ said the Carpenter."
+    ],
+    "wiki": "The Walrus and the Carpenter"
+  },
+  {
+    "slug": "carroll-you-are-old-father-william",
+    "title": "You Are Old, Father William",
+    "author": "Lewis Carroll",
+    "died": 1898,
+    "published": 1865,
+    "gutenberg_id": 16436,
+    "first": "“You are old, Father William,” the young man said,",
+    "last": "Be off, or I’ll kick you down-stairs!”",
+    "wiki": "You Are Old, Father William"
+  },
+  {
+    "slug": "moore-a-visit-from-st-nicholas",
+    "title": "A Visit from St. Nicholas",
+    "author": "Clement Clarke Moore",
+    "died": 1863,
+    "published": 1823,
+    "gutenberg_id": 16436,
+    "first": "’Twas the night before Christmas, when all through the house",
+    "last": "“_Happy Christmas to all, and to all a good-night_.”",
+    "wiki": "A Visit from St. Nicholas"
+  },
+  {
+    "slug": "whitman-o-captain-my-captain",
+    "title": "O Captain! My Captain!",
+    "author": "Walt Whitman",
+    "died": 1892,
+    "published": 1865,
+    "gutenberg_id": 16436,
+    "first": "O Captain! my Captain! our fearful trip is done,",
+    "last": "Fallen cold and dead.",
+    "last_n": 2,
+    "wiki": "O Captain! My Captain!"
+  },
+  {
+    "slug": "tennyson-the-charge-of-the-light-brigade",
+    "title": "The Charge of the Light Brigade",
+    "author": "Alfred, Lord Tennyson",
+    "died": 1892,
+    "published": 1854,
+    "gutenberg_id": 16436,
+    "first": "Half a league, half a league,",
+    "last": "Noble six hundred!",
+    "wiki": "The Charge of the Light Brigade (poem)"
+  },
+  {
+    "slug": "tennyson-crossing-the-bar",
+    "title": "Crossing the Bar",
+    "author": "Alfred, Lord Tennyson",
+    "died": 1892,
+    "published": 1889,
+    "gutenberg_id": 16436,
+    "first": "Sunset and evening star,",
+    "last": "When I have cross’d the bar.",
+    "wiki": "Crossing the Bar"
+  },
+  {
+    "slug": "southey-the-battle-of-blenheim",
+    "title": "The Battle of Blenheim",
+    "author": "Robert Southey",
+    "died": 1843,
+    "published": 1798,
+    "gutenberg_id": 16436,
+    "first": "It was a summer’s evening,",
+    "last": "“But ’twas a famous victory.”",
+    "wiki": "After Blenheim"
+  },
+  {
+    "slug": "scott-lochinvar",
+    "title": "Lochinvar",
+    "author": "Walter Scott",
+    "died": 1832,
+    "published": 1808,
+    "gutenberg_id": 16436,
+    "first": "Oh, young Lochinvar is come out of the west.",
+    "last": "Have ye e’er heard of gallant like young Lochinvar?",
+    "wiki": "Marmion (poem)"
+  },
+  {
+    "slug": "hunt-the-glove-and-the-lions",
+    "title": "The Glove and the Lions",
+    "author": "Leigh Hunt",
+    "died": 1859,
+    "published": 1836,
+    "gutenberg_id": 16436,
+    "first": "King Francis was a hearty king, and loved a royal sport,",
+    "last": "“No love,” quoth he, “but vanity, sets love a task like that.”",
+    "wiki": "Der Handschuh"
+  },
+  {
+    "slug": "byron-the-destruction-of-sennacherib",
+    "title": "The Destruction of Sennacherib",
+    "author": "Lord Byron",
+    "died": 1824,
+    "published": 1815,
+    "gutenberg_id": 16436,
+    "first": "The Assyrian came down like a wolf on the fold,",
+    "last": "Hath melted like snow in the glance of the Lord!",
+    "category": "story",
+    "wiki": "The Destruction of Sennacherib"
+  },
+  {
+    "slug": "browning-how-they-brought-the-good-news-from-ghent-to-aix",
+    "title": "How They Brought the Good News from Ghent to Aix",
+    "author": "Robert Browning",
+    "died": 1889,
+    "published": 1845,
+    "gutenberg_id": 16436,
+    "first": "I sprang to the stirrup, and Joris, and he;",
+    "last": "Was no more than his due who brought the good news from Ghent.",
+    "wiki": "How They Brought the Good News from Ghent to Aix"
+  },
+  {
+    "slug": "shelley-ozymandias",
+    "title": "Ozymandias",
+    "author": "Percy Bysshe Shelley",
+    "died": 1822,
+    "published": 1818,
+    "gutenberg_id": 16436,
+    "first": "I met a traveller from an antique land",
+    "last": "The lone and level sands stretch far away.”",
+    "wiki": "Ozymandias"
+  },
+  {
+    "slug": "wordsworth-i-wandered-lonely-as-a-cloud",
+    "title": "I Wandered Lonely as a Cloud",
+    "author": "William Wordsworth",
+    "died": 1850,
+    "published": 1807,
+    "gutenberg_id": 16436,
+    "first": "I wandered lonely as a cloud",
+    "last": "And dances with the daffodils.",
+    "wiki": "I Wandered Lonely as a Cloud"
+  },
+  {
+    "slug": "wordsworth-my-heart-leaps-up",
+    "title": "My Heart Leaps Up",
+    "author": "William Wordsworth",
+    "died": 1850,
+    "published": 1807,
+    "gutenberg_id": 16436,
+    "first": "My heart leaps up when I behold",
+    "last": "Bound each to each by natural piety.",
+    "wiki": "My Heart Leaps Up"
+  },
+  {
+    "slug": "longfellow-the-arrow-and-the-song",
+    "title": "The Arrow and the Song",
+    "author": "Henry Wadsworth Longfellow",
+    "died": 1882,
+    "published": 1845,
+    "gutenberg_id": 16436,
+    "first": "I shot an arrow into the air,",
+    "last": "I found again in the heart of a friend."
+  },
+  {
+    "slug": "riley-little-orphant-annie",
+    "title": "Little Orphant Annie",
+    "author": "James Whitcomb Riley",
+    "died": 1916,
+    "published": 1885,
+    "gutenberg_id": 16436,
+    "first": "Little Orphant Annie’s come to our house to stay,",
+    "last": "Out!",
+    "last_n": 4,
+    "wiki": "Little Orphant Annie"
+  },
+  {
+    "slug": "tennyson-the-owl",
+    "title": "The Owl",
+    "author": "Alfred, Lord Tennyson",
+    "died": 1892,
+    "published": 1830,
+    "gutenberg_id": 16436,
+    "first": "When cats run home and light is come,",
+    "last": "The white owl in the belfry sits.",
+    "last_n": 2
+  },
+  {
+    "slug": "blake-the-tyger",
+    "title": "The Tyger",
+    "author": "William Blake",
+    "died": 1827,
+    "published": 1794,
+    "gutenberg_id": 1934,
+    "first": "Tiger, tiger, burning bright",
+    "last": "Dare frame thy fearful symmetry?",
+    "category": "ideas",
+    "wiki": "The Tyger"
+  },
+  {
+    "slug": "dickinson-hope-is-the-thing-with-feathers",
+    "title": "Hope Is the Thing with Feathers",
+    "author": "Emily Dickinson",
+    "died": 1886,
+    "published": 1891,
+    "gutenberg_id": 12242,
+    "first": "Hope is the thing with feathers",
+    "last": "It asked a crumb of me.",
+    "wiki": "\"Hope\" is the thing with feathers"
+  },
+  {
+    "slug": "dickinson-im-nobody-who-are-you",
+    "title": "I’m Nobody! Who Are You?",
+    "author": "Emily Dickinson",
+    "died": 1886,
+    "published": 1891,
+    "gutenberg_id": 12242,
+    "first": "I'm nobody!  Who are you?",
+    "last": "To an admiring bog!",
+    "wiki": "I'm Nobody! Who are you?"
+  },
+  {
+    "slug": "dickinson-a-narrow-fellow-in-the-grass",
+    "title": "A Narrow Fellow in the Grass",
+    "author": "Emily Dickinson",
+    "died": 1886,
+    "published": 1866,
+    "gutenberg_id": 12242,
+    "first": "A narrow fellow in the grass",
+    "last": "And zero at the bone.",
+    "wiki": "Emily Dickinson"
+  },
+  {
+    "slug": "mare-some-one",
+    "title": "Some One",
+    "author": "Walter de la Mare",
+    "died": 1956,
+    "published": 1913,
+    "gutenberg_id": 3753,
+    "first": "Some one came knocking",
+    "last": "At all, at all, at all."
+  },
+  {
+    "slug": "mare-silver",
+    "title": "Silver",
+    "author": "Walter de la Mare",
+    "died": 1956,
+    "published": 1913,
+    "gutenberg_id": 3753,
+    "first": "Slowly, silently, now the moon",
+    "last": "By silver reeds in a silver stream."
+  },
+  {
+    "slug": "mare-the-listeners",
+    "title": "The Listeners",
+    "author": "Walter de la Mare",
+    "died": 1956,
+    "published": 1912,
+    "gutenberg_id": 22569,
+    "first": "'Is there anybody there?' said the Traveller,",
+    "last": "When the plunging hoofs were gone.",
+    "wiki": "Walter de la Mare"
+  },
+  {
+    "slug": "paterson-the-man-from-snowy-river",
+    "title": "The Man from Snowy River",
+    "author": "Banjo Paterson",
+    "died": 1941,
+    "published": 1890,
+    "gutenberg_id": 213,
+    "first": "There was movement at the station, for the word had passed around",
+    "last": "And the stockmen tell the story of his ride.",
+    "first_n": 2,
+    "wiki": "The Man from Snowy River (poem)"
+  },
+  {
+    "slug": "paterson-clancy-of-the-overflow",
+    "title": "Clancy of the Overflow",
+    "author": "Banjo Paterson",
+    "died": 1941,
+    "published": 1889,
+    "gutenberg_id": 213,
+    "first": "I had written him a letter which I had, for want of better",
+    "last": "But I doubt he'd suit the office, Clancy, of 'The Overflow'.",
+    "first_n": 2,
+    "wiki": "Clancy of the Overflow"
+  },
+  {
+    "slug": "paterson-the-geebung-polo-club",
+    "title": "The Geebung Polo Club",
+    "author": "Banjo Paterson",
+    "died": 1941,
+    "published": 1893,
+    "gutenberg_id": 213,
+    "first": "It was somewhere up the country, in a land of rock and scrub,",
+    "last": "He's been haunted by the spectres of the Geebung Polo Club.",
+    "first_n": 2,
+    "category": "funny",
+    "wiki": "The Geebung Polo Club"
+  },
+  {
+    "slug": "belloc-jim-who-ran-away-from-his-nurse-and-was-eaten-by-a-lion",
+    "title": "Jim, Who Ran Away from His Nurse, and Was Eaten by a Lion",
+    "author": "Hilaire Belloc",
+    "died": 1953,
+    "published": 1907,
+    "gutenberg_id": 27424,
+    "first": "There was a Boy whose name was Jim;",
+    "last": "For fear of finding something worse.",
+    "fixes": [
+      [
+        "when— Bang!",
+        "when—Bang!"
+      ],
+      [
+        "very fat he almost",
+        "very fat he almost"
+      ],
+      [
+        "cried, with angry",
+        "cried, with angry"
+      ],
+      [
+        "Keeper’s Eyes",
+        "Keeper’s Eyes"
+      ]
+    ],
+    "wiki": "Cautionary Tales for Children"
+  },
+  {
+    "slug": "belloc-matilda-who-told-lies-and-was-burned-to-death",
+    "title": "Matilda, Who Told Lies, and Was Burned to Death",
+    "author": "Hilaire Belloc",
+    "died": 1953,
+    "published": 1907,
+    "gutenberg_id": 27424,
+    "first": "Matilda told such Dreadful Lies,",
+    "last": "Matilda, and the House, were Burned.",
+    "fixes": [
+      [
+        "tiptoe to the Telephone",
+        "tiptoe to the Telephone"
+      ]
+    ]
+  },
+  {
+    "slug": "housman-loveliest-of-trees",
+    "title": "Loveliest of Trees",
+    "author": "A. E. Housman",
+    "died": 1936,
+    "published": 1896,
+    "gutenberg_id": 5720,
+    "first": "Loveliest of trees, the cherry now",
+    "last": "To see the cherry hung with snow.",
+    "wiki": "Loveliest of trees, the cherry now"
+  },
+  {
+    "slug": "rossetti-remember",
+    "title": "Remember",
+    "author": "Christina Rossetti",
+    "died": 1894,
+    "published": 1862,
+    "gutenberg_id": 16950,
+    "first": "Remember me when I am gone away,",
+    "last": "Than that you should remember and be sad."
+  },
+  {
+    "slug": "frost-the-road-not-taken",
+    "title": "The Road Not Taken",
+    "author": "Robert Frost",
+    "died": 1963,
+    "published": 1915,
+    "gutenberg_id": 29345,
+    "first": "Two roads diverged in a yellow wood,",
+    "last": "And that has made all the difference.",
+    "wiki": "The Road Not Taken"
+  },
+  {
+    "slug": "frost-stopping-by-woods-on-a-snowy-evening",
+    "title": "Stopping by Woods on a Snowy Evening",
+    "author": "Robert Frost",
+    "died": 1963,
+    "published": 1923,
+    "gutenberg_id": 58611,
+    "first": "Whose woods these are I think I know.",
+    "last": "And miles to go before I sleep.",
+    "wiki": "Stopping by Woods on a Snowy Evening"
+  },
+  {
+    "slug": "kipling-if",
+    "title": "If—",
+    "author": "Rudyard Kipling",
+    "died": 1936,
+    "published": 1910,
+    "gutenberg_id": 556,
+    "first": "If you can keep your head when all about you",
+    "last": "And--which is more--you’ll be a Man, my son!",
+    "wiki": "If—"
+  },
+  {
+    "slug": "mccrae-in-flanders-fields",
+    "title": "In Flanders Fields",
+    "author": "John McCrae",
+    "died": 1918,
+    "published": 1915,
+    "gutenberg_id": 353,
+    "first": "In Flanders fields the poppies blow",
+    "last": "In Flanders fields.",
+    "last_n": 2,
+    "wiki": "In Flanders Fields"
+  },
+  {
+    "slug": "coleridge-kubla-khan",
+    "title": "Kubla Khan",
+    "author": "Samuel Taylor Coleridge",
+    "died": 1834,
+    "published": 1816,
+    "gutenberg_id": 66619,
+    "first": "In Xanadu did Kubla Khan",
+    "last": "And drunk the milk of Paradise.",
+    "category": "ideas",
+    "wiki": "Kubla Khan"
+  },
+  {
+    "slug": "paterson-mulga-bills-bicycle",
+    "title": "Mulga Bill’s Bicycle",
+    "author": "Banjo Paterson",
+    "died": 1941,
+    "published": 1896,
+    "gutenberg_id": 304,
+    "first": "'Twas Mulga Bill, from Eaglehawk, that caught the cycling craze;",
+    "last": "A horse's back is good enough henceforth for Mulga Bill.'",
+    "first_n": 2,
+    "wiki": "Mulga Bill's Bicycle"
+  },
+  {
+    "slug": "kipling-the-way-through-the-woods",
+    "title": "The Way through the Woods",
+    "author": "Rudyard Kipling",
+    "died": 1936,
+    "published": 1910,
+    "gutenberg_id": 15529,
+    "first": "They shut the road through the woods",
+    "last": "But there is no road through the woods!"
+  },
+  {
+    "slug": "mackellar-my-country",
+    "title": "My Country",
+    "author": "Dorothea Mackellar",
+    "died": 1968,
+    "published": 1908,
+    "gutenberg_id": 58803,
+    "first": "The love of field and coppice,",
+    "last": "My homing thoughts will fly.",
+    "wiki": "My Country"
+  },
+  {
+    "slug": "henley-invictus",
+    "title": "Invictus",
+    "author": "William Ernest Henley",
+    "died": 1903,
+    "published": 1888,
+    "gutenberg_id": 66619,
+    "first": "Out of the night that covers me,",
+    "last": "I am the captain of my soul.",
+    "wiki": "Invictus"
+  },
+  {
+    "slug": "thayer-casey-at-the-bat",
+    "title": "Casey at the Bat",
+    "author": "Ernest Lawrence Thayer",
+    "died": 1940,
+    "published": 1888,
+    "gutenberg_id": 19324,
+    "first": "It looked extremely rocky for the Mudville nine that day:",
+    "last": "But there is no joy in Mudville--mighty Casey has struck out.",
+    "wiki": "Casey at the Bat"
+  },
+  {
+    "slug": "dickinson-because-i-could-not-stop-for-death",
+    "title": "Because I could not stop for Death",
+    "author": "Emily Dickinson",
+    "died": 1886,
+    "published": 1890,
+    "gutenberg_id": 12242,
+    "first": "Because I could not stop for Death,",
+    "last": "Were toward eternity.",
+    "wiki": "Because I could not stop for Death"
+  },
+  {
+    "slug": "keats-la-belle-dame-sans-merci",
+    "title": "La Belle Dame sans Merci",
+    "author": "John Keats",
+    "died": 1821,
+    "published": 1820,
+    "gutenberg_id": 19221,
+    "first": "\"O what can ail thee, knight-at-arms,",
+    "last": "And no birds sing.\"",
+    "wiki": "La Belle Dame sans Merci"
+  },
+  {
+    "slug": "masefield-sea-fever",
+    "title": "Sea-Fever",
+    "author": "John Masefield",
+    "died": 1967,
+    "published": 1902,
+    "gutenberg_id": 26785,
+    "first": "I must down to the seas again, to the lonely sea and the sky,",
+    "last": "And quiet sleep and a sweet dream when the long trick's over.",
+    "fixes": [
+      [
+        "where the wind’s like a whetted knife;",
+        "where the wind’s like a whetted knife;"
+      ],
+      [
+        "vagrant gypsy life.",
+        "vagrant gypsy life,"
+      ]
+    ],
+    "wiki": "Salt-Water Poems and Ballads",
+    "slurs": [],
+    "stereotypes": []
+  },
+  {
+    "slug": "hardy-the-darkling-thrush",
+    "title": "The Darkling Thrush",
+    "author": "Thomas Hardy",
+    "died": 1928,
+    "published": 1900,
+    "gutenberg_id": 3168,
+    "first": "I LEANT upon a coppice gate",
+    "last": "And I was unaware.",
+    "fixes": [
+      [
+        "I LEANT",
+        "I leant"
+      ]
+    ],
+    "wiki": "The Darkling Thrush"
+  },
+  {
+    "slug": "frost-mending-wall",
+    "title": "Mending Wall",
+    "author": "Robert Frost",
+    "died": 1963,
+    "published": 1914,
+    "repo": "robert-frost_north-of-boston",
+    "commit": "1d782dcbc0bff98496cdc28c9f9ead89e2f70a9b",
+    "file": "north-of-boston.xhtml",
+    "id": "mending-wall",
+    "wiki": "Mending Wall"
+  },
+  {
+    "slug": "burns-a-red-red-rose",
+    "title": "A Red, Red Rose",
+    "author": "Robert Burns",
+    "died": 1796,
+    "published": 1794,
+    "gutenberg_id": 19221,
+    "first": "O my Luve's like a red, red rose",
+    "last": "Tho' it were ten thousand mile.",
+    "first_n": 1,
+    "wiki": "A Red, Red Rose"
+  },
+  {
+    "slug": "davies-leisure",
+    "title": "Leisure",
+    "author": "W. H. Davies",
+    "died": 1940,
+    "published": 1911,
+    "gutenberg_id": 62119,
+    "first": "What is this life if, full of care,",
+    "last": "We have no time to stand and stare.",
+    "wiki": "Leisure (poem)"
+  },
+  {
+    "slug": "browning-my-last-duchess",
+    "title": "My Last Duchess",
+    "author": "Robert Browning",
+    "died": 1889,
+    "published": 1842,
+    "gutenberg_id": 2620,
+    "first": "That's my last Duchess painted on the wall,",
+    "last": "Which Claus of Innsbruck cast in bronze for me!",
+    "wiki": "My Last Duchess"
+  },
+  {
+    "slug": "dunbar-we-wear-the-mask",
+    "title": "We Wear the Mask",
+    "author": "Paul Laurence Dunbar",
+    "died": 1906,
+    "published": 1895,
+    "gutenberg_id": 18338,
+    "first": "We wear the mask that grins and lies,",
+    "last": "We wear the mask!",
+    "wiki": "We Wear the Mask"
+  },
+  {
+    "slug": "tagore-gitanjali-35-where-the-mind-is-without-fear",
+    "title": "Gitanjali 35: Where the Mind Is Without Fear",
+    "author": "Rabindranath Tagore",
+    "died": 1941,
+    "published": 1912,
+    "excerpt_of": "Gitanjali",
+    "repo": "rabindranath-tagore_gitanjali",
+    "commit": "80b306501856ce52d340ac4823c5a72d74f568a3",
+    "file": "gitanjali.xhtml",
+    "id": "song-35",
+    "wiki": "Chitto Jetha Bhayshunyo"
+  },
+  {
+    "slug": "dennis-the-triantiwontigongolope",
+    "title": "The Triantiwontigongolope",
+    "author": "C. J. Dennis",
+    "died": 1938,
+    "published": 1921,
+    "gutenberg_id": 16251,
+    "first": "There's a very funny insect that you do not often spy,",
+    "last": "Triantiwontigongolope.",
+    "last_n": 3
+  },
+  {
+    "slug": "saxe-the-blind-men-and-the-elephant",
+    "title": "The Blind Men and the Elephant",
+    "author": "John Godfrey Saxe",
+    "died": 1887,
+    "published": 1872,
+    "gutenberg_id": 2622,
+    "first": "It was six men of Indostan",
+    "last": "Not one of them has seen!",
+    "wiki": "Blind men and an elephant"
+  },
+  {
+    "slug": "teasdale-there-will-come-soft-rains",
+    "title": "There Will Come Soft Rains",
+    "author": "Sara Teasdale",
+    "died": 1933,
+    "published": 1918,
+    "gutenberg_id": 591,
+    "first": "There will come soft rains and the smell of the ground,",
+    "last": "Would scarcely know that we were gone.",
+    "category": "ideas",
+    "wiki": "There Will Come Soft Rains (poem)"
+  },
+  {
+    "slug": "hopkins-pied-beauty",
+    "title": "Pied Beauty",
+    "author": "Gerard Manley Hopkins",
+    "died": 1889,
+    "published": 1918,
+    "gutenberg_id": 22403,
+    "first": "GLORY be to God for dappled things--",
+    "last": "Praise him.",
+    "fixes": [
+      [
+        "GLORY be",
+        "Glory be"
+      ],
+      [
+        "fallow, and plough;",
+        "fallow, and plough;"
+      ]
+    ],
+    "wiki": "Pied Beauty"
+  },
+  {
+    "slug": "allingham-the-fairies",
+    "title": "The Fairies",
+    "author": "William Allingham",
+    "died": 1889,
+    "published": 1850,
+    "gutenberg_id": 62119,
+    "first": "Up the airy mountain,",
+    "last": "And white owl's feather!",
+    "first_n": 1,
+    "last_n": 2,
+    "wiki": "William Allingham"
+  },
+  {
+    "slug": "frost-fire-and-ice",
+    "title": "Fire and Ice",
+    "author": "Robert Frost",
+    "died": 1963,
+    "published": 1920,
+    "repo": "robert-frost_new-hampshire",
+    "commit": "8f27dc1c25dcfc5ea4d03040238b2ee6ec294987",
+    "file": "new-hampshire.xhtml",
+    "id": "fire-and-ice",
+    "wiki": "Fire and Ice (poem)"
+  },
+  {
+    "slug": "mckay-if-we-must-die",
+    "title": "If We Must Die",
+    "author": "Claude McKay",
+    "died": 1948,
+    "published": 1919,
+    "gutenberg_id": 64989,
+    "first": "If we must die, let it not be like hogs",
+    "last": "Pressed to the wall, dying, but fighting back!",
+    "wiki": "If We Must Die"
+  },
+  {
+    "slug": "dunbar-sympathy",
+    "title": "Sympathy",
+    "author": "Paul Laurence Dunbar",
+    "died": 1906,
+    "published": 1899,
+    "gutenberg_id": 18338,
+    "first": "I know what the caged bird feels, alas!",
+    "last": "I know why the caged bird sings!",
+    "first_n": 2,
+    "wiki": "Sympathy (poem)"
+  },
+  {
+    "slug": "masefield-cargoes",
+    "title": "Cargoes",
+    "author": "John Masefield",
+    "died": 1967,
+    "published": 1903,
+    "gutenberg_id": 65807,
+    "first": "Quinquireme of Nineveh from distant Ophir,",
+    "last": "Firewood, iron-ware, and cheap tin trays.",
+    "category": "ideas",
+    "wiki": "Salt-Water Poems and Ballads"
+  },
+  {
+    "slug": "burns-to-a-mouse",
+    "title": "To a Mouse",
+    "author": "Robert Burns",
+    "died": 1796,
+    "published": 1786,
+    "gutenberg_id": 19221,
+    "first": "Wee, sleekit, cow'rin', tim'rous beastie,",
+    "last": "I guess and fear.",
+    "wiki": "To a Mouse"
+  },
+  {
+    "slug": "naidu-palanquin-bearers",
+    "title": "Palanquin-Bearers",
+    "author": "Sarojini Naidu",
+    "died": 1949,
+    "published": 1905,
+    "gutenberg_id": 680,
+    "first": "Lightly, O lightly we bear her along,",
+    "last": "We bear her along like a pearl on a string.",
+    "last_n": 2,
+    "category": "love",
+    "wiki": "The Golden Threshold"
+  },
+  {
+    "slug": "browning-home-thoughts-from-abroad",
+    "title": "Home-Thoughts, from Abroad",
+    "author": "Robert Browning",
+    "died": 1889,
+    "published": 1845,
+    "gutenberg_id": 2621,
+    "first": "Oh, to be in England",
+    "last": "--Far brighter than this gaudy melon-flower!",
+    "wiki": "Home Thoughts from Abroad"
+  },
+  {
+    "slug": "blake-a-poison-tree",
+    "title": "A Poison Tree",
+    "author": "William Blake",
+    "died": 1827,
+    "published": 1794,
+    "gutenberg_id": 1934,
+    "first": "I was angry with my friend:",
+    "last": "My foe outstretched beneath the tree.",
+    "wiki": "A Poison Tree"
+  },
+  {
+    "slug": "wordsworth-composed-upon-westminster-bridge",
+    "title": "Composed upon Westminster Bridge",
+    "author": "William Wordsworth",
+    "died": 1850,
+    "published": 1807,
+    "gutenberg_id": 19221,
+    "first": "Earth has not anything to show more fair:",
+    "last": "And all that mighty heart is lying still!",
+    "wiki": "Composed upon Westminster Bridge, September 3, 1802"
+  },
+  {
+    "slug": "shakespeare-all-the-worlds-a-stage",
+    "title": "All the World’s a Stage",
+    "author": "William Shakespeare",
+    "died": 1616,
+    "published": 1623,
+    "excerpt_of": "As You Like It, Act 2 Scene 7",
+    "gutenberg_id": 1523,
+    "first": "All the world’s a stage,",
+    "last": "Sans teeth, sans eyes, sans taste, sans everything.",
+    "wiki": "All the world's a stage"
+  },
+  {
+    "slug": "shakespeare-sonnet-116",
+    "title": "Sonnet 116",
+    "author": "William Shakespeare",
+    "died": 1616,
+    "published": 1609,
+    "repo": "william-shakespeare_poetry",
+    "commit": "0f50face8b99754e9cf6301dfb11747da14dac75",
+    "file": "sonnets.xhtml",
+    "id": "sonnet-116",
+    "wiki": "Sonnet 116"
+  },
+  {
+    "slug": "browning-how-do-i-love-thee",
+    "title": "How Do I Love Thee?",
+    "author": "Elizabeth Barrett Browning",
+    "died": 1861,
+    "published": 1850,
+    "repo": "elizabeth-barrett-browning_sonnets-from-the-portuguese",
+    "commit": "cff45ff479c529b9a48e9b0844a4d5e3d052861c",
+    "file": "sonnets-from-the-portuguese.xhtml",
+    "id": "sonnet-43",
+    "wiki": "Sonnets from the Portuguese"
+  },
+  {
+    "slug": "traditional-the-twa-corbies",
+    "title": "The Twa Corbies",
+    "author": "Traditional",
+    "died": null,
+    "published": 1803,
+    "gutenberg_id": 19221,
+    "first": "As I was walking all alane",
+    "last": "The wind sall blaw for evermair.\"",
+    "first_n": 1,
+    "wiki": "The Three Ravens"
+  },
+  {
+    "slug": "arnold-dover-beach",
+    "title": "Dover Beach",
+    "author": "Matthew Arnold",
+    "died": 1888,
+    "published": 1867,
+    "repo": "matthew-arnold_poetry",
+    "commit": "c09d4d721637f9e8772448acc9e13ec6971d49d0",
+    "file": "poetry.xhtml",
+    "id": "dover-beach",
+    "wiki": "Dover Beach"
+  },
+  {
+    "slug": "robinson-richard-cory",
+    "title": "Richard Cory",
+    "author": "Edwin Arlington Robinson",
+    "died": 1935,
+    "published": 1897,
+    "gutenberg_id": 313,
+    "first": "Whenever Richard Cory went down town,",
+    "last": "Went home and put a bullet through his head.",
+    "wiki": "Richard Cory"
+  },
+  {
+    "slug": "lazarus-the-new-colossus",
+    "title": "The New Colossus",
+    "author": "Emma Lazarus",
+    "died": 1887,
+    "published": 1883,
+    "gutenberg_id": 3295,
+    "first": "Not like the brazen giant of Greek fame,",
+    "last": "I lift my lamp beside the golden door!\"",
+    "wiki": "The New Colossus"
+  },
+  {
+    "slug": "hardy-the-oxen",
+    "title": "The Oxen",
+    "author": "Thomas Hardy",
+    "died": 1928,
+    "published": 1915,
+    "gutenberg_id": 3255,
+    "first": "CHRISTMAS EVE, and twelve of the clock.",
+    "last": "Hoping it might be so.",
+    "fixes": [
+      [
+        "CHRISTMAS EVE,",
+        "Christmas Eve,"
+      ]
+    ],
+    "wiki": "The Oxen"
+  },
+  {
+    "slug": "eliot-journey-of-the-magi",
+    "title": "Journey of the Magi",
+    "author": "T. S. Eliot",
+    "died": 1965,
+    "published": 1927,
+    "repo": "t-s-eliot_poetry",
+    "commit": "e16f7ef73b834745b5a4a8a0bf6f4f4b130d5d7e",
+    "file": "poetry.xhtml",
+    "id": "journey-of-the-magi",
+    "wiki": "Journey of the Magi"
+  },
+  {
+    "slug": "chesterton-the-donkey",
+    "title": "The Donkey",
+    "author": "G. K. Chesterton",
+    "died": 1936,
+    "published": 1900,
+    "gutenberg_id": 12037,
+    "first": "When fishes flew and forests walked",
+    "last": "And palms before my feet.",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "slug": "rossetti-up-hill",
+    "title": "Up-Hill",
+    "author": "Christina Rossetti",
+    "died": 1894,
+    "published": 1861,
+    "gutenberg_id": 66619,
+    "first": "Does the road wind uphill all the way?",
+    "last": "Yea, beds for all who come."
+  },
+  {
+    "slug": "rossetti-a-birthday",
+    "title": "A Birthday",
+    "author": "Christina Rossetti",
+    "died": 1894,
+    "published": 1861,
+    "gutenberg_id": 16950,
+    "first": "My heart is like a singing bird",
+    "last": "Is come, my love is come to me."
+  },
+  {
+    "slug": "byron-she-walks-in-beauty",
+    "title": "She Walks in Beauty",
+    "author": "Lord Byron",
+    "died": 1824,
+    "published": 1815,
+    "gutenberg_id": 66619,
+    "first": "She walks in beauty, like the night",
+    "last": "A heart whose love is innocent!",
+    "wiki": "She Walks in Beauty"
+  },
+  {
+    "slug": "tennyson-the-eagle",
+    "title": "The Eagle",
+    "author": "Alfred, Lord Tennyson",
+    "died": 1892,
+    "published": 1851,
+    "gutenberg_id": 2621,
+    "first": "He clasps the crag with crooked hands;",
+    "last": "And like a thunderbolt he falls.",
+    "wiki": "The Eagle (poem)"
+  },
+  {
+    "slug": "donne-death-be-not-proud",
+    "title": "Death, Be Not Proud",
+    "author": "John Donne",
+    "died": 1631,
+    "published": 1633,
+    "gutenberg_id": 66619,
+    "first": "Death, be not proud, though some have callèd thee",
+    "last": "And Death shall be no more: Death, thou shalt die!",
+    "category": "ideas",
+    "wiki": "Death Be Not Proud"
+  },
+  {
+    "slug": "herrick-to-the-virgins-to-make-much-of-time",
+    "title": "To the Virgins, to Make Much of Time",
+    "author": "Robert Herrick",
+    "died": 1674,
+    "published": 1648,
+    "gutenberg_id": 66619,
+    "first": "Gather ye rosebuds while ye may,",
+    "last": "You may for ever tarry.",
+    "wiki": "To the Virgins, to Make Much of Time"
+  },
+  {
+    "slug": "milton-on-his-blindness",
+    "title": "On His Blindness",
+    "author": "John Milton",
+    "died": 1674,
+    "published": 1673,
+    "gutenberg_id": 19221,
+    "first": "When I consider how my light is spent",
+    "last": "They also serve who only stand and wait.",
+    "first_n": 1,
+    "wiki": "When I Consider How My Light Is Spent"
+  },
+  {
+    "slug": "hood-i-remember-i-remember",
+    "title": "I Remember, I Remember",
+    "author": "Thomas Hood",
+    "died": 1845,
+    "published": 1826,
+    "gutenberg_id": 19221,
+    "first": "I remember, I remember",
+    "last": "Than when I was a boy.",
+    "first_n": 1,
+    "wiki": "Thomas Hood"
+  },
+  {
+    "slug": "housman-when-i-was-one-and-twenty",
+    "title": "When I Was One-and-Twenty",
+    "author": "A. E. Housman",
+    "died": 1936,
+    "published": 1896,
+    "gutenberg_id": 5720,
+    "first": "When I was one-and-twenty",
+    "last": "And oh, 'tis true, 'tis true.",
+    "first_n": 1,
+    "wiki": "When I Was One-and-Twenty"
+  },
+  {
+    "slug": "brooke-the-soldier",
+    "title": "The Soldier",
+    "author": "Rupert Brooke",
+    "died": 1915,
+    "published": 1915,
+    "gutenberg_id": 262,
+    "first": "If I should die, think only this of me:",
+    "last": "In hearts at peace, under an English heaven.",
+    "wiki": "The Soldier (poem)"
+  },
+  {
+    "slug": "sassoon-everyone-sang",
+    "title": "Everyone Sang",
+    "author": "Siegfried Sassoon",
+    "died": 1967,
+    "published": 1919,
+    "gutenberg_id": 59800,
+    "first": "Everyone suddenly burst out singing;",
+    "last": "will never be done.",
+    "fixes": [
+      [
+        "the singing will never be done.",
+        "the singing will never be done."
+      ]
+    ],
+    "wiki": "Siegfried Sassoon"
+  },
+  {
+    "slug": "whitman-when-i-heard-the-learnd-astronomer",
+    "title": "When I Heard the Learn’d Astronomer",
+    "author": "Walt Whitman",
+    "died": 1892,
+    "published": 1865,
+    "repo": "walt-whitman_leaves-of-grass",
+    "commit": "9e140d7e4d25bbcfefb285dcff4cdf24b9a49aa6",
+    "file": "by-the-roadside.xhtml",
+    "id": "when-i-heard-the-learnd-astronomer"
+  },
+  {
+    "slug": "whitman-a-noiseless-patient-spider",
+    "title": "A Noiseless Patient Spider",
+    "author": "Walt Whitman",
+    "died": 1892,
+    "published": 1868,
+    "repo": "walt-whitman_leaves-of-grass",
+    "commit": "9e140d7e4d25bbcfefb285dcff4cdf24b9a49aa6",
+    "file": "whispers-of-heavenly-death.xhtml",
+    "id": "a-noiseless-patient-spider",
+    "wiki": "A Noiseless Patient Spider"
+  },
+  {
+    "slug": "millay-recuerdo",
+    "title": "Recuerdo",
+    "author": "Edna St. Vincent Millay",
+    "died": 1950,
+    "published": 1920,
+    "gutenberg_id": 4399,
+    "first": "We were very tired, we were very merry--",
+    "last": "And we gave her all our money but our subway fares.",
+    "first_n": 1
+  },
+  {
+    "slug": "colum-an-old-woman-of-the-roads",
+    "title": "An Old Woman of the Roads",
+    "author": "Padraic Colum",
+    "died": 1972,
+    "published": 1907,
+    "gutenberg_id": 26785,
+    "first": "O, to have a little house!",
+    "last": "Out of the wind's and the rain's way."
+  },
+  {
+    "slug": "lawson-andys-gone-with-cattle",
+    "title": "Andy’s Gone with Cattle",
+    "author": "Henry Lawson",
+    "died": 1922,
+    "published": 1888,
+    "gutenberg_id": 214,
+    "first": "Our Andy's gone to battle now",
+    "last": "God grant 'twill bring us Andy.",
+    "first_n": 2,
+    "wiki": "Andy's Gone with Cattle"
+  },
+  {
+    "slug": "harper-bury-me-in-a-free-land",
+    "title": "Bury Me in a Free Land",
+    "author": "Frances Ellen Watkins Harper",
+    "died": 1911,
+    "published": 1858,
+    "repo": "frances-ellen-watkins-harper_poetry",
+    "commit": "dd3f292f41d50ab4332953f633733850ec5397ce",
+    "file": "poetry.xhtml",
+    "id": "bury-me-in-a-free-land",
+    "wiki": "Bury Me in a Free Land"
+  },
+  {
+    "slug": "johnson-the-heart-of-a-woman",
+    "title": "The Heart of a Woman",
+    "author": "Georgia Douglas Johnson",
+    "died": 1966,
+    "published": 1918,
+    "repo": "georgia-douglas-johnson_poetry",
+    "commit": "7f20880111859b3b677b7d67454dccd8a1ddec7f",
+    "file": "poetry.xhtml",
+    "id": "the-heart-of-a-woman",
+    "tags": [
+      "sad",
+      "freedom"
+    ]
+  },
+  {
+    "slug": "sandburg-fog",
+    "title": "Fog",
+    "author": "Carl Sandburg",
+    "died": 1967,
+    "published": 1916,
+    "gutenberg_id": 58992,
+    "first": "The fog comes",
+    "last": "and then moves on.",
+    "wiki": "Fog (poem)"
+  },
+  {
+    "slug": "shakespeare-full-fathom-five",
+    "title": "Full Fathom Five",
+    "author": "William Shakespeare",
+    "died": 1616,
+    "published": 1623,
+    "excerpt_of": "The Tempest, Act 1 Scene 2",
+    "gutenberg_id": 19221,
+    "first": "Full fathom five thy father lies:",
+    "last": "Ding, dong, Bell.",
+    "wiki": "Ariel's Song"
+  },
+  {
+    "slug": "bronte-no-coward-soul-is-mine",
+    "title": "No Coward Soul Is Mine",
+    "author": "Emily Brontë",
+    "died": 1848,
+    "published": 1850,
+    "gutenberg_id": 66619,
+    "first": "No coward soul is mine,",
+    "last": "And what Thou art may never be destroyed.",
+    "wiki": "Emily Brontë"
+  },
+  {
+    "slug": "clare-i-am",
+    "title": "I Am",
+    "author": "John Clare",
+    "died": 1864,
+    "published": 1848,
+    "gutenberg_id": 8672,
+    "first": "I AM: yet what I am none cares or knows,",
+    "last": "The grass below--above the vaulted sky.",
+    "fixes": [
+      [
+        "I AM: yet",
+        "I am: yet"
+      ]
+    ],
+    "wiki": "I Am (poem)"
+  },
+  {
+    "slug": "tennyson-the-kraken",
+    "title": "The Kraken",
+    "author": "Alfred, Lord Tennyson",
+    "died": 1892,
+    "published": 1830,
+    "gutenberg_id": 8601,
+    "first": "Below the thunders of the upper deep;",
+    "last": "In roaring he shall rise and on the surface die.",
+    "wiki": "The Kraken (poem)"
+  },
+  {
+    "slug": "robinson-miniver-cheevy",
+    "title": "Miniver Cheevy",
+    "author": "Edwin Arlington Robinson",
+    "died": 1935,
+    "published": 1907,
+    "gutenberg_id": 23972,
+    "first": "Miniver Cheevy, child of scorn,",
+    "last": "And kept on drinking.",
+    "wiki": "Miniver Cheevy"
+  },
+  {
+    "slug": "housman-to-an-athlete-dying-young",
+    "title": "To an Athlete Dying Young",
+    "author": "A. E. Housman",
+    "died": 1936,
+    "gutenberg_id": 5720,
+    "first": "The time you won your town the race",
+    "last": "The garland briefer than a girl's.",
+    "published": 1896,
+    "wiki": "A Shropshire Lad"
+  },
+  {
+    "slug": "shakespeare-sonnet-130",
+    "title": "Sonnet 130",
+    "author": "William Shakespeare",
+    "died": 1616,
+    "repo": "william-shakespeare_poetry",
+    "commit": "0f50face8b99754e9cf6301dfb11747da14dac75",
+    "file": "sonnets.xhtml",
+    "id": "sonnet-130",
+    "published": 1609,
+    "wiki": "Sonnet 130"
+  },
+  {
+    "slug": "gray-ode-on-the-death-of-a-favourite-cat",
+    "title": "Ode on the Death of a Favourite Cat, Drowned in a Tub of Gold Fishes",
+    "author": "Thomas Gray",
+    "died": 1771,
+    "gutenberg_id": 19221,
+    "first": "'Twas on a lofty vase's side",
+    "last": "Nor all that glisters, gold!",
+    "published": 1748,
+    "wiki": "Thomas Gray"
+  },
+  {
+    "slug": "blake-the-chimney-sweeper",
+    "title": "The Chimney Sweeper",
+    "author": "William Blake",
+    "died": 1827,
+    "gutenberg_id": 1934,
+    "first": "When my mother died I was very young,",
+    "last": "So, if all do their duty, they need not fear harm.",
+    "published": 1789,
+    "wiki": "The Chimney Sweeper"
+  },
+  {
+    "slug": "frost-nothing-gold-can-stay",
+    "title": "Nothing Gold Can Stay",
+    "author": "Robert Frost",
+    "died": 1963,
+    "gutenberg_id": 58611,
+    "first": "Nature's first green is gold,",
+    "last": "Nothing gold can stay.",
+    "published": 1923,
+    "wiki": "Nothing Gold Can Stay (poem)"
+  },
+  {
+    "slug": "hughes-i-too",
+    "title": "I, Too",
+    "author": "Langston Hughes",
+    "died": 1967,
+    "repo": "langston-hughes_poetry",
+    "commit": "6dda8295f4946fe07306d1529fa767e514abe6de",
+    "file": "poetry.xhtml",
+    "id": "i-too",
+    "published": 1925,
+    "wiki": "I, Too"
+  },
+  {
+    "slug": "poe-a-dream-within-a-dream",
+    "title": "A Dream Within a Dream",
+    "author": "Edgar Allan Poe",
+    "died": 1849,
+    "repo": "edgar-allan-poe_poetry",
+    "commit": "7c0374f7e0d89844d4f56646a277c422579669eb",
+    "file": "poetry.xhtml",
+    "id": "a-dream-within-a-dream",
+    "published": 1849,
+    "wiki": "A Dream Within a Dream"
+  },
+  {
+    "slug": "yeats-when-you-are-old",
+    "title": "When You Are Old",
+    "author": "W. B. Yeats",
+    "died": 1939,
+    "repo": "w-b-yeats_poetry",
+    "commit": "d040e3216d21dbc7f585961e3c1dd257b3647be5",
+    "file": "poetry.xhtml",
+    "id": "the-rose-when-you-are-old",
+    "published": 1892
+  },
+  {
+    "slug": "marlowe-the-passionate-shepherd-to-his-love",
+    "title": "The Passionate Shepherd to His Love",
+    "author": "Christopher Marlowe",
+    "died": 1593,
+    "gutenberg_id": 19221,
+    "first": "Come live with me and be my Love,",
+    "last": "Then live with me and be my Love.",
+    "published": 1599,
+    "wiki": "The Passionate Shepherd to His Love"
+  },
+  {
+    "slug": "raleigh-the-nymphs-reply-to-the-shepherd",
+    "title": "The Nymph’s Reply to the Shepherd",
+    "author": "Walter Raleigh",
+    "died": 1618,
+    "gutenberg_id": 1304,
+    "first": "IF all the world and love were young,",
+    "last": "To live with thee and be thy Love.",
+    "last_n": 2,
+    "published": 1600,
+    "fixes": [
+      [
+        "IF all",
+        "If all"
+      ]
+    ],
+    "wiki": "The Nymph's Reply to the Shepherd"
+  },
+  {
+    "slug": "yeats-an-irish-airman-foresees-his-death",
+    "title": "An Irish Airman Foresees His Death",
+    "author": "W. B. Yeats",
+    "died": 1939,
+    "repo": "w-b-yeats_poetry",
+    "commit": "d040e3216d21dbc7f585961e3c1dd257b3647be5",
+    "file": "poetry.xhtml",
+    "id": "the-wild-swans-at-coole-an-irish-airman-foresees-his-death",
+    "published": 1919,
+    "wiki": "An Irish Airman Foresees His Death"
+  },
+  {
+    "slug": "howitt-the-spider-and-the-fly",
+    "title": "The Spider and the Fly",
+    "author": "Mary Howitt",
+    "died": 1888,
+    "gutenberg_id": 76027,
+    "first": "“Will you walk into my parlour?” said the Spider to the Fly.",
+    "last": "And take a lesson from this tale, of the Spider and the Fly.",
+    "published": 1828,
+    "fixes": [
+      [
+        "“Tis the prettiest",
+        "“’Tis the prettiest"
+      ],
+      [
+        "there,”\n“Oh",
+        "there.”\n“Oh"
+      ],
+      [
+        "fine and thin,",
+        "fine and thin,"
+      ],
+      [
+        "silly, nattering words",
+        "silly, flattering words"
+      ]
+    ],
+    "wiki": "The Spider and the Fly (poem)"
+  }
+]

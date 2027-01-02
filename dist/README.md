@@ -303,6 +303,53 @@ Foundational polymath ideas — anchored in `math` (32) plus `computing` (14), `
 ]
 ```
 
+## stories.json, poems.json — built
+
+Short stories and poems with their full text, for a Kindle book, a web page or a
+read-aloud. Each file is a flat index, sorted by `slug`. The text is one XHTML
+fragment per piece, at `path` (relative to `dist/`), styled by `reading.css`.
+
+```json
+{
+  "slug": "the-ransom-of-red-chief",
+  "title": "The Ransom of Red Chief",
+  "author": "O. Henry",
+  "died": 1910,
+  "published": 1907,
+  "category": "comedy",
+  "tags": ["crime", "money", "childhood"],
+  "rating": "family",
+  "age_from": 11,
+  "reading": "medium",
+  "scary": 0,
+  "content_notes": ["racial slurs", "comic violence", "kidnapping", "…"],
+  "hook": "Two con men kidnap a wealthy Alabama man's ten-year-old son, only to…",
+  "blurb": "Offered a bag of candy and a nice ride, the boy hits Bill in the eye with…",
+  "words": 4151,
+  "lang": "en",
+  "source": "standard-ebooks",
+  "source_url": "https://standardebooks.org/ebooks/o-henry/short-fiction",
+  "free_in": "US",
+  "path": "story/the-ransom-of-red-chief.xhtml"
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `slug` | permanent: never renamed or reused, so it's safe to remember what was sent |
+| `category`, `tags` | one category, up to three tags |
+| `age_from` | the age a strong reader can follow it. `reading` is how hard the language is, `scary` runs from 0 |
+| `content_notes` | what a parent would want to know first |
+| `hook` | one line, for a contents page |
+| `blurb` | stories: 20 to 50 words to print before it. Doesn't give the ending away |
+| `note`, `note_source_url` | poems, where there is one: a short true story to print after it |
+| `text`, `lines` | poems: the plain text |
+| `free_in` | `US` (public domain there) or `PK` (free in Pakistan; US status unclear) |
+| `published`, `series`, `excerpt_of`, `translator`, `translated_from`, `title_original` | where known; `title_original` is in Roman letters |
+
+Fragments parse as XML on their own. They have no title, scripts, pictures or
+outside links. Headings inside a piece start at `h3`.
+
 ## books.json — built
 
 Not a quote dataset — Open Library + Wikipedia **metadata** enriching the books

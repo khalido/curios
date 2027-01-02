@@ -26,7 +26,7 @@ jobs:
         run: |
           mkdir -p _site/dist
           cp -r web/* _site/
-          cp dist/*.json _site/dist/
+          cp -r dist/*.json dist/story dist/poem dist/reading.css _site/dist/
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

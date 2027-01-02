@@ -1,0 +1,54 @@
+/* Styles for the story and poem fragments, for whoever builds the book or page.
+   Goes to dist/ with them. Class names come from Standard Ebooks' markup. */
+body { margin: 0 5%; line-height: 1.4; }
+p { margin: 0; text-indent: 1.2em; }
+hr { border: 0; border-top: 1px solid; width: 25%; margin: 1.5em auto; }
+blockquote { margin: 1em 1.5em; }
+q { quotes: none; }
+q::before, q::after { content: ""; }
+
+/* no indent after a break, a heading or at the start of a block */
+hr + p, h3 + p, h5 + p, hgroup + p, header + p, section > p:first-child, blockquote p:first-child,
+li p, td p, .continued, .salutation, .notes p { text-indent: 0; }
+
+h3, h4, h5 { text-align: center; font-size: 1em; font-weight: normal; font-variant: small-caps; margin: 2em 0 1em; break-after: avoid; page-break-after: avoid; }
+hgroup { text-align: center; margin: 2em 0 1em; break-inside: avoid; }
+hgroup h3 { margin: 0; }
+hgroup p, p.title, p.subtitle, p.bridgehead { text-align: center; text-indent: 0; font-style: italic; }
+.centred { text-align: center; text-indent: 0; }
+
+/* Standard Ebooks marks small capitals as bold, and italics inside italics turn upright */
+b, strong { font-weight: normal; font-variant: small-caps; }
+i i, em i, i em { font-style: normal; }
+
+/* verse: a long line wraps under itself, i1 to i12 are the poet's indents */
+.poem p, .song p, .verse p, .hymn p { text-indent: 0; margin: 0 0 1em; }
+.poem span, .song span, .verse span, .hymn span { display: inline-block; padding-left: 1.5em; text-indent: -1.5em; }
+.poem span.i1, .song span.i1, .verse span.i1, .hymn span.i1 { padding-left: 2.5em; }
+.poem span.i2, .song span.i2, .verse span.i2, .hymn span.i2 { padding-left: 3.5em; }
+.poem span.i3, .song span.i3, .verse span.i3, .hymn span.i3 { padding-left: 4.5em; }
+.poem span.i4, .song span.i4, .verse span.i4, .hymn span.i4 { padding-left: 5.5em; }
+.poem span.i5, .song span.i5, .verse span.i5, .hymn span.i5 { padding-left: 6.5em; }
+.poem span.i6, .song span.i6, .verse span.i6, .hymn span.i6 { padding-left: 7.5em; }
+.poem span.i7, .song span.i7, .verse span.i7, .hymn span.i7 { padding-left: 8.5em; }
+.poem span.i8, .song span.i8, .verse span.i8, .hymn span.i8 { padding-left: 9.5em; }
+.poem span.i9, .song span.i9, .verse span.i9, .hymn span.i9 { padding-left: 10.5em; }
+.poem span.i10, .song span.i10, .verse span.i10, .hymn span.i10 { padding-left: 11.5em; }
+.poem span.i11, .song span.i11, .verse span.i11, .hymn span.i11 { padding-left: 12.5em; }
+.poem span.i12, .song span.i12, .verse span.i12, .hymn span.i12 { padding-left: 13.5em; }
+
+/* letters, signs, telegrams and bills */
+.inscription { text-align: center; text-indent: 0; letter-spacing: 0.1em; margin: 1em 0; }
+.letter p.signature, .letter .valediction, footer, .letter-dateline, p.sender { text-align: right; text-indent: 0; }
+p.signature, span.signature, blockquote.telegram, q.telegram { font-variant: small-caps; }
+header { text-align: left; }
+blockquote cite { display: block; text-align: right; }
+table { margin: 1em auto; }
+td { vertical-align: top; padding: 0.1em 0.4em; }
+td + td { text-align: right; }
+li { margin: 0.3em 0; }
+
+/* notes on our own translations */
+sup { font-size: 0.7em; line-height: 0; }
+.notes { margin-top: 2em; border-top: 1px solid; padding-top: 1em; font-size: 0.85em; }
+.notes p { margin: 0 0 0.7em; }

@@ -285,5 +285,41 @@
       "receipt_limit": 140,
       "within_receipt_limit": 90
     }
+  },
+  "story": {
+    "total_entries": 157,
+    "total_words": 802128,
+    "rating_breakdown": {
+      "family": 137,
+      "kids": 17,
+      "mature": 3
+    },
+    "category_breakdown": {
+      "comedy": 52,
+      "mystery": 30,
+      "drama": 21,
+      "scifi": 19,
+      "fantasy": 18,
+      "spooky": 10,
+      "adventure": 7
+    }
+  },
+  "poem": {
+    "total_entries": 139,
+    "total_words": 27881,
+    "rating_breakdown": {
+      "kids": 77,
+      "family": 60,
+      "mature": 2
+    },
+    "category_breakdown": {
+      "ideas": 50,
+      "story": 21,
+      "nature": 18,
+      "funny": 14,
+      "loss": 13,
+      "love": 13,
+      "spooky": 10
+    }
   }
 }

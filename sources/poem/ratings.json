@@ -1,0 +1,2740 @@
+{
+  "allingham-the-fairies": {
+    "rating": "family",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "child abduction",
+      "child dies of sorrow"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "From rocky shores to mountain lakes, secretive little folk hold court in hills where people dare not hunt.",
+    "jev": {
+      "frightening": 0.57,
+      "insulting": 0.01,
+      "ten_can_follow": 0.74
+    },
+    "model": "google:gemini-helium",
+    "text": "70b71c51cc0b"
+  },
+  "arnold-dover-beach": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "hard",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "Loss of religious faith",
+      "Bleak, melancholy mood",
+      "Brief battle metaphor"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "By the moonlit English cliffs, a speaker calls a lover to the window to listen as the waves grind the pebbles.",
+    "jev": {
+      "frightening": 0.35,
+      "insulting": 0.0,
+      "ten_can_follow": 0.31
+    },
+    "model": "google:gemini-helium",
+    "text": "1fd323024c8d"
+  },
+  "belloc-jim-who-ran-away-from-his-nurse-and-was-eaten-by-a-lion": {
+    "rating": "family",
+    "age_from": 9,
+    "reading": "easy",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "dark humor",
+      "child eaten by an animal"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A pampered young boy visiting the zoo slips away from his nurse and runs straight into danger.",
+    "jev": {
+      "frightening": 0.77,
+      "insulting": 0.01,
+      "ten_can_follow": 0.74
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "4ed4836a7b9d"
+  },
+  "belloc-matilda-who-told-lies-and-was-burned-to-death": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "easy",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "death of a child",
+      "house fire"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Matilda has a habit of telling dreadful lies, but calling out the fire brigade for fun goes entirely too far.",
+    "jev": {
+      "frightening": 0.46,
+      "insulting": 0.0,
+      "ten_can_follow": 0.77
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "10037c877203"
+  },
+  "blake-a-poison-tree": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "implied death by poisoning",
+      "narrator glad at enemy's fate",
+      "deceit and resentment"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When anger toward an enemy goes unspoken, the speaker quietly waters and tends it until it begins to bear fruit.",
+    "jev": {
+      "frightening": 0.51,
+      "insulting": 0.0,
+      "ten_can_follow": 0.69
+    },
+    "model": "google:gemini-helium",
+    "text": "3e1a8f4b6585"
+  },
+  "blake-the-chimney-sweeper": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "death of a mother",
+      "father sells a child",
+      "child labor",
+      "dream of coffins",
+      "brief innocent nudity in dream",
+      "religious themes"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A boy sold to sweep chimneys comforts his crying friend before the night brings a strange dream.",
+    "jev": {
+      "frightening": 0.6,
+      "insulting": 0.01,
+      "ten_can_follow": 0.69
+    },
+    "model": "google:gemini-helium",
+    "text": "b09a8e905f2e"
+  },
+  "blake-the-tyger": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker wonders what kind of creator could forge a beast as fierce and terrifying as the tiger.",
+    "jev": {
+      "frightening": 0.47,
+      "insulting": 0.0,
+      "ten_can_follow": 0.68
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "1648d0b94648"
+  },
+  "bronte-no-coward-soul-is-mine": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "Religious themes",
+      "Rejects human creeds",
+      "Mentions death"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker faces a troubled world unafraid, anchored by an inner faith stronger than any human creed.",
+    "jev": {
+      "frightening": 0.25,
+      "insulting": 0.0,
+      "ten_can_follow": 0.3
+    },
+    "model": "google:gemini-helium",
+    "text": "99fa7275bf2f"
+  },
+  "brooke-the-soldier": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "contemplates dying far from home",
+      "strong patriotism"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker imagines dying in a foreign field and leaves behind a quiet tribute to the homeland that shaped them.",
+    "jev": {
+      "frightening": 0.26,
+      "insulting": 0.01,
+      "ten_can_follow": 0.44
+    },
+    "model": "google:gemini-helium",
+    "text": "b4597eef1f5f"
+  },
+  "browning-home-thoughts-from-abroad": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Someone far from England imagines its spring arriving, with tiny new leaves, blooming pear trees, and singing birds.",
+    "jev": {
+      "frightening": 0.05,
+      "insulting": 0.0,
+      "ten_can_follow": 0.71
+    },
+    "model": "google:gemini-helium",
+    "text": "02c8e1ba4338"
+  },
+  "browning-how-do-i-love-thee": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "mention of death",
+      "old grief",
+      "religious language"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker sets out to measure their love, tracing it through quiet daily needs, faith, and old sorrow.",
+    "jev": {
+      "frightening": 0.15,
+      "insulting": 0.0,
+      "ten_can_follow": 0.58
+    },
+    "model": "google:gemini-helium",
+    "text": "b2f1e49feab4"
+  },
+  "browning-how-they-brought-the-good-news-from-ghent-to-aix": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "animal exhaustion and death"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Three riders race through the night on horseback, desperate to bring urgent news that can save their city from ruin.",
+    "jev": {
+      "frightening": 0.33,
+      "insulting": 0.0,
+      "ten_can_follow": 0.57
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "bb95d3c6250b"
+  },
+  "browning-my-last-duchess": {
+    "rating": "family",
+    "age_from": 14,
+    "reading": "hard",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "implied murder of a spouse",
+      "controlling, jealous husband"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A duke pulls back a curtain to show a visitor his last wife's portrait and explain the look on her face.",
+    "jev": {
+      "frightening": 0.53,
+      "insulting": 0.01,
+      "ten_can_follow": 0.26
+    },
+    "model": "google:gemini-helium",
+    "text": "0a178bdcf033"
+  },
+  "burns-a-red-red-rose": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A lover promises enduring affection, comparing a sweetheart to a fresh June rose and a sweet melody.",
+    "jev": {
+      "frightening": 0.08,
+      "insulting": 0.0,
+      "ten_can_follow": 0.76
+    },
+    "model": "google:gemini-helium",
+    "text": "97dbca83a3e6"
+  },
+  "burns-to-a-mouse": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "hard",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "Heavy Scots dialect",
+      "Animal's nest destroyed",
+      "Melancholy tone"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "After plowing through a field mouse's winter nest, a remorseful farmer pauses to speak to the startled creature.",
+    "jev": {
+      "frightening": 0.28,
+      "insulting": 0.0,
+      "ten_can_follow": 0.63
+    },
+    "model": "google:gemini-helium",
+    "text": "7e16b92284e9"
+  },
+  "byron-she-walks-in-beauty": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A quiet observer admires a woman whose dark and bright features shine like a cloudless, starry night.",
+    "jev": {
+      "frightening": 0.09,
+      "insulting": 0.01,
+      "ten_can_follow": 0.58
+    },
+    "model": "google:gemini-helium",
+    "text": "6a7b1d3ac083"
+  },
+  "byron-the-destruction-of-sennacherib": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "mass death",
+      "corpses of soldiers and horses"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A glittering Assyrian army marches to crush its enemy like a wolf upon a sheepfold.",
+    "jev": {
+      "frightening": 0.62,
+      "insulting": 0.05,
+      "ten_can_follow": 0.64
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "d1a95903e239"
+  },
+  "carroll-jabberwocky": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "fantasy violence",
+      "monster beheading"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A young hero takes his vorpal blade into the dangerous woods to hunt down a fearsome beast.",
+    "jev": {
+      "frightening": 0.38,
+      "insulting": 0.0,
+      "ten_can_follow": 0.73
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "2e73c3ff4bd8"
+  },
+  "carroll-the-walrus-and-the-carpenter": {
+    "rating": "kids",
+    "age_from": 7,
+    "reading": "easy",
+    "scary": 0,
+    "death": "happens",
+    "content_notes": [
+      "characters are tricked and eaten"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A walrus and a carpenter invite a bed of young oysters on a seaside stroll under a sun shining at midnight.",
+    "jev": {
+      "frightening": 0.47,
+      "insulting": 0.0,
+      "ten_can_follow": 0.79
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "eaa5ea4b12aa"
+  },
+  "carroll-you-are-old-father-william": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A young man demands to know how his elderly father can somersault indoors and balance an eel on his nose.",
+    "jev": {
+      "frightening": 0.17,
+      "insulting": 0.0,
+      "ten_can_follow": 0.83
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "743573f3311f"
+  },
+  "chesterton-the-donkey": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "mentions of cruelty and starvation",
+      "reference to the devil"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A battered four-legged outcast speaks out against those who mock it, hinting at a secret in its past.",
+    "jev": {
+      "frightening": 0.61,
+      "insulting": 0.02,
+      "ten_can_follow": 0.53
+    },
+    "model": "google:gemini-helium",
+    "text": "2a0e2f2eacf4"
+  },
+  "clare-i-am": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "loneliness and despair",
+      "alienation from loved ones",
+      "longing for death and rest"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Forsaken by friends and adrift among shadows, a lonely speaker tries to make sense of still existing.",
+    "jev": {
+      "frightening": 0.41,
+      "insulting": 0.0,
+      "ten_can_follow": 0.2
+    },
+    "model": "google:gemini-helium",
+    "text": "fdcb1a47b5cd"
+  },
+  "coleridge-kubla-khan": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "demon-lover reference",
+      "prophecy of war",
+      "mild eerie imagery"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A ruler orders a sunny palace dome built beside a sacred river that plunges into vast underground caverns.",
+    "jev": {
+      "frightening": 0.5,
+      "insulting": 0.03,
+      "ten_can_follow": 0.5
+    },
+    "model": "google:gemini-helium",
+    "text": "4f8ab4222b99"
+  },
+  "colum-an-old-woman-of-the-roads": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "homelessness and loneliness",
+      "mentions praying to God"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Weary of dark roads and bitter wind, a traveler prays for a small, warm house of their own.",
+    "jev": {
+      "frightening": 0.22,
+      "insulting": 0.0,
+      "ten_can_follow": 0.77
+    },
+    "model": "google:gemini-helium",
+    "text": "f3ec1990ae21"
+  },
+  "davies-leisure": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A quiet poem reflects on the small wonders of nature and beauty that rush by when life leaves no room to pause.",
+    "jev": {
+      "frightening": 0.06,
+      "insulting": 0.0,
+      "ten_can_follow": 0.77
+    },
+    "model": "google:gemini-helium",
+    "text": "a9004a60b1ce"
+  },
+  "dennis-the-triantiwontigongolope": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A shy, bad-mannered insect with odd tastes stays hidden unless you softly say its absurdly long name.",
+    "jev": {
+      "frightening": 0.14,
+      "insulting": 0.01,
+      "ten_can_follow": 0.85
+    },
+    "model": "google:gemini-helium",
+    "text": "fecca4bd43a5"
+  },
+  "dickinson-a-narrow-fellow-in-the-grass": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A walk through tall grass brings a sudden, chilling encounter with a quiet creature.",
+    "jev": {
+      "frightening": 0.65,
+      "insulting": 0.0,
+      "ten_can_follow": 0.74
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "e071ab80345a"
+  },
+  "dickinson-because-i-could-not-stop-for-death": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "happens",
+    "content_notes": [
+      "personified Death",
+      "grave imagery",
+      "themes of mortality and afterlife"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When Death kindly pulls up in a carriage, the narrator puts aside work and leisure to climb aboard.",
+    "jev": {
+      "frightening": 0.61,
+      "insulting": 0.0,
+      "ten_can_follow": 0.55
+    },
+    "model": "google:gemini-helium",
+    "text": "4c69eb5c4e4f"
+  },
+  "dickinson-hope-is-the-thing-with-feathers": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A small bird inside the soul sings through the harshest storms without ever asking for a single crumb in return.",
+    "jev": {
+      "frightening": 0.12,
+      "insulting": 0.0,
+      "ten_can_follow": 0.78
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "f1238806afa3"
+  },
+  "dickinson-im-nobody-who-are-you": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Two nobodies keep their secret rather than croak their names to the crowd like frogs.",
+    "jev": {
+      "frightening": 0.12,
+      "insulting": 0.0,
+      "ten_can_follow": 0.71
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "88fa1da6cd76"
+  },
+  "donne-death-be-not-proud": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "themes of death and the afterlife",
+      "brief mention of poison, war, and sickness"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A defiant speaker confronts Death directly and challenges its reputation for being mighty and dreadful.",
+    "jev": {
+      "frightening": 0.43,
+      "insulting": 0.0,
+      "ten_can_follow": 0.49
+    },
+    "model": "google:gemini-helium",
+    "text": "9d4f0548719d"
+  },
+  "dunbar-sympathy": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "blood and bruised wing",
+      "captivity and suffering",
+      "sad tone"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker knows the longing of a bird trapped in a cage while spring unfolds just beyond the bars.",
+    "jev": {
+      "frightening": 0.37,
+      "insulting": 0.01,
+      "ten_can_follow": 0.72
+    },
+    "model": "google:gemini-helium",
+    "text": "69dff06ba442"
+  },
+  "dunbar-we-wear-the-mask": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "themes of hidden suffering",
+      "metaphorical violence (bleeding hearts, tortured souls)",
+      "brief religious address to Christ"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "People face the world with smiles and songs while keeping their deepest sorrow hidden behind a mask.",
+    "jev": {
+      "frightening": 0.32,
+      "insulting": 0.03,
+      "ten_can_follow": 0.4
+    },
+    "model": "google:gemini-helium",
+    "text": "1a0ecbd57523"
+  },
+  "eliot-journey-of-the-magi": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "mentions liquor and women",
+      "longing for death"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Years later, a traveler recalls a bitter winter journey with grumbling camel men through unfriendly towns.",
+    "jev": {
+      "frightening": 0.27,
+      "insulting": 0.02,
+      "ten_can_follow": 0.33
+    },
+    "model": "google:gemini-helium",
+    "text": "1db90bdffaff"
+  },
+  "frost-fire-and-ice": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "end-of-the-world theme"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker weighs two ways the world might end, starting with what desire feels like.",
+    "jev": {
+      "frightening": 0.29,
+      "insulting": 0.0,
+      "ten_can_follow": 0.56
+    },
+    "model": "google:gemini-helium",
+    "text": "e7bb35b7ab4f"
+  },
+  "frost-mending-wall": {
+    "rating": "kids",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Each spring, two neighbours rebuild the stone wall between an orchard and pines, though one doubts they need it.",
+    "jev": {
+      "frightening": 0.17,
+      "insulting": 0.01,
+      "ten_can_follow": 0.56
+    },
+    "model": "google:gemini-helium",
+    "text": "cf0c39ed65f4"
+  },
+  "frost-nothing-gold-can-stay": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A brief poem looks closely at the golden tint of spring's first leaves and compares it to dawn.",
+    "jev": {
+      "frightening": 0.14,
+      "insulting": 0.0,
+      "ten_can_follow": 0.73
+    },
+    "model": "google:gemini-helium",
+    "text": "642159b247c6"
+  },
+  "frost-stopping-by-woods-on-a-snowy-evening": {
+    "rating": "kids",
+    "age_from": 7,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A traveler pauses by quiet, snow-covered woods on the darkest night of the year before continuing his journey.",
+    "jev": {
+      "frightening": 0.27,
+      "insulting": 0.0,
+      "ten_can_follow": 0.75
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "1ffb5f930bff"
+  },
+  "frost-the-road-not-taken": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A traveler standing in an autumn forest must choose between two diverging paths.",
+    "jev": {
+      "frightening": 0.16,
+      "insulting": 0.0,
+      "ten_can_follow": 0.71
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "c9fed58fac5c"
+  },
+  "gray-ode-on-the-death-of-a-favourite-cat": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "Pet cat drowns",
+      "Dated humor about women"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A vain tabby cat perched on a tall porcelain vase spots two gleaming goldfish gliding in the water below.",
+    "jev": {
+      "frightening": 0.37,
+      "insulting": 0.01,
+      "ten_can_follow": 0.69
+    },
+    "model": "google:gemini-helium",
+    "text": "d9835cf6f5c2"
+  },
+  "hardy-the-darkling-thrush": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "bleak winter mood",
+      "metaphorical death imagery"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "On a freezing winter evening, a walker leans on a woodland gate until a voice breaks the bleak silence.",
+    "jev": {
+      "frightening": 0.38,
+      "insulting": 0.0,
+      "ten_can_follow": 0.51
+    },
+    "model": "google:gemini-helium",
+    "text": "68273f5d518d"
+  },
+  "hardy-the-oxen": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A narrator recalls an elder's fireside story about oxen kneeling at midnight on Christmas Eve.",
+    "jev": {
+      "frightening": 0.15,
+      "insulting": 0.0,
+      "ten_can_follow": 0.7
+    },
+    "model": "google:gemini-helium",
+    "text": "f148855d8f86"
+  },
+  "harper-bury-me-in-a-free-land": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "slavery and family separation",
+      "whipping and bloodshed",
+      "captives hunted by bloodhounds",
+      "implied exploitation of enslaved girls",
+      "themes of death and burial"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker pleads to be buried anywhere on earth, as long as their grave lies far from a land of slavery.",
+    "jev": {
+      "frightening": 0.65,
+      "insulting": 0.03,
+      "ten_can_follow": 0.47
+    },
+    "model": "google:gemini-helium",
+    "text": "603baaaa2ab2"
+  },
+  "henley-invictus": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "mention of a bloody head",
+      "bleak imagery of suffering and death"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Caught in darkness and battered by cruel luck, a speaker refuses to flinch before pain or whatever comes next.",
+    "jev": {
+      "frightening": 0.39,
+      "insulting": 0.0,
+      "ten_can_follow": 0.61
+    },
+    "model": "google:gemini-helium",
+    "text": "f36da4600df0"
+  },
+  "herrick-to-the-virgins-to-make-much-of-time": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "themes of aging",
+      "advice to marry young"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker compares passing youth to fading flowers and a racing sun, urging listeners to seize the moment.",
+    "jev": {
+      "frightening": 0.19,
+      "insulting": 0.0,
+      "ten_can_follow": 0.59
+    },
+    "model": "google:gemini-helium",
+    "text": "86f52f5a83f9"
+  },
+  "hood-i-remember-i-remember": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "melancholy tone",
+      "brief wish to die"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A man looks back at the sunlit house, garden, and swing of his childhood, comparing them with his heavy present.",
+    "jev": {
+      "frightening": 0.26,
+      "insulting": 0.0,
+      "ten_can_follow": 0.72
+    },
+    "model": "google:gemini-helium",
+    "text": "40d1558d01a0"
+  },
+  "hopkins-pied-beauty": {
+    "rating": "kids",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "religious praise"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A short hymn of praise celebrates spotted skies, speckled fish, and everything uneven or strange in the world.",
+    "jev": {
+      "frightening": 0.09,
+      "insulting": 0.0,
+      "ten_can_follow": 0.59
+    },
+    "model": "google:gemini-helium",
+    "text": "296721c7a2b4"
+  },
+  "housman-loveliest-of-trees": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A young speaker realizes life is short and sets out into the woods to see the cherry trees in bloom.",
+    "jev": {
+      "frightening": 0.15,
+      "insulting": 0.0,
+      "ten_can_follow": 0.72
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "7bb6bbb006a4"
+  },
+  "housman-to-an-athlete-dying-young": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "death of a young man",
+      "funeral"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A town carries its celebrated young runner home shoulder-high once more, this time to his grave.",
+    "jev": {
+      "frightening": 0.43,
+      "insulting": 0.0,
+      "ten_can_follow": 0.34
+    },
+    "model": "google:gemini-helium",
+    "text": "4595b12836ab"
+  },
+  "housman-when-i-was-one-and-twenty": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "At twenty-one, a young speaker ignores a wise man's warning to give away wealth rather than a heart.",
+    "jev": {
+      "frightening": 0.1,
+      "insulting": 0.0,
+      "ten_can_follow": 0.65
+    },
+    "model": "google:gemini-helium",
+    "text": "17b44aedb66c"
+  },
+  "howitt-the-spider-and-the-fly": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "fly is lured and eaten off-page"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A charming spider tries invitations, treats, and flattery to coax a wary fly up his winding stair.",
+    "jev": {
+      "frightening": 0.49,
+      "insulting": 0.0,
+      "ten_can_follow": 0.81
+    },
+    "model": "google:gemini-helium",
+    "text": "9722df0c9601"
+  },
+  "hughes-an-april-rain-song": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A gentle invitation to listen to, feel, and enjoy the soothing music of falling rain.",
+    "jev": {
+      "frightening": 0.11,
+      "insulting": 0.0,
+      "ten_can_follow": 0.87
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "bdc9f364982a"
+  },
+  "hughes-dreams": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A short poetic reminder of what life becomes if you let go of your dreams.",
+    "jev": {
+      "frightening": 0.26,
+      "insulting": 0.01,
+      "ten_can_follow": 0.82
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "f90e58e6baea"
+  },
+  "hughes-i-too": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "racial exclusion"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Sent to eat in the kitchen when company visits, the speaker grows strong and waits for a different tomorrow.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.03,
+      "ten_can_follow": 0.76
+    },
+    "model": "google:gemini-helium",
+    "text": "d99bc501c4cd"
+  },
+  "hughes-mother-to-son": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A mother describes the hardships she has faced to urge her son never to give up.",
+    "jev": {
+      "frightening": 0.22,
+      "insulting": 0.01,
+      "ten_can_follow": 0.77
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "d00fa4a38914"
+  },
+  "hughes-the-negro-speaks-of-rivers": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker traces ancestral memory and human history across the ancient rivers of the world.",
+    "jev": {
+      "frightening": 0.17,
+      "insulting": 0.03,
+      "ten_can_follow": 0.68
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "ce7db923b3e6"
+  },
+  "hunt-the-glove-and-the-lions": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "animal fighting",
+      "mild peril"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A vain lady tests her lover's devotion by dropping her glove into an arena of fighting lions.",
+    "jev": {
+      "frightening": 0.43,
+      "insulting": 0.0,
+      "ten_can_follow": 0.68
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "898576ed80e5"
+  },
+  "johnson-the-creation": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Lonely in the empty darkness, God sets to work shaping the sun, the stars, the earth, and all living things.",
+    "jev": {
+      "frightening": 0.18,
+      "insulting": 0.11,
+      "ten_can_follow": 0.79
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "1f2625563c4d"
+  },
+  "johnson-the-heart-of-a-woman": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "sad themes",
+      "themes of confinement"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A short poem follows a woman's restless heart flying out like a lone bird at dawn in search of home.",
+    "jev": {
+      "frightening": 0.3,
+      "insulting": 0.0,
+      "ten_can_follow": 0.59
+    },
+    "model": "google:gemini-helium",
+    "text": "fd366192dd06"
+  },
+  "keats-la-belle-dame-sans-merci": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "eerie dream of starved warriors",
+      "supernatural enchantment",
+      "mild romance"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A stranger finds a pale, feverish knight wandering by a withered lake and asks what brought him so low.",
+    "jev": {
+      "frightening": 0.57,
+      "insulting": 0.0,
+      "ten_can_follow": 0.61
+    },
+    "model": "google:gemini-helium",
+    "text": "8690c25aae80"
+  },
+  "keats-to-autumn": {
+    "rating": "kids",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Autumn ripens the orchard fruit, lulls the harvester to sleep, and fills the evening with country music.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.0,
+      "ten_can_follow": 0.61
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "4ee3c7d0640c"
+  },
+  "kipling-if": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A father lists the trials of patience, courage, and integrity that test a person on the road to adulthood.",
+    "jev": {
+      "frightening": 0.15,
+      "insulting": 0.0,
+      "ten_can_follow": 0.54
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "953d6773ca02"
+  },
+  "kipling-the-way-through-the-woods": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "mildly eerie"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An old woodland road vanished under trees seventy years ago, yet something strange happens there on summer nights.",
+    "jev": {
+      "frightening": 0.43,
+      "insulting": 0.0,
+      "ten_can_follow": 0.75
+    },
+    "model": "google:gemini-helium",
+    "text": "07300efb3d88"
+  },
+  "lawson-andys-gone-with-cattle": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A drought-stricken farm family misses their cheerful drover and prays for rain to bring him safely home.",
+    "jev": {
+      "frightening": 0.17,
+      "insulting": 0.01,
+      "ten_can_follow": 0.62
+    },
+    "model": "google:gemini-helium",
+    "text": "14635c8eb496"
+  },
+  "lazarus-the-new-colossus": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A mighty woman with a torch stands at a harbor, offering a silent welcome to weary travelers seeking freedom.",
+    "jev": {
+      "frightening": 0.15,
+      "insulting": 0.01,
+      "ten_can_follow": 0.61
+    },
+    "model": "google:gemini-helium",
+    "text": "af1c0fc9b6f7"
+  },
+  "lear-the-owl-and-the-pussycat": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An owl and a cat set out to sea in a pea-green boat with honey, money, and a guitar.",
+    "jev": {
+      "frightening": 0.16,
+      "insulting": 0.01,
+      "ten_can_follow": 0.83
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "b9870d0ed292"
+  },
+  "lear-the-pobble-who-has-no-toes": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A creature swims across the Bristol Channel with his nose wrapped in flannel to protect his toes.",
+    "jev": {
+      "frightening": 0.22,
+      "insulting": 0.01,
+      "ten_can_follow": 0.83
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "209b613eb847"
+  },
+  "lear-the-quangle-wangles-hat": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A lonely creature with a hat over a hundred feet wide welcomes all sorts of odd animals to live on it.",
+    "jev": {
+      "frightening": 0.11,
+      "insulting": 0.03,
+      "ten_can_follow": 0.84
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "5c301c89d0ed"
+  },
+  "longfellow-the-arrow-and-the-song": {
+    "rating": "kids",
+    "age_from": 7,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An archer shoots an arrow and breathes a song into the sky, wondering where each will land.",
+    "jev": {
+      "frightening": 0.1,
+      "insulting": 0.0,
+      "ten_can_follow": 0.85
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "9c3b694495ba"
+  },
+  "mackellar-my-country": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "cattle dying in drought",
+      "flood, fire, and famine mentioned"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Someone turns from gentle green lanes to praise a fierce, sunburnt land of droughts, floods, and wide horizons.",
+    "jev": {
+      "frightening": 0.2,
+      "insulting": 0.0,
+      "ten_can_follow": 0.68
+    },
+    "model": "google:gemini-helium",
+    "text": "5079a4914152"
+  },
+  "mare-silver": {
+    "rating": "kids",
+    "age_from": 7,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Under the quiet light of the moon, a sleeping countryside turns entirely to silver.",
+    "jev": {
+      "frightening": 0.17,
+      "insulting": 0.0,
+      "ten_can_follow": 0.81
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "d75511b359bf"
+  },
+  "mare-some-one": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A mysterious knock sounds on the door late at night, but no one seems to be outside.",
+    "jev": {
+      "frightening": 0.47,
+      "insulting": 0.0,
+      "ten_can_follow": 0.84
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "4c4154028ce9"
+  },
+  "mare-the-listeners": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "eerie atmosphere",
+      "ghostly presence"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A lone rider knocks at an empty forest house at night, unaware of the phantoms listening from within.",
+    "jev": {
+      "frightening": 0.55,
+      "insulting": 0.0,
+      "ten_can_follow": 0.68
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "173ac822d368"
+  },
+  "marlowe-the-passionate-shepherd-to-his-love": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A suitor promises flower crowns, birdsong, and silver dishes to tempt a love into a countryside life.",
+    "jev": {
+      "frightening": 0.09,
+      "insulting": 0.0,
+      "ten_can_follow": 0.68
+    },
+    "model": "google:gemini-helium",
+    "text": "fa13a193d07f"
+  },
+  "masefield-cargoes": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Three ships from different eras cross the seas, each carrying the goods of its own world.",
+    "jev": {
+      "frightening": 0.1,
+      "insulting": 0.01,
+      "ten_can_follow": 0.71
+    },
+    "model": "google:gemini-helium",
+    "text": "eb6c5e6f248c"
+  },
+  "masefield-sea-fever": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "uses the term \"gypsy\" as a synonym for wandering",
+      "quiet closing line can be read as a metaphor for death"
+    ],
+    "slurs": [
+      "gypsy"
+    ],
+    "stereotypes": [
+      "equates \"gypsy\" with vagrancy"
+    ],
+    "hook": "Pulled by the call of the tide, a sailor longs to return to a tall ship, high winds, and the open sea.",
+    "jev": {
+      "frightening": 0.17,
+      "insulting": 0.05,
+      "ten_can_follow": 0.71
+    },
+    "model": "google:gemini-helium",
+    "text": "6c114d36825e"
+  },
+  "mccrae-in-flanders-fields": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "war and fallen soldiers",
+      "dead speaking from graves",
+      "call to continue fighting"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Beneath poppies and singing larks, newly fallen soldiers address the living from a battlefield cemetery.",
+    "jev": {
+      "frightening": 0.48,
+      "insulting": 0.0,
+      "ten_can_follow": 0.62
+    },
+    "model": "google:gemini-helium",
+    "text": "786b589a64db"
+  },
+  "mckay-if-we-must-die": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 2,
+    "death": "mentioned",
+    "content_notes": [
+      "Themes of dying in battle",
+      "Violent imagery and bloodshed",
+      "Outnumbered against a murderous foe"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Cornered and outnumbered by a deadly enemy, a speaker calls on their companions to meet their fate with honor.",
+    "jev": {
+      "frightening": 0.56,
+      "insulting": 0.06,
+      "ten_can_follow": 0.57
+    },
+    "model": "google:gemini-helium",
+    "text": "6a6cf0e070f1"
+  },
+  "millay-recuerdo": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Two tired, happy companions ride a ferry back and forth all night, sharing fruit until the sun comes up.",
+    "jev": {
+      "frightening": 0.2,
+      "insulting": 0.01,
+      "ten_can_follow": 0.66
+    },
+    "model": "google:gemini-helium",
+    "text": "74f02afcc6fc"
+  },
+  "milne-disobedience": {
+    "rating": "kids",
+    "age_from": 5,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "missing parent"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A three-year-old boy warns his mother never to go to the end of town without him, but she disobeys.",
+    "jev": {
+      "frightening": 0.37,
+      "insulting": 0.02,
+      "ten_can_follow": 0.8
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "217e7969bf14"
+  },
+  "milne-halfway-down": {
+    "rating": "kids",
+    "age_from": 5,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A child pauses on a favourite stair that feels like it belongs nowhere else in the world.",
+    "jev": {
+      "frightening": 0.21,
+      "insulting": 0.0,
+      "ten_can_follow": 0.8
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "2ee3024f1dff"
+  },
+  "milton-on-his-blindness": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "hard",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "religious themes",
+      "blindness"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "After losing sight early in life, a speaker wonders if God still expects the same work from someone left in the dark.",
+    "jev": {
+      "frightening": 0.22,
+      "insulting": 0.0,
+      "ten_can_follow": 0.42
+    },
+    "model": "google:gemini-helium",
+    "text": "f0fef51f2492"
+  },
+  "moore-a-visit-from-st-nicholas": {
+    "rating": "kids",
+    "age_from": 5,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "Pipe smoking"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A midnight clatter on Christmas Eve brings a father to the window to witness a magical visitor arriving on the roof.",
+    "jev": {
+      "frightening": 0.15,
+      "insulting": 0.01,
+      "ten_can_follow": 0.87
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "21512114cf1c"
+  },
+  "naidu-palanquin-bearers": {
+    "rating": "kids",
+    "age_from": 7,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Singing carriers glide along, lifting a woman as gently as a flower on the wind.",
+    "jev": {
+      "frightening": 0.14,
+      "insulting": 0.0,
+      "ten_can_follow": 0.68
+    },
+    "model": "google:gemini-helium",
+    "text": "91a98148ef78"
+  },
+  "owen-anthem-for-doomed-youth": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "wartime deaths",
+      "grief and mourning"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A solemn sonnet mourns the young soldiers dying without funeral rites on the battlefields of the First World War.",
+    "jev": {
+      "frightening": 0.52,
+      "insulting": 0.0,
+      "ten_can_follow": 0.34
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "cbcd7ea13b90"
+  },
+  "owen-dulce-et-decorum-est": {
+    "rating": "mature",
+    "age_from": 13,
+    "reading": "medium",
+    "scary": 3,
+    "death": "happens",
+    "content_notes": [
+      "graphic wartime death",
+      "poison gas attack"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Exhausted soldiers marching from the front line are suddenly caught in a deadly poison gas attack.",
+    "jev": {
+      "frightening": 0.83,
+      "insulting": 0.01,
+      "ten_can_follow": 0.2
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "ed9b2fcc728c"
+  },
+  "paterson-clancy-of-the-overflow": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Cooped up in a dusty city office, a clerk dreams of the open plains and a carefree bushman driving cattle.",
+    "jev": {
+      "frightening": 0.18,
+      "insulting": 0.02,
+      "ten_can_follow": 0.53
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "7664846d32a5"
+  },
+  "paterson-mulga-bills-bicycle": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A boastful horseman who claims he can ride anything buys a new bicycle and heads for the mountain road.",
+    "jev": {
+      "frightening": 0.37,
+      "insulting": 0.02,
+      "ten_can_follow": 0.8
+    },
+    "model": "google:gemini-helium",
+    "text": "6ffe1d805093"
+  },
+  "paterson-the-geebung-polo-club": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "comedic violence",
+      "characters die in a match",
+      "ghosts"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A rough-and-ready bush team faces a posh city squad in an exceptionally brutal polo match.",
+    "jev": {
+      "frightening": 0.6,
+      "insulting": 0.33,
+      "ten_can_follow": 0.7
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "2dc9f23e1a02"
+  },
+  "paterson-the-man-from-snowy-river": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "dangerous riding",
+      "spur wounds on a horse"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "When a valuable colt escapes, an unlikely young rider joins the chase down treacherous Australian mountain slopes.",
+    "jev": {
+      "frightening": 0.26,
+      "insulting": 0.02,
+      "ten_can_follow": 0.76
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "f2692b68e811"
+  },
+  "poe-a-dream-within-a-dream": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "themes of loss and sorrow",
+      "religious exclamation"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Saying goodbye, a speaker stands on a roaring shore trying to keep grains of sand from slipping away.",
+    "jev": {
+      "frightening": 0.33,
+      "insulting": 0.0,
+      "ten_can_follow": 0.47
+    },
+    "model": "google:gemini-helium",
+    "text": "062fbcd9aeec"
+  },
+  "poe-annabel-lee": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "death of a young loved one",
+      "morbid grief",
+      "sleeping beside a tomb"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A grief-stricken lover remembers his childhood bride and the cold wind that took her away to a seaside tomb.",
+    "jev": {
+      "frightening": 0.59,
+      "insulting": 0.0,
+      "ten_can_follow": 0.64
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "62ba862ed923"
+  },
+  "poe-eldorado": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An aging knight who has spent his life searching for a city of gold asks a mysterious shadow where to find it.",
+    "jev": {
+      "frightening": 0.38,
+      "insulting": 0.0,
+      "ten_can_follow": 0.74
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "23daae26e141"
+  },
+  "poe-the-raven": {
+    "rating": "family",
+    "age_from": 11,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "grief and loss",
+      "eerie atmosphere"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A grieving scholar is visited at midnight by a mysterious raven that repeats a single, haunting word.",
+    "jev": {
+      "frightening": 0.52,
+      "insulting": 0.01,
+      "ten_can_follow": 0.39
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "b1c0abe27bfd"
+  },
+  "raleigh-the-nymphs-reply-to-the-shepherd": {
+    "rating": "kids",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker answers promises of flowers and fine gifts with a cool reminder that spring never lasts.",
+    "jev": {
+      "frightening": 0.17,
+      "insulting": 0.0,
+      "ten_can_follow": 0.37
+    },
+    "model": "google:gemini-helium",
+    "text": "a880627dad9a"
+  },
+  "riley-little-orphant-annie": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "spooky cautionary tales",
+      "children snatched by goblins"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "By the kitchen fire, an orphan girl warns children about the goblins waiting to snatch away anyone who misbehaves.",
+    "jev": {
+      "frightening": 0.69,
+      "insulting": 0.06,
+      "ten_can_follow": 0.81
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "822321e50673"
+  },
+  "robinson-miniver-cheevy": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "drinking alcohol",
+      "regrets being born"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A sour dreamer despises modern life and longs for an age of gleaming swords, armor, and ancient legends.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.0,
+      "ten_can_follow": 0.44
+    },
+    "model": "google:gemini-helium",
+    "text": "05f1ed0905bd"
+  },
+  "robinson-richard-cory": {
+    "rating": "mature",
+    "age_from": 14,
+    "reading": "medium",
+    "scary": 0,
+    "death": "happens",
+    "content_notes": [
+      "suicide by gunshot",
+      "poverty"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Working people on the pavement watch Richard Cory pass by and envy the wealthy, gracious gentleman.",
+    "jev": {
+      "frightening": 0.53,
+      "insulting": 0.01,
+      "ten_can_follow": 0.62
+    },
+    "model": "google:gemini-helium",
+    "text": "335b6c6adee6"
+  },
+  "rossetti-a-birthday": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Comparing a glad heart to birds, orchards, and shells, a speaker calls for silk and gold to mark a love's arrival.",
+    "jev": {
+      "frightening": 0.09,
+      "insulting": 0.0,
+      "ten_can_follow": 0.7
+    },
+    "model": "google:gemini-helium",
+    "text": "ea5d3f783b11"
+  },
+  "rossetti-remember": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "themes of death and grief"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker contemplates their own mortality and asks a loved one how to remember them after they are gone.",
+    "jev": {
+      "frightening": 0.43,
+      "insulting": 0.0,
+      "ten_can_follow": 0.46
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "b9d3ef932688"
+  },
+  "rossetti-up-hill": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "subtle metaphor for death"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A traveler facing a steep climb questions a friend about the long road ahead and the coming dark.",
+    "jev": {
+      "frightening": 0.24,
+      "insulting": 0.0,
+      "ten_can_follow": 0.73
+    },
+    "model": "google:gemini-helium",
+    "text": "956e1219a884"
+  },
+  "sandburg-fog": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A short poem pictures fog slipping over a harbor and city like a quiet cat.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.0,
+      "ten_can_follow": 0.84
+    },
+    "model": "google:gemini-helium",
+    "text": "d0ad875edc56"
+  },
+  "sassoon-everyone-sang": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A whole crowd suddenly bursts into song, filling one listener with the fierce joy of freed birds.",
+    "jev": {
+      "frightening": 0.17,
+      "insulting": 0.0,
+      "ten_can_follow": 0.72
+    },
+    "model": "google:gemini-helium",
+    "text": "2ae32a60f0ea"
+  },
+  "saxe-the-blind-men-and-the-elephant": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "mentions religious disputes"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Six blind men each touch a different part of an elephant and try to figure out what the creature is like.",
+    "jev": {
+      "frightening": 0.1,
+      "insulting": 0.04,
+      "ten_can_follow": 0.83
+    },
+    "model": "google:gemini-helium",
+    "text": "1374e8dbf8e5"
+  },
+  "scott-lochinvar": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A brave knight arrives at Netherby Hall to share one final dance with his lost love on her wedding day.",
+    "jev": {
+      "frightening": 0.2,
+      "insulting": 0.01,
+      "ten_can_follow": 0.67
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "7d43b6dadd14"
+  },
+  "service-the-cremation-of-sam-mcgee": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "happens",
+    "content_notes": [
+      "cremation of a corpse",
+      "macabre humor"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "On a freezing Yukon trail, a prospector struggles to keep a dying promise to cremate his frozen partner.",
+    "jev": {
+      "frightening": 0.61,
+      "insulting": 0.04,
+      "ten_can_follow": 0.77
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "1b0cdacc08b2"
+  },
+  "shakespeare-all-the-worlds-a-stage": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "aging and mortality"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker compares life to a stage play, tracing one man through seven roles from crying infant onward.",
+    "jev": {
+      "frightening": 0.24,
+      "insulting": 0.01,
+      "ten_can_follow": 0.53
+    },
+    "model": "google:gemini-helium",
+    "text": "85db650fd093"
+  },
+  "shakespeare-full-fathom-five": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "death of a father",
+      "macabre imagery of bones and eyes"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A short, eerie song tells someone their father lies five fathoms underwater, slowly changing beneath the sea.",
+    "jev": {
+      "frightening": 0.57,
+      "insulting": 0.0,
+      "ten_can_follow": 0.7
+    },
+    "model": "google:gemini-helium",
+    "text": "908cec23b7f1"
+  },
+  "shakespeare-sonnet-116": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "hard",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker sets out to define steadfast love by pitting it against storms, lost ships, and aging.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.0,
+      "ten_can_follow": 0.43
+    },
+    "model": "google:gemini-helium",
+    "text": "fc56b2494367"
+  },
+  "shakespeare-sonnet-130": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "non-sexual mention of breasts",
+      "mildly archaic love-poem vocabulary"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker measures his mistress against standard poetic praise and finds her nothing like suns, roses, or goddesses.",
+    "jev": {
+      "frightening": 0.11,
+      "insulting": 0.05,
+      "ten_can_follow": 0.54
+    },
+    "model": "google:gemini-helium",
+    "text": "b4d0122266c4"
+  },
+  "shakespeare-sonnet-18": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A poet promises that his beloved will outlast summer and live forever through the words on the page.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.0,
+      "ten_can_follow": 0.6
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "5896633e0ea1"
+  },
+  "shelley-ozymandias": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A traveller recounts finding the shattered ruins of a proud king's statue standing alone in the desert.",
+    "jev": {
+      "frightening": 0.26,
+      "insulting": 0.01,
+      "ten_can_follow": 0.63
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "efa1c80b9de6"
+  },
+  "southey-the-battle-of-blenheim": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "easy",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "war casualties and destruction",
+      "uncovered human skull"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An old man tries to explain the glory of a famous battle after his grandchildren find a skull in the garden.",
+    "jev": {
+      "frightening": 0.47,
+      "insulting": 0.01,
+      "ten_can_follow": 0.76
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "e7423ecca125"
+  },
+  "stevenson-from-a-railway-carriage": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "The world rushes past a train window in a blur of stations, meadows, and fleeting faces.",
+    "jev": {
+      "frightening": 0.16,
+      "insulting": 0.01,
+      "ten_can_follow": 0.79
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "c1a391a81024"
+  },
+  "stevenson-my-shadow": {
+    "rating": "kids",
+    "age_from": 5,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A child observes the playful, unpredictable habits of a shadow that follows everywhere.",
+    "jev": {
+      "frightening": 0.17,
+      "insulting": 0.0,
+      "ten_can_follow": 0.85
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "bdedb54871b5"
+  },
+  "stevenson-the-land-of-counterpane": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A sick child turns the bedspread and pillows into an imaginary world of fleets, soldiers, and cities.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.0,
+      "ten_can_follow": 0.85
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "9dca515d47dd"
+  },
+  "stevenson-windy-nights": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "On dark and stormy nights, a mysterious horseman gallops endlessly back and forth along the highway.",
+    "jev": {
+      "frightening": 0.52,
+      "insulting": 0.01,
+      "ten_can_follow": 0.74
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "a114ebe62b14"
+  },
+  "tagore-gitanjali-35-where-the-mind-is-without-fear": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "In a single prayer, a speaker pictures a place of fearless minds, free knowledge, and honest words.",
+    "jev": {
+      "frightening": 0.11,
+      "insulting": 0.0,
+      "ten_can_follow": 0.64
+    },
+    "model": "google:gemini-helium",
+    "text": "c6d40a34801f"
+  },
+  "teasdale-there-will-come-soft-rains": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "mentions war",
+      "hypothetical human extinction"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Soft rains, wild plum blossoms, and singing frogs greet a quiet spring that pays no attention to human war.",
+    "jev": {
+      "frightening": 0.35,
+      "insulting": 0.0,
+      "ten_can_follow": 0.72
+    },
+    "model": "google:gemini-helium",
+    "text": "260c5e1e79c0"
+  },
+  "tennyson-crossing-the-bar": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "contemplation of death"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A voyager prepares to set sail into the dark, hoping for a calm tide and no sorrowful farewells.",
+    "jev": {
+      "frightening": 0.32,
+      "insulting": 0.0,
+      "ten_can_follow": 0.51
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "23640377267f"
+  },
+  "tennyson-the-charge-of-the-light-brigade": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 2,
+    "death": "happens",
+    "content_notes": [
+      "battlefield violence",
+      "wartime casualties"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Six hundred British cavalrymen charge headlong into heavy cannon fire following a mistaken command.",
+    "jev": {
+      "frightening": 0.49,
+      "insulting": 0.01,
+      "ten_can_follow": 0.71
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "49d3648f1632"
+  },
+  "tennyson-the-eagle": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "High above the sea, a solitary watcher grips a rocky crag and surveys the world below.",
+    "jev": {
+      "frightening": 0.22,
+      "insulting": 0.0,
+      "ten_can_follow": 0.79
+    },
+    "model": "google:gemini-helium",
+    "text": "745db87caf82"
+  },
+  "tennyson-the-kraken": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "eerie sea monster",
+      "end-of-world imagery",
+      "death of a creature"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Far below the reach of sunlight, an ancient sea monster lies in dreamless sleep, waiting out the ages in the dark.",
+    "jev": {
+      "frightening": 0.55,
+      "insulting": 0.0,
+      "ten_can_follow": 0.62
+    },
+    "model": "google:gemini-helium",
+    "text": "f008493d099c"
+  },
+  "tennyson-the-owl": {
+    "rating": "kids",
+    "age_from": 6,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A quiet white owl perches in a church belfry as morning arrives across the countryside.",
+    "jev": {
+      "frightening": 0.24,
+      "insulting": 0.0,
+      "ten_can_follow": 0.76
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "b52aed22a920"
+  },
+  "thayer-casey-at-the-bat": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [
+      "crowd yells to kill the umpire",
+      "brief mention of betting"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Down by two runs in the final inning, Mudville pins all its hopes on getting star slugger Casey up to the plate.",
+    "jev": {
+      "frightening": 0.16,
+      "insulting": 0.02,
+      "ten_can_follow": 0.76
+    },
+    "model": "google:gemini-helium",
+    "text": "dcc7283195e2"
+  },
+  "thomas-adlestrop": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "An express train makes an unexpected stop at a quiet country station on a hot afternoon in June.",
+    "jev": {
+      "frightening": 0.09,
+      "insulting": 0.0,
+      "ten_can_follow": 0.72
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "e2b3a9fe17ec"
+  },
+  "traditional-the-twa-corbies": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 1,
+    "death": "mentioned",
+    "content_notes": [
+      "Slain knight",
+      "Ravens scavenging a corpse",
+      "Mention of picking out eyes",
+      "Lady taking another mate"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A lone walker overhears two ravens talking about where to find their dinner for the day.",
+    "jev": {
+      "frightening": 0.73,
+      "insulting": 0.0,
+      "ten_can_follow": 0.65
+    },
+    "model": "google:gemini-helium",
+    "text": "d75d243f0dd2"
+  },
+  "whitman-a-noiseless-patient-spider": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A lone spider sends silk threads into empty space, reminding a quiet observer of a soul searching for a hold.",
+    "jev": {
+      "frightening": 0.22,
+      "insulting": 0.0,
+      "ten_can_follow": 0.54
+    },
+    "model": "google:gemini-helium",
+    "text": "108d471ce637"
+  },
+  "whitman-o-captain-my-captain": {
+    "rating": "family",
+    "age_from": 10,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "death of a leader",
+      "grief"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A ship returns victorious to a cheering crowd, but its captain lies dead upon the deck.",
+    "jev": {
+      "frightening": 0.44,
+      "insulting": 0.01,
+      "ten_can_follow": 0.37
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "b3faaa07d00d"
+  },
+  "whitman-when-i-heard-the-learnd-astronomer": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A listener sits through an astronomer's lecture of charts and figures to much applause, growing strangely weary.",
+    "jev": {
+      "frightening": 0.12,
+      "insulting": 0.0,
+      "ten_can_follow": 0.68
+    },
+    "model": "google:gemini-helium",
+    "text": "8807c7f1660f"
+  },
+  "wordsworth-composed-upon-westminster-bridge": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "In the clear air of dawn, a viewer pauses to take in a glittering city while it still sleeps.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.0,
+      "ten_can_follow": 0.69
+    },
+    "model": "google:gemini-helium",
+    "text": "5246818210b8"
+  },
+  "wordsworth-i-wandered-lonely-as-a-cloud": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A solitary walker comes upon an endless field of dancing daffodils beside a sparkling lake.",
+    "jev": {
+      "frightening": 0.07,
+      "insulting": 0.0,
+      "ten_can_follow": 0.78
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "758f996473ea"
+  },
+  "wordsworth-my-heart-leaps-up": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker reflects on how the simple wonder of a rainbow connects childhood to old age.",
+    "jev": {
+      "frightening": 0.19,
+      "insulting": 0.0,
+      "ten_can_follow": 0.69
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "72d0fe8710fb"
+  },
+  "yeats-an-irish-airman-foresees-his-death": {
+    "rating": "family",
+    "age_from": 12,
+    "reading": "medium",
+    "scary": 0,
+    "death": "mentioned",
+    "content_notes": [
+      "speaker expects to die in war",
+      "calls life a waste of breath"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A fighter heading into the clouds explains why he chose a war that will not help or harm his home.",
+    "jev": {
+      "frightening": 0.33,
+      "insulting": 0.0,
+      "ten_can_follow": 0.43
+    },
+    "model": "google:gemini-helium",
+    "text": "e1980b3f8309"
+  },
+  "yeats-he-wishes-for-the-cloths-of-heaven": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker with nothing rich to give offers only their fragile dreams to the person they love.",
+    "jev": {
+      "frightening": 0.14,
+      "insulting": 0.0,
+      "ten_can_follow": 0.72
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "6f0202ca4d54"
+  },
+  "yeats-the-lake-isle-of-innisfree": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A tired city dweller longs to build a small cabin on an island and live in peaceful solitude.",
+    "jev": {
+      "frightening": 0.13,
+      "insulting": 0.0,
+      "ten_can_follow": 0.76
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "07d6d7d29dc8"
+  },
+  "yeats-the-song-of-wandering-aengus": {
+    "rating": "kids",
+    "age_from": 8,
+    "reading": "easy",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A fisherman catches a silver trout that suddenly transforms into a girl and vanishes into the morning air.",
+    "jev": {
+      "frightening": 0.29,
+      "insulting": 0.0,
+      "ten_can_follow": 0.71
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "7ad81df37bf9"
+  },
+  "yeats-the-stolen-child": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 1,
+    "death": "none",
+    "content_notes": [
+      "child led away by fairies"
+    ],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "Faeries lure a human child away from the sorrows of the mortal world and into the wild.",
+    "jev": {
+      "frightening": 0.5,
+      "insulting": 0.0,
+      "ten_can_follow": 0.69
+    },
+    "model": "google:gemini-3.8-flash",
+    "text": "1eb8a7db1fb3"
+  },
+  "yeats-when-you-are-old": {
+    "rating": "kids",
+    "age_from": 9,
+    "reading": "medium",
+    "scary": 0,
+    "death": "none",
+    "content_notes": [],
+    "slurs": [],
+    "stereotypes": [],
+    "hook": "A speaker imagines a loved one nodding by the fire in old age, opening this book to remember past days.",
+    "jev": {
+      "frightening": 0.14,
+      "insulting": 0.0,
+      "ten_can_follow": 0.46
+    },
+    "model": "google:gemini-helium",
+    "text": "46c912ebd127"
+  }
+}
