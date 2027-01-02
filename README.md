@@ -1,6 +1,6 @@
 # curios
 
-A curated library of content datasets for dashboards, kiosks, and daily briefs. Quote datasets (literary clock, books, TV, comics), an on-this-day calendar, a puzzle + Fermi pool with Socratic hints, short verified facts, polymath idea cards, and full short stories, poems and old picture puzzles — plain JSON files, no accounts, no API. Grab a file from [`dist/`](dist/) and wire it in, or browse everything in the static viewer (`web/index.html`, published via GitHub Pages).
+A curated library of content datasets for dashboards, kiosks, and daily briefs. Quote datasets (literary clock, books, TV, comics), an on-this-day calendar, a puzzle + Fermi pool with Socratic hints, short verified facts, polymath idea cards, and full short stories, poems, old picture puzzles and old survival skills — plain JSON files, no accounts, no API. Grab a file from [`dist/`](dist/) and wire it in, or browse everything in the static viewer (`web/index.html`, published via GitHub Pages).
 
 Fetch a dataset directly without cloning:
 
@@ -26,6 +26,7 @@ Swap the filename for any built file in the table below.
 | story | [`dist/stories.json`](dist/stories.json) | `[entry, ...]` | 169 short stories in full, each with a blurb, an age, content notes and tags. The text is in `dist/story/<slug>.xhtml`, ready to drop into an EPUB. Five are in our own translation from Urdu and Japanese. |
 | poem | [`dist/poems.json`](dist/poems.json) | `[entry, ...]` | 139 poems in full, each with a short note to read after it. |
 | classic-puzzle | [`dist/classic-puzzles.json`](dist/classic-puzzles.json) | `[entry, ...]` | 30 puzzles from Henry Dudeney's books with their original pictures, a hint and the answer. Question and answer are in `dist/classic-puzzle/`, ready to drop into an EPUB. |
+| survival | [`dist/survival.json`](dist/survival.json) | `[entry, ...]` | 10 old survival skills, such as the bowline and what to do if you're lost: the old book's page beside what we'd do now. Cards are in `dist/survival/`, ready to drop into an EPUB. |
 
 Discover everything programmatically from [`dist/index.json`](dist/index.json) — a machine-readable catalog of the built datasets (filename, fetch URL, shape, fields, counts, `schema_version`). Per-dataset build metrics (coverage, per-source breakdowns) live in [`dist/stats.json`](dist/stats.json); the full per-file schema with examples is in [`dist/README.md`](dist/README.md).
 
@@ -273,7 +274,7 @@ Each dataset is built from snapshots committed under [`sources/`](sources/), so 
 
 ## static preview (github pages)
 
-[`web/index.html`](web/index.html) is a zero-build static browser for every dataset in `dist/` (live literary clock with book/author popovers, On This Day, Puzzles with progressive hints, Ideas, Guess the Book, stories and poems to read, Facts, and Catalog). Preview locally with `uv run python -m http.server` and open `http://localhost:8000/web/`. `.github/workflows/pages.yml` deploys `web/` + `dist/` automatically to GitHub Pages on push to `main`.
+[`web/index.html`](web/index.html) is a zero-build static browser for every dataset in `dist/` (live literary clock with book/author popovers, On This Day, Puzzles with progressive hints, Ideas, Guess the Book, stories, poems and survival cards to read, Facts, and Catalog). Preview locally with `uv run python -m http.server` and open `http://localhost:8000/web/`. `.github/workflows/pages.yml` deploys `web/` + `dist/` automatically to GitHub Pages on push to `main`.
 
 Full provenance and how to add a source: [`sources/README.md`](sources/README.md), [`docs/sources.md`](docs/sources.md), [`docs/build-notes.md`](docs/build-notes.md).
 

@@ -4,7 +4,7 @@
 
 A curated library of content datasets for dashboards, kiosks, and daily briefs. Each dataset is a plain JSON file in `dist/` — anyone can grab one and wire it in. No accounts, no API.
 
-Eleven datasets are built today: `clock`, `on-this-day`, `tv`, `book`, `comic`, `puzzle`, `fact`, `idea`, `story`, `poem`, and `classic-puzzle`. Only `movie` is still unsourced. The clock dataset is the original and most mature.
+Twelve datasets are built today: `clock`, `on-this-day`, `tv`, `book`, `comic`, `puzzle`, `fact`, `idea`, `story`, `poem`, `classic-puzzle`, and `survival`. Only `movie` is still unsourced. The clock dataset is the original and most mature.
 
 ## the datasets
 
@@ -22,6 +22,7 @@ Eleven datasets are built today: `clock`, `on-this-day`, `tv`, `book`, `comic`, 
 | story | `dist/stories.json` + `dist/story/*.xhtml` | `[entry]` index, one XHTML file per story | 169 short stories with full text, a blurb, age and content notes; 5 in our own translation |
 | poem | `dist/poems.json` + `dist/poem/*.xhtml` | `[entry]` index, one XHTML file per poem | 139 poems with full text, each with a short note to print after it |
 | classic-puzzle | `dist/classic-puzzles.json` + `dist/classic-puzzle/` | `[entry]` index, question and answer XHTML, pictures | 30 Dudeney puzzles with their pictures, a hint and the answer |
+| survival | `dist/survival.json` + `dist/survival/` | `[entry]` index, one XHTML card per skill, pictures | 10 old survival skills beside what we'd do now |
 
 `book` is general, non-time-keyed book quotes — distinct from `clock`, which is literary quotes that happen to mention a time. `dist/books.json` is separate again: Open Library *metadata* enriching the clock dataset, not a quote set.
 
@@ -38,6 +39,7 @@ src/
   flat.py         the flat-array pipeline (tv, comic, movie, book, puzzle, fact, idea)
   reading.py      the stories and poems pipeline (index + one XHTML file per piece)
   classic_puzzles.py the classic-puzzle pipeline (index + question, answer and pictures)
+  survival.py     the survival pipeline (index + one card per skill, and pictures)
   common.py       shared helpers — clean_text, ratings, write_json, paths
   enrich_books.py Open Library + Wikipedia enrichment for the clock dataset (`dist/books.json`)
   enrich_authors.py Open Library + Wikipedia enrichment for clock authors (`dist/authors.json`)
@@ -52,6 +54,7 @@ src/
   translations.py lists our own translations and flags stale ones
   fetch_classic_puzzles.py cuts old puzzle books' words from Gutenberg and pictures from page scans (out of band)
   check_classic_puzzles.py solves them again, to check the book's answers (out of band)
+  fetch_survival.py cuts old survival advice from Gutenberg and renders our drawings (out of band)
   reading.css     styles for the fragments, for whoever builds the book
   wayback.py      scraper helper — fetch a page via the Wayback Machine
   fetch_*.py      one-off scrapers (fetch_bluey, fetch_calvin_hobbes, fetch_on_this_day, fetch_gutenberg, ...) —
@@ -70,6 +73,7 @@ sources/
   story/, poem/   picks.json (by hand), text/*.xhtml + texts.json, ratings.json, tags.json, blurbs.json / notes.json (docs/reading.md)
                   story/<author>/ holds the originals beside our translations
   classic-puzzle/ picks.json (by hand), texts.json, text/ (docs/classic-puzzles.md)
+  survival/       picks.json, cards/ and drawings/ (by hand), texts.json, old/, images/ (docs/survival.md)
   idea/           one file per domain (math, physics, computing, systems, biology, economics)
                   (movie/ gets created when first sourced)
 decisions/        Jev question configs (`<type>.json`) and stored probability logs (`<type>-judgments.jsonl`)
@@ -123,6 +127,8 @@ Every entry, every dataset, carries `rating`, `lang`, `source`. Quote datasets (
 
 **classic-puzzle** — a flat index, with the question at `path`, the answer at `answer_path` and the pictures in `images`. Fields are `FIELDS` in `classic_puzzles.py`. See [`docs/classic-puzzles.md`](docs/classic-puzzles.md).
 
+**survival** — a flat index, with a finished card at `path`: our words and the old page, already in a safe order. Never split a card up. Fields are `FIELDS` in `survival.py`. See [`docs/survival.md`](docs/survival.md).
+
 Entries are flat — no `{meta, payload}` envelope. The shared fields and type-specific fields sit at the same level, which keeps parsing trivial on constrained consumers (Pi Pico etc.); the envelope's only real win — a uniform `type` discriminator — is moot when each `dist/` file is type-homogeneous. Per-type config (required fields, primary text field, output filename, sort key) is the `TYPES` dict in `flat.py`. The full per-file schema with examples is [`dist/README.md`](dist/README.md) — keep that in sync when a schema changes.
 
 ## build commands
@@ -161,7 +167,7 @@ Scrapers may use dependencies the build can't — they live in the `scrape` depe
 
 ## conventions
 
-- The build core (`build.py`, `clock.py`, `on_this_day.py`, `flat.py`, `reading.py`, `classic_puzzles.py`, `common.py`) is stdlib-only — it reads committed snapshots, never the network for flat or calendar datasets. The clock fetch uses `urllib`. Scrapers and `enrich_books.py` may take deps; add via `uv add` (`--group scrape` for scrapers).
+- The build core (`build.py`, `clock.py`, `on_this_day.py`, `flat.py`, `reading.py`, `classic_puzzles.py`, `survival.py`, `common.py`) is stdlib-only — it reads committed snapshots, never the network for flat or calendar datasets. The clock fetch uses `urllib`. Scrapers and `enrich_books.py` may take deps; add via `uv add` (`--group scrape` for scrapers).
 - Out-of-band curation and judging can use the local `ko` CLI (`ko fetch`, `ko llm`, `ko decide`). Keep `ko` calls out of the build core.
 - Snapshots in `sources/` are committed so the build reproduces offline.
 - Outputs stay deterministic and sorted.
@@ -191,4 +197,5 @@ Don't bake selection (by-minute / by-day) into any dataset — that's a consumer
 - [`docs/curating.md`](docs/curating.md) — how we choose: ten old sources, pick one, add a blurb or a modern version. Read it before sourcing anything new.
 - [`docs/reading.md`](docs/reading.md) — short stories and poems for the Kindle: sources, copyright, ratings, blurbs, notes, our translations.
 - [`docs/classic-puzzles.md`](docs/classic-puzzles.md) — old puzzle books with pictures: page scans, choosing, checking answers.
+- [`docs/survival.md`](docs/survival.md) — old survival advice beside ours: order, official sources, drawings.
 - [`sources/README.md`](sources/README.md) — what's in `sources/` and where each snapshot comes from.

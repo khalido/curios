@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" font-family="Helvetica,Arial,sans-serif" font-size="27" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1000" height="430" fill="#fff" stroke="none"/>
+<path d="M300 350h420v-34h-420z"/>
+<path d="M484 316l10 24h12l10 -24" fill="#fff"/>
+<path d="M440 358h120" stroke-width="8"/>
+<path d="M491 306v-196l9 -16l9 16v196l-9 14z" fill="#fff"/>
+<path d="M440 88q0 -34 60 -34t60 34z" fill="#fff"/>
+<path d="M180 214Q500 124 830 214" stroke-width="9"/>
+<path d="M190 216L489 204M511 222L820 216"/>
+<path d="M489 204L511 212M489 214L511 222"/>
+<path d="M491 306v-70M509 306v-70"/>
+<path d="M489 204L511 212M489 214L511 222" stroke-width="5"/>
+<line x1="500.0" y1="8.0" x2="500.0" y2="46.0" />
+<path d="M493.0 31.6L500.0 46.0L507.0 31.6"/>
+<text x="522" y="34" text-anchor="start" font-size="27" font-weight="normal" fill="#111" stroke="none">press down</text>
+<text x="578" y="80" text-anchor="start" font-size="27" font-weight="normal" fill="#111" stroke="none">socket for your hand</text>
+<line x1="200.0" y1="258.0" x2="400.0" y2="258.0" />
+<path d="M385.6 265.0L400.0 258.0L385.6 251.0"/>
+<path d="M214.4 251.0L200.0 258.0L214.4 265.0"/>
+<text x="300" y="294" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">saw to and fro</text>
+<text x="852" y="208" text-anchor="start" font-size="27" font-weight="normal" fill="#111" stroke="none">bow</text>
+<text x="590" y="288" text-anchor="start" font-size="27" font-weight="normal" fill="#111" stroke="none">drill</text>
+<line x1="584.0" y1="280.0" x2="516.0" y2="272.0" stroke-width="2"/>
+<text x="734" y="342" text-anchor="start" font-size="27" font-weight="normal" fill="#111" stroke="none">board</text>
+<text x="500" y="402" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">hot dust drops through the notch on to a chip</text>
+</svg>

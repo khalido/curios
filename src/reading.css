@@ -1,4 +1,4 @@
-/* Styles for the story, poem and classic-puzzle fragments, for whoever builds the book or page.
+/* Styles for the story, poem, classic-puzzle and survival fragments, for whoever builds the book or page.
    Goes to dist/ with them. Class names come from Standard Ebooks' markup. */
 body { margin: 0 5%; line-height: 1.4; }
 p { margin: 0; text-indent: 1.2em; }
@@ -52,6 +52,16 @@ li { margin: 0.3em 0; }
 figure { margin: 1em 0; text-align: center; break-inside: avoid; page-break-inside: avoid; }
 figure img { max-width: 100%; }
 figure + p { text-indent: 0; }
+
+/* survival cards: the old page in a box, our words outside it */
+.survival p, .survival table { text-indent: 0; margin: 0.6em 0; }
+.survival h3 { text-align: left; font-variant: normal; font-weight: bold; margin: 1.3em 0 0.3em; }
+.survival b { font-variant: normal; font-weight: bold; }
+.survival table { border-collapse: collapse; }
+.survival th, .survival td { text-align: left; padding: 0.3em 1em 0.3em 0; border-bottom: 1px solid; }
+.survival figcaption, .survival .by { font-size: 0.85em; }
+.old { margin: 1.3em 0; padding: 0.3em 1em; border: 1px solid; }
+.old.history { border: 4px double; }
 
 /* notes on our own translations, and fractions */
 sup, sub { font-size: 0.7em; line-height: 0; }

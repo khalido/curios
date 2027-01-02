@@ -71,6 +71,15 @@ Design and copyright notes: [`docs/reading.md`](../docs/reading.md).
 | [`classic-puzzle/picks.json`](classic-puzzle/picks.json) | 30 | ✅ | Puzzles from Dudeney's *Amusements in Mathematics* (1917) and *The Canterbury Puzzles* (1919): hint, picture positions, how the answer was checked. Kept by hand. |
 | `classic-puzzle/texts.json`, `text/` | 30 | ✅ | Words from Project Gutenberg and pictures from Internet Archive scans, by `src/fetch_classic_puzzles.py`. |
 
+## survival/
+
+Old survival advice beside ours. Design: [`docs/survival.md`](../docs/survival.md).
+
+| File | Entries | Status | Notes |
+| --- | --- | --- | --- |
+| [`survival/picks.json`](survival/picks.json), `cards/`, `drawings/` | 10 | ✅ | Which passage, our words round it, our drawings, and the official pages behind them. Kept by hand. |
+| `survival/texts.json`, `old/`, `images/` | 10 | ✅ | The old words and pictures, from five Project Gutenberg books, by `src/fetch_survival.py`. |
+
 ## puzzle/
 
 One file per canonical `category`. The build globs every `*.jsonl` here regardless of filename, validates `category` against `PUZZLE_CATEGORIES`, enforces `source_url` and `max_length: 600`, and records receipt-fit counts (≤320 chars) in `dist/stats.json`.

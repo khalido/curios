@@ -339,5 +339,19 @@
       "hard": 6,
       "easy": 6
     }
+  },
+  "survival": {
+    "total_entries": 10,
+    "rating_breakdown": {
+      "kids": 7,
+      "family": 3
+    },
+    "category_breakdown": {
+      "safety": 3,
+      "knots": 2,
+      "camp": 2,
+      "finding-your-way": 2,
+      "tracks": 1
+    }
   }
 }

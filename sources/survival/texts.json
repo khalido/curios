@@ -1,0 +1,157 @@
+{
+  "bowline": {
+    "pick": "01164b1785ed",
+    "images": [
+      {
+        "file": "bowline-1.png",
+        "width": 530,
+        "height": 300,
+        "alt": "A finished bowline: a big loop with a small knot at its neck.",
+        "by": "book"
+      },
+      {
+        "file": "bowline-2.png",
+        "width": 550,
+        "height": 423,
+        "alt": "Four drawings, A to D, of the bowline being tied.",
+        "by": "book"
+      }
+    ]
+  },
+  "reef-knot": {
+    "pick": "4a327fd89037",
+    "images": [
+      {
+        "file": "reef-knot-1.png",
+        "width": 554,
+        "height": 268,
+        "alt": "A square knot, loose and pulled tight, and a reef knot with one end doubled back.",
+        "by": "book"
+      },
+      {
+        "file": "reef-knot-2.png",
+        "width": 501,
+        "height": 229,
+        "alt": "A granny knot, loose and pulled tight. The ends stick out sideways.",
+        "by": "book"
+      }
+    ]
+  },
+  "river-and-tree": {
+    "pick": "3706c55c4858",
+    "images": [
+      {
+        "file": "river-and-tree-1.png",
+        "width": 864,
+        "height": 648,
+        "alt": "A plan of a river. A faces the tree X across the water. B and C are further along the bank, and D is inland from C, in line with B and X.",
+        "by": "book"
+      },
+      {
+        "file": "river-and-tree-2.png",
+        "width": 1056,
+        "height": 740,
+        "alt": "A tree 24 feet from a 6-foot stick. A line from the ground, 9 feet behind the stick, passes its top and reaches the top of the tree.",
+        "by": "book"
+      }
+    ]
+  },
+  "snow-mystery": {
+    "pick": "e1db15d96744",
+    "images": [
+      {
+        "file": "snow-mystery-1.png",
+        "width": 465,
+        "height": 715,
+        "alt": "Seton’s drawing of animal tracks. On the right, a rabbit’s trail through the snow is lettered from A to J.",
+        "by": "book"
+      }
+    ]
+  },
+  "watch-compass": {
+    "pick": "1cc4c7bb8538",
+    "images": [
+      {
+        "file": "watch-compass-drawing.png",
+        "width": 1264,
+        "height": 708,
+        "alt": "Two watches at 8 in the morning. North of the equator the hour hand points at the sun and 10 points south. South of the equator the 12 points at the sun and 10 points north.",
+        "by": "curios"
+      }
+    ]
+  },
+  "if-you-are-lost": {
+    "pick": "617766fb686f",
+    "images": [
+      {
+        "file": "if-you-are-lost-drawing.png",
+        "width": 1264,
+        "height": 506,
+        "alt": "Somebody sitting against a tree, shouting I’m here, with a bright bag out in the open.",
+        "by": "curios"
+      }
+    ]
+  },
+  "night-in-the-woods": {
+    "pick": "63d87843ab61",
+    "images": [
+      {
+        "file": "night-in-the-woods-1.png",
+        "width": 500,
+        "height": 359,
+        "alt": "A lean-to thickly covered with evergreen branches, its ridge pole propped against a tree.",
+        "by": "book"
+      },
+      {
+        "file": "night-in-the-woods-drawing.png",
+        "width": 1264,
+        "height": 544,
+        "alt": "A pole leaning on a tree, covered in rows of branches, with its back to the wind. A small fire at least 15 feet away, with water beside it.",
+        "by": "curios"
+      }
+    ]
+  },
+  "fire-without-matches": {
+    "pick": "372aac8499ef",
+    "images": [
+      {
+        "file": "fire-without-matches-1.png",
+        "width": 575,
+        "height": 353,
+        "alt": "The parts of a fire-making kit: two bows, hand sockets, a drill, a notched fire-board, and all of it put together.",
+        "by": "book"
+      },
+      {
+        "file": "fire-without-matches-drawing.png",
+        "width": 1264,
+        "height": 544,
+        "alt": "A bow saws an upright drill to and fro. A hand socket presses it down into a notched board.",
+        "by": "curios"
+      }
+    ]
+  },
+  "safe-water": {
+    "pick": "52af9e2b4908",
+    "images": [
+      {
+        "file": "safe-water-drawing.png",
+        "width": 1264,
+        "height": 500,
+        "alt": "Clear it, boil it for 1 minute or 3 high in the mountains, then cool it with the lid on.",
+        "by": "curios"
+      }
+    ]
+  },
+  "snake-bite": {
+    "pick": "fcfea6478295",
+    "images": [
+      {
+        "file": "snake-bite-drawing.png",
+        "width": 1264,
+        "height": 402,
+        "alt": "Get away, call an ambulance, keep still.",
+        "by": "curios"
+      }
+    ]
+  }
+}

@@ -322,7 +322,7 @@ const state = {
   bookRevealed: false,
   factCat: 'all',
   factIdx: 0,
-  readKind: 'story', // story | poem | classic-puzzle
+  readKind: 'story', // a key of READ
   readCat: 'all',
   readFind: '',
   readSlug: null,
@@ -585,6 +585,7 @@ const READ = {
   'story': { file: 'stories.json', label: 'Stories', all: 'All stories' },
   'poem': { file: 'poems.json', label: 'Poems', all: 'All poems' },
   'classic-puzzle': { file: 'classic-puzzles.json', label: 'Old puzzles', all: 'All old puzzles' },
+  'survival': { file: 'survival.json', label: 'Survival', all: 'All survival cards' },
 };
 
 const fragments = {};
@@ -616,7 +617,7 @@ function showFragment(host, path, xhtml) {
 }
 
 function readLength(kind, r) {
-  const size = kind === 'poem' ? `${r.lines} lines` : kind === 'story' ? `${Math.max(1, Math.round(r.words / 230))} min` : r.difficulty;
+  const size = r.lines ? `${r.lines} lines` : r.difficulty || `${Math.max(1, Math.round(r.words / 230))} min`;
   return `${size} · ${r.age_from}+`;
 }
 
@@ -672,7 +673,7 @@ async function renderPiece(app, seq, kind, r) {
   }
   const [text, answer] = await Promise.all([loadFragment(r.path), r.answer_path ? loadFragment(r.answer_path) : null]);
   if (seq !== renderSeq) return;
-  const about = [r.translator ? `translated by ${r.translator}` : '', r.excerpt_of ? `from ${r.excerpt_of}` : '', r.book ? `${r.book}, no. ${r.number}` : '', r.published, readLength(kind, r), r.needs?.length ? `needs ${r.needs.join(' and ')}` : ''].filter(Boolean);
+  const about = [r.translator ? `translated by ${r.translator}` : '', r.excerpt_of ? `from ${r.excerpt_of}` : '', r.book ? (r.quoted ? 'quoted in ' : '') + r.book + (r.number ? `, no. ${r.number}` : '') : '', r.published, readLength(kind, r), r.needs?.length ? `you need: ${r.needs.join(', ')}` : ''].filter(Boolean);
   app.innerHTML = `<article class="reader">
     ${back}
     <h2>${esc(r.title)}</h2>
@@ -684,7 +685,8 @@ async function renderPiece(app, seq, kind, r) {
     ${r.hint ? `<div class="btn-row" style="margin-top:20px"><button class="btn" id="r-hint">Hint</button><button class="btn primary" id="r-ans">Answer</button></div>
       <div class="reveal-box hint" id="r-hint-box" hidden>${esc(r.hint)}</div>
       <div id="r-ans-box" hidden><div class="text reveal-box" id="r-answer" style="font-size:18px"></div>${r.answer_note ? `<p class="meta-line">${esc(r.answer_note)}</p>` : ''}</div>` : ''}
-    <p class="meta-line" style="margin-top:28px"><a href="${esc(safeUrl(r.source_url))}" target="_blank" rel="noopener">Source ↗</a></p>
+    ${r.sources ? `<p class="meta-line" style="display:block; margin-top:28px">${r.sources.length ? `Our advice is from ${r.sources.map(s => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a> (read ${esc(s.read)})`).join('; ')}. ` : ''}${esc(r.checked)}</p>` : ''}
+    <p class="meta-line" style="margin-top:28px"><a href="${esc(safeUrl(r.source_url))}" target="_blank" rel="noopener">${r.sources ? 'The old book' : 'Source'} ↗</a></p>
   </article>`;
   showFragment(document.getElementById('r-text'), r.path, text);
   if (r.hint) {

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="Helvetica,Arial,sans-serif" font-size="27" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1000" height="560" fill="#fff" stroke="none"/>
+<text x="500" y="40" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">8 in the morning</text>
+<circle cx="275" cy="300" r="150"/>
+<text x="399.0" y="309.0" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">1</text>
+<text x="382.4" y="371.0" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">2</text>
+<text x="337.0" y="416.4" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">3</text>
+<text x="275.0" y="433.0" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">4</text>
+<text x="213.0" y="416.4" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">5</text>
+<text x="167.6" y="371.0" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">6</text>
+<text x="151.0" y="309.0" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">7</text>
+<text x="167.6" y="247.0" text-anchor="middle" font-size="27" font-weight="bold" fill="#111" stroke="none">8</text>
+<text x="213.0" y="201.6" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">9</text>
+<text x="275.0" y="185.0" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">10</text>
+<text x="337.0" y="201.6" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">11</text>
+<text x="382.4" y="247.0" text-anchor="middle" font-size="27" font-weight="bold" fill="#111" stroke="none">12</text>
+<line x1="275.0" y1="300.0" x2="198.8" y2="256.0" stroke-width="11"/>
+<line x1="275.0" y1="300.0" x2="363.3" y2="249.0" stroke-width="5"/>
+<circle cx="275" cy="300" r="8" fill="#111"/>
+<line x1="275.0" y1="140.0" x2="275.0" y2="88.0" />
+<path d="M282.0 102.4L275.0 88.0L268.0 102.4"/>
+<text x="275" y="72" text-anchor="middle" font-size="34" font-weight="bold" fill="#111" stroke="none">SOUTH</text>
+<line x1="138.2" y1="221.0" x2="101.8" y2="200.0" stroke-dasharray="3 11"/>
+<circle cx="60.2" cy="176.0" r="26" fill="#fff"/>
+<line x1="95.2" y1="176.0" x2="108.2" y2="176.0" />
+<line x1="85.0" y1="200.7" x2="94.2" y2="209.9" />
+<line x1="60.2" y1="211.0" x2="60.2" y2="224.0" />
+<line x1="35.5" y1="200.7" x2="26.3" y2="209.9" />
+<line x1="25.2" y1="176.0" x2="12.2" y2="176.0" />
+<line x1="35.5" y1="151.3" x2="26.3" y2="142.1" />
+<line x1="60.2" y1="141.0" x2="60.2" y2="128.0" />
+<line x1="85.0" y1="151.3" x2="94.2" y2="142.1" />
+<text x="275" y="500" text-anchor="middle" font-size="27" font-weight="bold" fill="#111" stroke="none">North of the equator</text>
+<text x="275" y="535" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">Hour hand at the sun</text>
+<circle cx="725" cy="300" r="150"/>
+<text x="849.0" y="309.0" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">1</text>
+<text x="832.4" y="371.0" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">2</text>
+<text x="787.0" y="416.4" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">3</text>
+<text x="725.0" y="433.0" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">4</text>
+<text x="663.0" y="416.4" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">5</text>
+<text x="617.6" y="371.0" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">6</text>
+<text x="601.0" y="309.0" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">7</text>
+<text x="617.6" y="247.0" text-anchor="middle" font-size="27" font-weight="bold" fill="#111" stroke="none">8</text>
+<text x="663.0" y="201.6" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">9</text>
+<text x="725.0" y="185.0" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">10</text>
+<text x="787.0" y="201.6" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">11</text>
+<text x="832.4" y="247.0" text-anchor="middle" font-size="27" font-weight="bold" fill="#111" stroke="none">12</text>
+<line x1="725.0" y1="300.0" x2="648.8" y2="256.0" stroke-width="11"/>
+<line x1="725.0" y1="300.0" x2="813.3" y2="249.0" stroke-width="5"/>
+<circle cx="725" cy="300" r="8" fill="#111"/>
+<line x1="725.0" y1="140.0" x2="725.0" y2="88.0" />
+<path d="M732.0 102.4L725.0 88.0L718.0 102.4"/>
+<text x="725" y="72" text-anchor="middle" font-size="34" font-weight="bold" fill="#111" stroke="none">NORTH</text>
+<line x1="861.8" y1="221.0" x2="898.2" y2="200.0" stroke-dasharray="3 11"/>
+<circle cx="939.8" cy="176.0" r="26" fill="#fff"/>
+<line x1="974.8" y1="176.0" x2="987.8" y2="176.0" />
+<line x1="964.5" y1="200.7" x2="973.7" y2="209.9" />
+<line x1="939.8" y1="211.0" x2="939.8" y2="224.0" />
+<line x1="915.0" y1="200.7" x2="905.8" y2="209.9" />
+<line x1="904.8" y1="176.0" x2="891.8" y2="176.0" />
+<line x1="915.0" y1="151.3" x2="905.8" y2="142.1" />
+<line x1="939.8" y1="141.0" x2="939.8" y2="128.0" />
+<line x1="964.5" y1="151.3" x2="973.7" y2="142.1" />
+<text x="725" y="500" text-anchor="middle" font-size="27" font-weight="bold" fill="#111" stroke="none">South of the equator</text>
+<text x="725" y="535" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">12 at the sun</text>
+</svg>

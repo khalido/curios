@@ -1,0 +1,473 @@
+{
+  "books": {
+    "knots-splices": {
+      "title": "Knots, Splices and Rope Work",
+      "author": "A. Hyatt Verrill",
+      "died": 1954,
+      "published": 1917,
+      "gutenberg_id": 13510
+    },
+    "woodcraft": {
+      "title": "Woodcraft",
+      "author": "Nessmuk (George W. Sears)",
+      "died": 1890,
+      "published": 1884,
+      "gutenberg_id": 34607
+    },
+    "scouting-for-boys": {
+      "title": "Scouting for Boys",
+      "author": "Robert Baden-Powell",
+      "died": 1941,
+      "published": 1908,
+      "gutenberg_id": 65993
+    },
+    "scouts-handbook": {
+      "title": "Boy Scouts Handbook",
+      "author": "Ernest Thompson Seton",
+      "died": 1946,
+      "published": 1911,
+      "gutenberg_id": 29558
+    },
+    "scouting-for-girls": {
+      "title": "Scouting for Girls",
+      "author": "Horace Kephart",
+      "quoted": true,
+      "died": 1931,
+      "published": 1920,
+      "gutenberg_id": 28490
+    }
+  },
+  "cards": [
+    {
+      "slug": "bowline",
+      "title": "The bowline",
+      "hook": "One loop, one rabbit, and the knot every sailor knows.",
+      "book": "knots-splices",
+      "start": "The sailor's knot par excellence",
+      "end": "draw taut, as in E.",
+      "images": [
+        {
+          "gutenberg": "fig58.gif",
+          "alt": "A finished bowline: a big loop with a small knot at its neck."
+        },
+        {
+          "gutenberg": "fig59.gif",
+          "alt": "Four drawings, A to D, of the bowline being tied."
+        }
+      ],
+      "category": "knots",
+      "tags": [
+        "sailors"
+      ],
+      "needs": [
+        "rope"
+      ],
+      "rating": "kids",
+      "age_from": 7,
+      "content_notes": [],
+      "old_advice": "holds",
+      "sources": [
+        {
+          "name": "Animated Knots: bowline",
+          "url": "https://www.animatedknots.com/bowline-knot",
+          "read": "2027-01-02"
+        }
+      ],
+      "checked": "Followed the rabbit through drawings A to D.",
+      "turned_down": {
+        "from": [
+          "Scouting for Girls"
+        ],
+        "why": "refers back to another story, and its example is about deaths at Niagara"
+      }
+    },
+    {
+      "slug": "reef-knot",
+      "title": "The reef knot, and the despised granny",
+      "hook": "How to tie up a parcel, and how to annoy Mr Verrill.",
+      "book": "knots-splices",
+      "start": "Only a step beyond the figure-eight",
+      "end": "for any purpose (Fig. 13).",
+      "images": [
+        {
+          "gutenberg": "fig11-12.gif",
+          "alt": "A square knot, loose and pulled tight, and a reef knot with one end doubled back."
+        },
+        {
+          "gutenberg": "fig13.gif",
+          "alt": "A granny knot, loose and pulled tight. The ends stick out sideways."
+        }
+      ],
+      "category": "knots",
+      "tags": [
+        "funny"
+      ],
+      "needs": [
+        "rope"
+      ],
+      "rating": "kids",
+      "age_from": 7,
+      "content_notes": [],
+      "old_advice": "dated",
+      "sources": [
+        {
+          "name": "Animated Knots: square knot, which quotes Ashley",
+          "url": "https://www.animatedknots.com/reef-knot",
+          "read": "2027-01-02"
+        }
+      ],
+      "checked": "Followed “left over, right over” in Figs. 11 and 13.",
+      "turned_down": {
+        "from": [
+          "On the Trail"
+        ],
+        "why": "clear, but twice as long and not funny"
+      }
+    },
+    {
+      "slug": "river-and-tree",
+      "title": "Measure a river without getting wet",
+      "hook": "Measure a river from one bank, and a tree from the ground.",
+      "book": "scouting-for-boys",
+      "start": "The way to estimate the distance across a river",
+      "end": "tree is twenty-two feet high.",
+      "images": [
+        {
+          "gutenberg": "fig097.jpg",
+          "alt": "A plan of a river. A faces the tree X across the water. B and C are further along the bank, and D is inland from C, in line with B and X.",
+          "caption": "The river",
+          "paper": 165
+        },
+        {
+          "gutenberg": "fig098.jpg",
+          "alt": "A tree 24 feet from a 6-foot stick. A line from the ground, 9 feet behind the stick, passes its top and reaches the top of the tree.",
+          "caption": "The tree",
+          "paper": 165
+        }
+      ],
+      "category": "finding-your-way",
+      "tags": [
+        "maths"
+      ],
+      "needs": [
+        "stick"
+      ],
+      "rating": "kids",
+      "age_from": 10,
+      "content_notes": [],
+      "old_advice": "holds",
+      "sources": [],
+      "checked": "Worked both sums. They’re right.",
+      "turned_down": {
+        "from": [
+          "Scouting for Girls"
+        ],
+        "why": "the mirror trick is fun, but the book is fussy"
+      },
+      "captions": [
+        "Distance.",
+        "Height."
+      ]
+    },
+    {
+      "slug": "snow-mystery",
+      "title": "What happened to the rabbit?",
+      "hook": "Footprints, a few spots of blood, and no sign of the killer.",
+      "book": "scouts-handbook",
+      "start": "At A, I found a round place about",
+      "end": "slayer of the cottontail.",
+      "fixes": [
+        [
+          "gave no due to its source",
+          "gave no clue to its source"
+        ]
+      ],
+      "images": [
+        {
+          "gutenberg": "p0189pic1.jpg",
+          "alt": "Seton’s drawing of animal tracks. On the right, a rabbit’s trail through the snow is lettered from A to J.",
+          "caption": "Follow No. 2, on the right. The C looks like a G"
+        }
+      ],
+      "category": "tracks",
+      "tags": [
+        "animals",
+        "mystery"
+      ],
+      "needs": [],
+      "rating": "kids",
+      "age_from": 8,
+      "content_notes": [
+        "a rabbit is killed by another animal",
+        "spots of blood"
+      ],
+      "old_advice": "holds",
+      "sources": [],
+      "checked": "Followed the story, letter by letter, through the drawing. Gutenberg’s copy says the blood gave “no due”; we’ve printed “no clue”.",
+      "turned_down": {
+        "from": [
+          "On the Trail"
+        ],
+        "why": "good drawings, no mystery"
+      }
+    },
+    {
+      "slug": "watch-compass",
+      "title": "Your watch is a compass, sort of",
+      "hook": "Find south with a watch. Then find out how wrong it is.",
+      "book": "scouts-handbook",
+      "start": "The watch is often used to give",
+      "end": "clouds are very heavy.",
+      "images": [],
+      "category": "finding-your-way",
+      "tags": [
+        "stars-and-sun",
+        "maths"
+      ],
+      "needs": [
+        "watch",
+        "matchstick"
+      ],
+      "rating": "kids",
+      "age_from": 9,
+      "content_notes": [],
+      "old_advice": "dated",
+      "sources": [],
+      "checked": "Calculated where the sun is for each city and month, and compared it with the watch.",
+      "turned_down": {
+        "from": [
+          "On the Trail",
+          "Scouting for Boys"
+        ],
+        "why": "charming, but doesn’t say why it works"
+      }
+    },
+    {
+      "slug": "if-you-are-lost",
+      "title": "If you’re lost",
+      "hook": "What to do first, and why the teepee is the one that’s lost.",
+      "book": "scouts-handbook",
+      "start": "When you do miss your way, the first",
+      "end": "\"Camp is here.\"",
+      "images": [],
+      "category": "safety",
+      "tags": [
+        "woods"
+      ],
+      "needs": [],
+      "rating": "kids",
+      "age_from": 6,
+      "content_notes": [
+        "mentions firing a gun",
+        "old words for Native Americans"
+      ],
+      "old_advice": "dated",
+      "sources": [
+        {
+          "name": "Victoria Police, updated 18 Nov 2025",
+          "url": "https://www.police.vic.gov.au/outdoor-and-bush-safety",
+          "read": "2027-01-02"
+        },
+        {
+          "name": "Hug-a-Tree and Survive, AdventureSmart Canada",
+          "url": "https://www.adventuresmart.ca/programs/hug-a-tree-and-survive/",
+          "read": "2027-01-02"
+        }
+      ],
+      "checked": "The steps are from these two pages.",
+      "turned_down": {
+        "from": [
+          "Woodcraft",
+          "Scouting for Boys"
+        ],
+        "why": "one keeps you walking, the other ends with a body"
+      }
+    },
+    {
+      "slug": "night-in-the-woods",
+      "title": "A bed in the woods, by nightfall",
+      "hook": "It’s November, it’s getting dark, and Nessmuk is enjoying himself.",
+      "book": "woodcraft",
+      "start": "Let us say you are out and have slightly",
+      "end": "comfortable night's rest.",
+      "images": [
+        {
+          "gutenberg": "illp19.png",
+          "alt": "A lean-to thickly covered with evergreen branches, its ridge pole propped against a tree."
+        }
+      ],
+      "category": "camp",
+      "tags": [
+        "woods",
+        "funny"
+      ],
+      "needs": [
+        "branches",
+        "grown-up"
+      ],
+      "rating": "family",
+      "age_from": 8,
+      "content_notes": [
+        "hatchet and a very large fire"
+      ],
+      "old_advice": "dated",
+      "sources": [
+        {
+          "name": "Smokey Bear, US Forest Service, updated 13 Nov 2026",
+          "url": "https://smokeybear.com/how-to-build-a-campfire",
+          "read": "2027-01-02"
+        }
+      ],
+      "checked": "The fire rules are from this page. We haven’t built the shelter.",
+      "turned_down": {
+        "from": [
+          "Scouting for Boys",
+          "Boy Scouts Handbook"
+        ],
+        "why": "sensible, with no story"
+      }
+    },
+    {
+      "slug": "fire-without-matches",
+      "title": "Fire without matches",
+      "hook": "A bow, a stick, a board and a lot of sawing.",
+      "book": "scouts-handbook",
+      "start": "Pass the leather thong once around",
+      "end": "and the fire is made.",
+      "images": [
+        {
+          "gutenberg": "p0072pic1.jpg",
+          "alt": "The parts of a fire-making kit: two bows, hand sockets, a drill, a notched fire-board, and all of it put together.",
+          "caption": "1 and 2, bows. 3 to 5, sockets for your hand. 6, the drill. 7, the fire-board. 8, all of it together"
+        }
+      ],
+      "category": "camp",
+      "tags": [
+        "fire"
+      ],
+      "needs": [
+        "bow",
+        "drill",
+        "fire-board",
+        "grown-up"
+      ],
+      "rating": "family",
+      "age_from": 10,
+      "content_notes": [
+        "making fire"
+      ],
+      "old_advice": "dated",
+      "sources": [
+        {
+          "name": "Smokey Bear, US Forest Service, updated 13 Nov 2026",
+          "url": "https://smokeybear.com/how-to-build-a-campfire",
+          "read": "2027-01-02"
+        }
+      ],
+      "checked": "The safety rules are from this page. We haven’t tried the bow.",
+      "turned_down": {
+        "from": [
+          "Camp-Lore and Woodcraft"
+        ],
+        "why": "tells you to swing burning tinder in a circle"
+      }
+    },
+    {
+      "slug": "safe-water",
+      "title": "Is that water safe?",
+      "hook": "The stream looks lovely. Follow it uphill and see.",
+      "book": "scouting-for-girls",
+      "start": "Be particularly careful about the purity",
+      "end": "running water purifies itself.",
+      "images": [],
+      "category": "safety",
+      "tags": [
+        "water",
+        "detective"
+      ],
+      "needs": [],
+      "rating": "kids",
+      "age_from": 8,
+      "content_notes": [
+        "mentions dysentery and typhoid"
+      ],
+      "old_advice": "holds",
+      "sources": [
+        {
+          "name": "US Centers for Disease Control and Prevention, reviewed 16 Dec 2026",
+          "url": "https://www.cdc.gov/water-emergency/about/index.html",
+          "read": "2027-01-02"
+        },
+        {
+          "name": "NSW Health",
+          "url": "https://www.health.nsw.gov.au/environment/water/Pages/bwa-what-to-do.aspx",
+          "read": "2027-01-02"
+        },
+        {
+          "name": "Victoria Department of Health on blue-green algae, 27 Dec 2025",
+          "url": "https://www.health.vic.gov.au/water/health-effects-of-blue-green-algae",
+          "read": "2027-01-02"
+        }
+      ],
+      "checked": "The steps are from these pages. Other old books say to boil for 15 minutes, which wastes fuel.",
+      "turned_down": {
+        "from": [
+          "Scouting for Boys"
+        ],
+        "why": "good on germs, but boils for 15 minutes"
+      }
+    },
+    {
+      "slug": "snake-bite",
+      "title": "Snake bite: then and now",
+      "hook": "What to do now, and the terrible advice of 1908.",
+      "book": "scouting-for-boys",
+      "start": "Fortunately poisonous snakes are uncommon",
+      "end": "keep his senses alive.",
+      "images": [],
+      "category": "safety",
+      "tags": [
+        "animals",
+        "then-and-now"
+      ],
+      "needs": [],
+      "rating": "family",
+      "age_from": 8,
+      "content_notes": [
+        "dangerous old first aid, marked as history",
+        "blood and cutting",
+        "mentions alcohol"
+      ],
+      "old_advice": "dangerous",
+      "sources": [
+        {
+          "name": "Healthdirect Australia, reviewed Oct 2024",
+          "url": "https://www.healthdirect.gov.au/snake-bites",
+          "read": "2027-01-02"
+        },
+        {
+          "name": "NHS, reviewed 17 July 2026",
+          "url": "https://www.nhs.uk/conditions/snake-bites/",
+          "read": "2027-01-02"
+        },
+        {
+          "name": "CDC on venomous snakes, 23 Sept 2026",
+          "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html",
+          "read": "2027-01-02"
+        },
+        {
+          "name": "World Health Organization on rabies, 17 Sept 2026",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/rabies",
+          "read": "2027-01-02"
+        }
+      ],
+      "checked": "The steps are from these pages.",
+      "turned_down": {
+        "from": [
+          "Backwoods Surgery"
+        ],
+        "why": "too gory: has you cut and burn the bite yourself"
+      }
+    }
+  ]
+}

@@ -71,7 +71,7 @@ def download(url: str, cache: Path = CACHE) -> Path:
     return dest
 
 
-def fetch(url: str, cache: Path) -> str:
+def fetch(url: str, cache: Path = CACHE) -> str:
     return download(url, cache).read_text(encoding="utf-8-sig").replace("\r\n", "\n")
 
 

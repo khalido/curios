@@ -13,6 +13,7 @@ Each dataset has its own pipeline:
   - story       → dist/stories.json        (flat index + dist/story/*.xhtml, src/reading.py)
   - poem        → dist/poems.json          (flat index + dist/poem/*.xhtml, src/reading.py)
   - classic-puzzle → dist/classic-puzzles.json (flat index + dist/classic-puzzle/, src/classic_puzzles.py)
+  - survival    → dist/survival.json       (flat index + dist/survival/, src/survival.py)
 
 `dist/stats.json` aggregates coverage and counts for every type.
 
@@ -31,10 +32,12 @@ import clock
 import flat
 import on_this_day
 import reading
+import survival
 from common import DIST_DIR, write_json
 
 FLAT_TYPES = list(flat.TYPES)  # tv, movie, book, comic, puzzle, fact, idea
-ALL_TYPES = ["clock", "on-this-day", *FLAT_TYPES, *reading.KINDS, classic_puzzles.KIND]
+CARDS = {m.KIND: m for m in (classic_puzzles, survival)}  # old pages with pictures, one module each
+ALL_TYPES = ["clock", "on-this-day", *FLAT_TYPES, *reading.KINDS, *CARDS]
 
 RAW_BASE = "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/"
 
@@ -76,6 +79,10 @@ CATALOG = {
         "shape": "flat",
         "description": "Puzzles from old books, with their pictures, a hint and the answer. Question and answer are separate files in classic-puzzle/, styles in reading.css.",
     },
+    "survival": {
+        "shape": "flat",
+        "description": "Old survival advice, word for word with its pictures, beside what we'd do now. One finished card each in survival/<slug>.xhtml, styles in reading.css.",
+    },
 }
 
 
@@ -103,8 +110,8 @@ def build_index(all_stats: dict) -> dict:
         elif t in reading.KINDS:
             cfg = reading.KINDS[t]
             filename, required, text = cfg["output"], cfg["required"], cfg["text"]
-        elif t == classic_puzzles.KIND:
-            filename, required, text = classic_puzzles.OUTPUT, classic_puzzles.REQUIRED, classic_puzzles.TEXT_FIELD
+        elif t in CARDS:
+            filename, required, text = CARDS[t].OUTPUT, CARDS[t].REQUIRED, CARDS[t].TEXT_FIELD
         else:
             cfg = flat.TYPES[t]
             filename, required, text = cfg["output"], cfg["required"], cfg["text"]
@@ -185,8 +192,8 @@ def main() -> None:
                 on_this_day.verify()
             elif t in reading.KINDS:
                 reading.verify(t)
-            elif t == classic_puzzles.KIND:
-                classic_puzzles.verify()
+            elif t in CARDS:
+                CARDS[t].verify()
             else:
                 flat.verify(t)
         return
@@ -204,8 +211,8 @@ def main() -> None:
             st = reading.build(t)
             if st is not None:
                 all_stats[t] = st
-        elif t == classic_puzzles.KIND:
-            all_stats[t] = classic_puzzles.build()
+        elif t in CARDS:
+            all_stats[t] = CARDS[t].build()
         else:
             st = flat.build(t)
             if st is not None:

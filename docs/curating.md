@@ -21,7 +21,7 @@ Curios is opinionated. For any one thing we look at many old sources, pick one, 
 7. **Check it.** Work the puzzle, tie the knot, follow the instructions. Say how we know it's right, or that we can't tell.
 8. **Write down what we turned down and why**, so nobody reads it again.
 
-Our own words are marked as ours, in a separate field from the author's.
+Our own words are marked as ours, in a separate field from the author's or outside the box that the old page is in.
 
 ## safety
 
@@ -33,11 +33,11 @@ Anything a reader could get hurt by gets a modern version from a current officia
 | --- | --- | --- |
 | story, poem | [`reading.md`](reading.md) | a blurb before a story, a note after a poem |
 | classic-puzzle | [`classic-puzzles.md`](classic-puzzles.md) | a hint, and `answer_note` where something needs explaining |
-| survival | ten sample cards, see below | a blurb or a modern version |
+| survival | [`survival.md`](survival.md) | a blurb or a modern version, and a drawing where it teaches |
 
-## next idea: a survival guide
+## the survival books
 
-One card per skill: the old page with its drawing, then a blurb or what we'd do now. Ten sample cards are being made, and nothing is published until KO has seen them. These are from Gutenberg's catalogue:
+Read for the first ten survival cards, and good for more. All are on Gutenberg:
 
 | Book | Gutenberg |
 | --- | --- |
@@ -54,4 +54,4 @@ One card per skill: the old page with its drawing, then a blurb or what we'd do 
 | *Scouting For Girls* | 28490 |
 | *Backwoods Surgery & Medicine* | 48929 |
 
-Start with ten cards and see whether they're any good. Knots, shelters, tracks and finding north have hardly changed. First aid has: the 1911 handbook's snake bite treatment was [probably more dangerous than the bite](https://troop97.net/bshb_ed1.htm), and rubbing frostbite does harm. The US Army's *Survival* manual (FM 21-76) says it contains copyrighted material, so use it to check facts, not to copy.
+The US Army's *Survival* manual (FM 21-76) says it contains copyrighted material, so use it to check facts, not to copy.

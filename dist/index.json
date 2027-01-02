@@ -374,6 +374,51 @@
         ],
         "text": "path"
       }
+    },
+    "survival": {
+      "file": "survival.json",
+      "url": "https://raw.githubusercontent.com/khalido/curios/refs/heads/main/dist/survival.json",
+      "shape": "flat",
+      "description": "Old survival advice, word for word with its pictures, beside what we'd do now. One finished card each in survival/<slug>.xhtml, styles in reading.css.",
+      "total_entries": 10,
+      "rating_breakdown": {
+        "kids": 7,
+        "family": 3
+      },
+      "category_breakdown": {
+        "safety": 3,
+        "knots": 2,
+        "camp": 2,
+        "finding-your-way": 2,
+        "tracks": 1
+      },
+      "fields": {
+        "required": [
+          "slug",
+          "title",
+          "hook",
+          "author",
+          "book",
+          "published",
+          "category",
+          "tags",
+          "needs",
+          "rating",
+          "age_from",
+          "content_notes",
+          "old_advice",
+          "sources",
+          "checked",
+          "words",
+          "images",
+          "lang",
+          "source",
+          "source_url",
+          "free_in",
+          "path"
+        ],
+        "text": "path"
+      }
     }
   },
   "companions": {

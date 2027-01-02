@@ -119,9 +119,9 @@ def build(kind: str) -> dict | None:
 
 def markup_problems(path: Path, pictures: bool = False) -> list[str]:
     """What would stop a fragment dropping into an EPUB chapter unchanged: see
-    "what chota can rely on" in docs/reading.md. Only `classic_puzzles.py`
-    allows pictures."""
-    tags = TAGS_ALLOWED | ({"figure", "img"} if pictures else set())
+    "what chota can rely on" in docs/reading.md. Only
+    `classic_puzzles.py` and `survival.py` allow pictures."""
+    tags = TAGS_ALLOWED | ({"figure", "figcaption", "img"} if pictures else set())
     attributes = {"class", "id", "href", "lang"} | ({"src", "alt"} if pictures else set())
     raw = path.read_text(encoding="utf-8")
     try:

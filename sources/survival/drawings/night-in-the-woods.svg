@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" font-family="Helvetica,Arial,sans-serif" font-size="27" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1000" height="430" fill="#fff" stroke="none"/>
+<line x1="30.0" y1="330.0" x2="970.0" y2="330.0" />
+<path d="M416 330L418 40M442 330L438 40"/>
+<path d="M400 138q-74 2 -78 -42q-30 -50 32 -62q34 -40 80 -16q62 -14 78 34q32 42 -14 70q-22 20 -50 16z" fill="#fff"/>
+<line x1="144.0" y1="330.0" x2="424.0" y2="210.8" stroke-width="9"/>
+<path d="M172 323q-9 1 -14 3M172 323q3 1 2 3" stroke-width="2.5"/>
+<path d="M189 315q-9 3 -14 6M189 315q3 3 2 5" stroke-width="2.5"/>
+<path d="M207 308q-9 5 -14 9M207 308q3 5 2 8" stroke-width="2.5"/>
+<path d="M224 300q-9 6 -14 12M224 300q3 6 2 11" stroke-width="2.5"/>
+<path d="M242 293q-9 8 -14 16M242 293q3 8 2 14" stroke-width="2.5"/>
+<path d="M259 285q-9 9 -14 19M259 285q3 9 2 17" stroke-width="2.5"/>
+<path d="M276 277q-9 11 -14 22M276 277q3 11 2 20" stroke-width="2.5"/>
+<path d="M294 270q-9 13 -14 25M294 270q3 13 2 23" stroke-width="2.5"/>
+<path d="M311 262q-9 14 -14 28M311 262q3 14 2 25" stroke-width="2.5"/>
+<path d="M329 255q-9 16 -14 31M329 255q3 16 2 28" stroke-width="2.5"/>
+<path d="M346 247q-9 17 -14 35M346 247q3 17 2 31" stroke-width="2.5"/>
+<path d="M364 239q-9 19 -14 38M364 239q3 19 2 34" stroke-width="2.5"/>
+<path d="M381 232q-9 20 -14 41M381 232q3 20 2 37" stroke-width="2.5"/>
+<path d="M398 224q-9 22 -14 44M398 224q3 22 2 40" stroke-width="2.5"/>
+<path d="M172 325q-9 1 -14 3M172 325q3 1 2 3" stroke-width="2.5"/>
+<path d="M189 320q-9 3 -14 6M189 320q3 3 2 5" stroke-width="2.5"/>
+<path d="M207 315q-9 5 -14 9M207 315q3 5 2 8" stroke-width="2.5"/>
+<path d="M224 310q-9 6 -14 12M224 310q3 6 2 11" stroke-width="2.5"/>
+<path d="M242 305q-9 8 -14 16M242 305q3 8 2 14" stroke-width="2.5"/>
+<path d="M259 300q-9 9 -14 19M259 300q3 9 2 17" stroke-width="2.5"/>
+<path d="M276 295q-9 11 -14 22M276 295q3 11 2 20" stroke-width="2.5"/>
+<path d="M294 290q-9 13 -14 25M294 290q3 13 2 23" stroke-width="2.5"/>
+<path d="M311 285q-9 14 -14 28M311 285q3 14 2 25" stroke-width="2.5"/>
+<path d="M329 280q-9 16 -14 31M329 280q3 16 2 28" stroke-width="2.5"/>
+<path d="M346 275q-9 17 -14 35M346 275q3 17 2 31" stroke-width="2.5"/>
+<path d="M364 270q-9 19 -14 38M364 270q3 19 2 34" stroke-width="2.5"/>
+<path d="M381 265q-9 20 -14 41M381 265q3 20 2 37" stroke-width="2.5"/>
+<path d="M398 259q-9 22 -14 44M398 259q3 22 2 40" stroke-width="2.5"/>
+<path d="M172 328q-9 1 -14 2M172 328q3 1 2 2" stroke-width="2.5"/>
+<path d="M189 325q-9 2 -14 5M189 325q3 2 2 4" stroke-width="2.5"/>
+<path d="M207 323q-9 4 -14 7M207 323q3 4 2 7" stroke-width="2.5"/>
+<path d="M224 320q-9 5 -14 10M224 320q3 5 2 9" stroke-width="2.5"/>
+<path d="M242 318q-9 6 -14 12M242 318q3 6 2 11" stroke-width="2.5"/>
+<path d="M259 315q-9 7 -14 15M259 315q3 7 2 13" stroke-width="2.5"/>
+<path d="M276 312q-9 9 -14 18M276 312q3 9 2 16" stroke-width="2.5"/>
+<path d="M294 310q-9 10 -14 20M294 310q3 10 2 18" stroke-width="2.5"/>
+<path d="M311 307q-9 11 -14 23M311 307q3 11 2 20" stroke-width="2.5"/>
+<path d="M329 305q-9 13 -14 25M329 305q3 13 2 23" stroke-width="2.5"/>
+<path d="M346 302q-9 14 -14 28M346 302q3 14 2 25" stroke-width="2.5"/>
+<path d="M364 300q-9 15 -14 30M364 300q3 15 2 27" stroke-width="2.5"/>
+<path d="M381 297q-9 16 -14 33M381 297q3 16 2 29" stroke-width="2.5"/>
+<path d="M398 295q-9 18 -14 35M398 295q3 18 2 32" stroke-width="2.5"/>
+<path d="M802 330q-4 -30 14 -40q2 14 10 12q-4 -24 14 -38q0 20 14 28q10 8 8 38z"/>
+<path d="M794 330l70 -12M798 318l66 12" stroke-width="7"/>
+<line x1="450.0" y1="364.0" x2="798.0" y2="364.0" />
+<path d="M783.6 371.0L798.0 364.0L783.6 357.0"/>
+<path d="M464.4 357.0L450.0 364.0L464.4 371.0"/>
+<text x="622.0" y="402" text-anchor="middle" font-size="27" font-weight="bold" fill="#111" stroke="none">at least 15 feet (5 metres)</text>
+<path d="M788 258h86" stroke-dasharray="4 9"/>
+<text x="832" y="218" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">under 3 feet</text>
+<text x="832" y="246" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">(90 cm)</text>
+<path d="M894 296l7 34h30l7 -34zM894 296q22 -34 44 0"/>
+<text x="914" y="364" text-anchor="middle" font-size="24" font-weight="normal" fill="#111" stroke="none">water</text>
+<text x="210" y="368" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">branches in rows,</text>
+<text x="210" y="398" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">bottom row first</text>
+<text x="190" y="150" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">one long pole</text>
+<line x1="230.0" y1="162.0" x2="290.0" y2="246.9" stroke-width="2"/>
+<line x1="40.0" y1="235.0" x2="118.0" y2="235.0" />
+<path d="M103.6 242.0L118.0 235.0L103.6 228.0"/>
+<text x="78" y="218" text-anchor="middle" font-size="24" font-weight="normal" fill="#111" stroke="none">wind</text>
+</svg>

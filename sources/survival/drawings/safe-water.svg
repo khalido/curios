@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 395" width="1000" height="395" font-family="Helvetica,Arial,sans-serif" font-size="27" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1000" height="395" fill="#fff" stroke="none"/>
+<text x="170" y="42" text-anchor="middle" font-size="32" font-weight="bold" fill="#111" stroke="none">1. Clear it</text>
+<text x="170" y="308" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">Let the dirt sink, or</text>
+<text x="500" y="42" text-anchor="middle" font-size="32" font-weight="bold" fill="#111" stroke="none">2. Boil it</text>
+<text x="500" y="308" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">Big rolling bubbles:</text>
+<text x="830" y="42" text-anchor="middle" font-size="32" font-weight="bold" fill="#111" stroke="none">3. Cool it</text>
+<text x="830" y="308" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">Keep it clean,</text>
+<text x="170" y="340" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">strain it through cloth</text>
+<text x="500" y="340" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">1 minute, or 3</text>
+<text x="500" y="372" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">high in the mountains</text>
+<text x="830" y="340" text-anchor="middle" font-size="27" font-weight="normal" fill="#111" stroke="none">with the lid on</text>
+<path d="M122 132v104q0 26 26 26h44q26 0 26 -26v-104"/>
+<path d="M124 162q23 -10 46 0t46 0"/>
+<circle cx="138" cy="252" r="3" fill="#111"/>
+<circle cx="150" cy="246" r="3" fill="#111"/>
+<circle cx="162" cy="253" r="3" fill="#111"/>
+<circle cx="174" cy="247" r="3" fill="#111"/>
+<circle cx="186" cy="253" r="3" fill="#111"/>
+<circle cx="200" cy="248" r="3" fill="#111"/>
+<circle cx="144" cy="238" r="3" fill="#111"/>
+<circle cx="180" cy="239" r="3" fill="#111"/>
+<circle cx="192" cy="242" r="3" fill="#111"/>
+<path d="M420 130v86q0 20 20 20h120q20 0 20 -20v-86M406 130h188M420 160h-32M580 160h32"/>
+<path d="M424 158q19 -16 38 0t38 0t38 0t38 0"/>
+<circle cx="446" cy="210" r="7"/>
+<circle cx="470" cy="186" r="9"/>
+<circle cx="498" cy="214" r="8"/>
+<circle cx="520" cy="184" r="10"/>
+<circle cx="550" cy="208" r="7"/>
+<circle cx="482" cy="158" r="8"/>
+<circle cx="534" cy="154" r="7"/>
+<path d="M460 112q-12 -14 0 -26t0 -26"/>
+<path d="M500 112q-12 -14 0 -26t0 -26"/>
+<path d="M540 112q-12 -14 0 -26t0 -26"/>
+<path d="M450 264q-12 -12 0 -22q12 10 0 22z" fill="#111" stroke-width="2"/>
+<path d="M475 264q-12 -12 0 -22q12 10 0 22z" fill="#111" stroke-width="2"/>
+<path d="M500 264q-12 -12 0 -22q12 10 0 22z" fill="#111" stroke-width="2"/>
+<path d="M525 264q-12 -12 0 -22q12 10 0 22z" fill="#111" stroke-width="2"/>
+<path d="M550 264q-12 -12 0 -22q12 10 0 22z" fill="#111" stroke-width="2"/>
+<path d="M782 132v104q0 26 26 26h44q26 0 26 -26v-104"/>
+<path d="M774 110h112v22h-112z" fill="#111"/>
+<path d="M784 162q23 -10 46 0t46 0"/>
+<line x1="290.0" y1="180.0" x2="350.0" y2="180.0" />
+<path d="M335.6 187.0L350.0 180.0L335.6 173.0"/>
+<line x1="650.0" y1="180.0" x2="710.0" y2="180.0" />
+<path d="M695.6 187.0L710.0 180.0L695.6 173.0"/>
+</svg>

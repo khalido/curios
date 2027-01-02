@@ -1,7 +1,7 @@
 """Out-of-band link checker for `dist/*.json`.
 
 Walks every built dataset in `dist/` (or one named type), collects all unique
-`source_url` values, and checks that each returns HTTP 2xx/3xx. Bot-blocked
+`source_url` values and the pages in `sources`, and checks that each returns HTTP 2xx/3xx. Bot-blocked
 403 responses are retried once with a standard browser User-Agent so real 404s
 separate cleanly from Cloudflare/WAF blocks. A 429 ("too many requests") is
 tried once more, and never counted as broken. English Wikipedia pages are looked
@@ -27,9 +27,10 @@ import clock
 import flat
 import on_this_day
 import reading
+import survival
 from common import DIST_DIR
 
-INDEXES = flat.TYPES | reading.KINDS | {classic_puzzles.KIND: {"output": classic_puzzles.OUTPUT}}
+INDEXES = flat.TYPES | reading.KINDS | {m.KIND: {"output": m.OUTPUT} for m in (classic_puzzles, survival)}
 # Asks bots to stay off its site, and answers 429. fetch_texts.py reads its git repos instead.
 SKIP_HOST = "https://standardebooks.org/"
 WIKIPEDIA = "https://en.wikipedia.org/wiki/"
@@ -66,10 +67,10 @@ def collect_urls(types: list[str]) -> dict[str, list[str]]:
             entries = json.loads(path.read_text(encoding="utf-8"))
         seen_in_type: set[str] = set()
         for entry in entries:
-            u = entry.get("source_url")
-            if u and u not in seen_in_type and not u.startswith(SKIP_HOST):
-                seen_in_type.add(u)
-                url_to_types[u].append(t)
+            for u in (entry.get("source_url"), *(s["url"] for s in entry.get("sources", []))):
+                if u and u not in seen_in_type and not u.startswith(SKIP_HOST):
+                    seen_in_type.add(u)
+                    url_to_types[u].append(t)
     return dict(url_to_types)
 
 
@@ -128,7 +129,7 @@ def main() -> None:
 
     url_to_types = collect_urls(types)
     if not url_to_types:
-        print("no source_url entries found")
+        print("no links found")
         return
 
     print(f"checking {len(url_to_types)} unique URLs across {', '.join(types)}...")

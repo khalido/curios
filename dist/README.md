@@ -412,6 +412,67 @@ Puzzles from old books with their original pictures. An index; the question and 
 - `series`: only on some, such as `The Puzzle Club`.
 - `category` and `difficulty` use the same words as `puzzles.json`. `number` is the puzzle's number in `book`.
 
+## survival.json — built
+
+Old survival advice beside what we'd do now. An index; each card is one finished XHTML fragment in [`survival/`](survival/), styled by [`reading.css`](reading.css).
+
+```json
+{
+  "slug": "snake-bite",
+  "title": "Snake bite: then and now",
+  "hook": "What to do now, and the terrible advice of 1908.",
+  "author": "Robert Baden-Powell",
+  "died": 1941,
+  "book": "Scouting for Boys",
+  "published": 1908,
+  "category": "safety",
+  "tags": [
+    "animals",
+    "then-and-now"
+  ],
+  "needs": [],
+  "rating": "family",
+  "age_from": 8,
+  "content_notes": [
+    "dangerous old first aid, marked as history",
+    "blood and cutting",
+    "mentions alcohol"
+  ],
+  "old_advice": "dangerous",
+  "sources": [
+    {
+      "name": "Healthdirect Australia, reviewed Oct 2024",
+      "url": "https://www.healthdirect.gov.au/snake-bites",
+      "read": "2027-01-02"
+    }
+  ],
+  "checked": "The steps are from these pages.",
+  "words": 420,
+  "images": [
+    {
+      "file": "survival/images/snake-bite-drawing.png",
+      "alt": "Get away, call an ambulance, keep still.",
+      "by": "curios",
+      "width": 1264,
+      "height": 402
+    }
+  ],
+  "lang": "en",
+  "source": "gutenberg",
+  "source_url": "https://www.gutenberg.org/ebooks/65993",
+  "free_in": "US",
+  "path": "survival/snake-bite.xhtml"
+}
+```
+
+- **Show a card whole.** The old page is in `blockquote.old`, our words are in `div.ours`, and the order is part of the safety. Don't show the old page by itself.
+- `old_advice` — `holds`, `dated` or `dangerous`. `dangerous` means its main advice is harmful, and it's marked as history. A `dated` page can still have a risky step in it. For `camp`, `safety` and anything `dangerous`, what to do now always comes first.
+- `sources` — the current pages behind our advice, with the day we read each. Always there, and official, for `camp` and `safety`. Can be empty for the rest. `checked` says how we know it's right.
+- `category` — `knots`, `finding-your-way`, `tracks`, `camp`, `safety`. `needs` is what to have ready.
+- `quoted` — only there, and `true`, when the author is quoted in somebody else's book.
+- `images` — `by` is `book` or `curios`. `hook` is a line for a contents page.
+- The fragment has no title: add `title` above it. It uses `h3`, so give `title` an `h1` or `h2`.
+
 ## books.json — built
 
 Not a quote dataset — Open Library + Wikipedia **metadata** enriching the books
